@@ -1,0 +1,21 @@
+{
+  "phase": "train_validate",
+  "status": "COMPLETE",
+  "completed_stages": 135,
+  "total_stages": 135,
+  "completed_chains": 45,
+  "total_chains": 45,
+  "active": [],
+  "queued_chains": 0,
+  "elapsed_seconds": 30825.093276608968,
+  "estimated_remaining_seconds": 0.0,
+  "estimate_basis": "completed chains; approximate; resume may distort estimate",
+  "telemetry": {
+    "available_ram_gib": 101.38305282592773,
+    "gpu_total_mib": 81920.0,
+    "gpu_used_mib": 543.0,
+    "gpu_util_percent": 0.0,
+    "gpu_power_w": 70.5
+  },
+  "log_directory": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/distillation_five_studies_v2/worker_logs/train_validate/20261125_193932_837312"
+}

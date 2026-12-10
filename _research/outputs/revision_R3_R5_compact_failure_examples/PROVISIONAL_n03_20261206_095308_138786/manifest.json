@@ -1,0 +1,63 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "synthetic": false,
+  "source": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/PROVISIONAL_REVIEW_REQUIRED/failure_cases/failure_case_candidates_93d.csv",
+  "source_sha256": "5d661ce59b12ee687014dae0a57eeb7479c8f21717179d594e39ab9d445f5d6b",
+  "upstream_manifest_sha256": "0f71a516dab7397baa241147208a53db562975664456ff22da8604a93f65127a",
+  "source_candidate_table_note": "Full V9 candidate CSV was not hashed by V9; original primary index hash and its agreement with candidate rows were checked. No independent checkpoint rerun.",
+  "margin_basis": "seed_mean",
+  "margin_csv": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/PROVISIONAL_REVIEW_REQUIRED/centroid_margins_seed_averaged.csv",
+  "margin_csv_sha256": "b26cf8c71bfc7b02884a164f140487db2f7b7c11caa7c0d8e39075de8e7a1ad6",
+  "seed": 42,
+  "gap_days": 93,
+  "requested_examples": 3,
+  "selected_examples": 3,
+  "selected_near_zero": 3,
+  "near_zero_threshold": 0.02,
+  "strict_near_zero": false,
+  "cases_per_page": 4,
+  "aspect": 2.7552220519885022,
+  "min_panel_fill": 0.8,
+  "max_extreme_pixel_fraction": 0.2,
+  "min_short_side": 40,
+  "selection": "Distinct fish; matched image-level error category; closest absolute normalized-centroid margin of a wrong method, then absolute frame margin for the same method and stable identifiers. Quality-screened for display only.",
+  "review_required": true,
+  "pages": 1,
+  "selected_categories": [
+    {
+      "category": "PST error corrected by CST",
+      "candidate_frames": 244,
+      "candidate_fish": 93,
+      "quality_eligible_fish": 88,
+      "quality_eligible_near_zero_fish": 18,
+      "selected_fish": 1,
+      "selected_near_zero": 1
+    },
+    {
+      "category": "Both methods incorrect",
+      "candidate_frames": 183,
+      "candidate_fish": 56,
+      "quality_eligible_fish": 54,
+      "quality_eligible_near_zero_fish": 17,
+      "selected_fish": 1,
+      "selected_near_zero": 1
+    },
+    {
+      "category": "New CST error",
+      "candidate_frames": 49,
+      "candidate_fish": 25,
+      "quality_eligible_fish": 24,
+      "quality_eligible_near_zero_fish": 4,
+      "selected_fish": 1,
+      "selected_near_zero": 1
+    }
+  ],
+  "files": {
+    "candidate_quality_audit.csv": "cf60d63125ce3043df861bff33464746db618e4b2704a28370aa19cf2c928e40",
+    "selected_examples.csv": "a4e04acfd16fecf397dff5dd96e249df623b6f31c639634fce84aec79d4243c9",
+    "category_counts.csv": "88749840a9c953b062221f7a4a1e4200f1a00de34c4c59db6b63ea2ceec819ab",
+    "Fig_compact_retrieval_examples_93d_p01.png": "f78ac7d5cf5d56d2315c7bd8dcae5190ae79e0e761bcc9f6023506c1c9bfd726",
+    "Fig_compact_retrieval_examples_93d.pdf": "596c7b7b2d280a6efd5cb18a3562c97bb12b30e68d3408a601816fee3db0c6dd",
+    "caption.tex": "d5ace258fcdc96018aa7193941ec17b8b9dbbcbfbc0496efa2fca27c6a85a7f4"
+  }
+}

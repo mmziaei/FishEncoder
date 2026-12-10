@@ -1,0 +1,15 @@
+{
+  "active": [],
+  "completed_chains": 45,
+  "completed_stages": 135,
+  "completion_basis": "verified canonical stage artifacts",
+  "elapsed_seconds": 6374.991539729061,
+  "estimated_remaining_seconds": null,
+  "log_directory": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/worker_logs/train_validate/20261201_113012_092754_recovery",
+  "phase": "train_validate",
+  "queued_chains": 0,
+  "recovery_version": "2.0.0-isolated-worker-recovery",
+  "status": "COMPLETE",
+  "total_chains": 45,
+  "total_stages": 135
+}

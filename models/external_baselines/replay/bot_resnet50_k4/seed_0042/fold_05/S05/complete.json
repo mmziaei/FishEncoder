@@ -1,0 +1,24 @@
+{
+  "design_sha256": "14011bf89f782c4c12031c883c77e7b8e8450af9ef7c96e1b435176cb4c3f623",
+  "files": {
+    "best_checkpoint.pt": "8e9bd5a70b39aa560d0b25c6e992fa4d8711678a7cc06a76ac715b0331422433",
+    "identity_roles.json": "911e41c4baf8055b1a0d69356199ec23a6d4d6f52c566b4183f24cb99efa0618",
+    "loss_hook.json": "8ac631a6f25d0a67792bf71e868cc98103cb6f987322b34ff504b45bbb96dbc0",
+    "model_info.json": "fdb4a873c2bdd6b7386494ffab178bef50ffd1802debb67025a77d683dbde9a7",
+    "replay_memory.json": "1b8f4c237e71fa36177762b6f320abcb00cfa05c4720eddc7d498d22694b35a8",
+    "run_config.json": "b9bebde485ffb7cf2aab453782ecb094786311e16e28861a534a0643458c712a",
+    "training_access.csv": "5ebf7006acfc1c8e02c99041a78e2398b940e71b00d600ccf384b7585a55a9ef",
+    "training_history.csv": "7c6cf80e49c73ae0102d635086f33403065e5e5372a9473200f126882f7d6ed8",
+    "training_summary.json": "2ad11ba16fb52fa9e0110be7676ba955e7e158bd45dcd7f39a0d3e6e9c973ef1",
+    "variant.json": "a939496eb0516d7b8226bcf3d2d5337c755e925a4a5580b4acaa34f32e750b03"
+  },
+  "job": {
+    "fold": 5,
+    "regime": "replay",
+    "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_05/S05",
+    "seed": 42,
+    "source": "S05",
+    "variant": "bot_resnet50_k4"
+  },
+  "selected_epoch": 85
+}

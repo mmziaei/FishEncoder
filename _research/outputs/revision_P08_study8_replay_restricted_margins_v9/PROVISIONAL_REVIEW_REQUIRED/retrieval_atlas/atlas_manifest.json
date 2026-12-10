@@ -1,0 +1,35 @@
+{
+  "case_pages": 328,
+  "challenging_per_pair": 6,
+  "frame_cases_per_category_pair": 8,
+  "frame_geometry": {
+    "aspect_override": null,
+    "canvas_aspect": 2.7522935779816513,
+    "canvas_height_px": 327,
+    "canvas_width_px": 900,
+    "fit": "proportional contain with centered neutral padding; no crop or stretch; display only",
+    "maximum_original_aspect": 4.428571428571429,
+    "mean_original_aspect": 2.7552220519885022,
+    "median_original_aspect": 2.7532467532467533,
+    "minimum_original_aspect": 0.8079470198675497,
+    "n_roi_paths": 15550,
+    "padding_rgb": [
+      244,
+      246,
+      247
+    ],
+    "page_height_inches": 8.27,
+    "page_width_inches": 11.69,
+    "population": "all archived pool/support ROI path entries; each path counted once",
+    "requested_aspect": 2.7552220519885022
+  },
+  "index_sha256": "13abbbcee71d3f9a81beacd99c912e6f03b7f83da1eac12eacaac69db670fbc9",
+  "margin_definition": "cosine(normalized query centroid, correct normalized gallery centroid) minus maximum cosine to incorrect gallery centroid",
+  "max_errors_per_category_pair": 0,
+  "near_zero_threshold": 0.02,
+  "pages": 329,
+  "pdf_sha256": "ed962463babfc226bb18369ed7fe80036cf313f081a1f563bbc4c908ebbae36a",
+  "review_required": true,
+  "selection": "near-zero eligible seeds first, then fixed seed order; otherwise closest eligible margin; all fused-error cases by default",
+  "synthetic": false
+}

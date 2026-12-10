@@ -1,0 +1,9 @@
+{
+  "verified_collected_files": 1210,
+  "anchor_checks": 36,
+  "status": "REPRODUCED_AVAILABLE_TABLES_WITH_OPEN_ITEMS",
+  "training_performed": false,
+  "adopted_cst": "kd06_replay_mean_decay50",
+  "original_selection_record_modified": false,
+  "provisional_diagnostics_retained": true
+}

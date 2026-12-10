@@ -1,0 +1,9 @@
+root_id,relative_path,type,bytes,mtime_utc,sha256,sha256_lf,settings_normalized_sha256,note
+root_01,outputs/distillation_five_studies_v2/distillation_five_studies_analysis.zip,file,32863712,2026-11-26T04:15:47+00:00,,,,
+root_01,outputs/distillation_two_studies_v3/distillation_two_studies_analysis.zip,file,24294338,2026-11-26T14:25:30+00:00,,,,
+root_01,outputs/encoder_selection_three_seeds_v2/encoder_three_seed_complete_results.zip,file,251800351,2026-12-03T08:17:50+00:00,,,,
+root_01,outputs/encoder_selection_three_seeds_v2/encoder_three_seed_validation_results.zip,file,171386438,2026-12-02T18:10:21+00:00,,,,
+root_01,outputs/external_reid_three_seeds_v1/external_reid_three_seeds_results.zip,file,64722336,2026-12-04T10:50:25+00:00,,,,
+root_01,outputs/r5_m2_plateau_sensitivity_s03/R5_M2_plateau_sensitivity_results.zip,file,1511342,2026-12-03T11:59:28+00:00,,,,
+root_01,outputs/study8_cst_refinement_test_v1/study8_test_results.zip,file,18115105,2026-12-01T13:51:38+00:00,,,,
+root_01,outputs/study8_cst_refinement_v1/study8_validation_results.zip,file,22381591,2026-12-01T13:17:05+00:00,,,,

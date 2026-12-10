@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "dataset_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+  "output_dir": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_R5_M3_roi_statistics/run_20261205_223534_687372",
+  "sessions": [
+    {
+      "dataset_session": "S03",
+      "session": "S1",
+      "elapsed_days": 0
+    },
+    {
+      "dataset_session": "S04",
+      "session": "S2",
+      "elapsed_days": 29
+    },
+    {
+      "dataset_session": "S05",
+      "session": "S3",
+      "elapsed_days": 59
+    },
+    {
+      "dataset_session": "S06",
+      "session": "S4",
+      "elapsed_days": 101
+    },
+    {
+      "dataset_session": "S07",
+      "session": "S5",
+      "elapsed_days": 122
+    }
+  ],
+  "subsets": [
+    "pool",
+    "support"
+  ],
+  "expected_identities": 311,
+  "expected_per_subset": 5,
+  "sharpness_size": 128,
+  "workers": 8,
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "pillow": "11.1.0",
+  "selection": "all stored file entries; no content deduplication",
+  "interpretation": "descriptive ROI-only analysis; no causal claims",
+  "n_read": 15550,
+  "n_errors": 0,
+  "source_modes": {
+    "RGB": 15437,
+    "RGBA": 113
+  },
+  "n_fish_session_rows": 1555,
+  "matplotlib": "3.9.1",
+  "outputs": [
+    "Fig_R5_M3_roi_session_statistics.pdf",
+    "Fig_R5_M3_roi_session_statistics.png",
+    "Table_R2_5_stored_ROI_dimensions.csv",
+    "Table_R2_5_stored_ROI_dimensions.tex",
+    "Table_R5_M3_session_statistics.csv",
+    "Table_R5_M3_session_statistics.tex",
+    "figure_caption.txt",
+    "fish_session_statistics.csv",
+    "image_read_errors.csv",
+    "inventory.csv",
+    "inventory.json",
+    "methods_and_interpretation.txt",
+    "roi_image_statistics.csv",
+    "run_manifest.json",
+    "session_summary_long.csv",
+    "stored_roi_dimensions_long.csv"
+  ],
+  "elapsed_seconds": 16.12
+}

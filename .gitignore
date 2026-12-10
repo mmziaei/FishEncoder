@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+*.tmp
+*.partial
+/runs/
+/results_regenerated/
+/.cache/

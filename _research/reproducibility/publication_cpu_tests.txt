@@ -1,0 +1,13 @@
+test_commands_are_isolated_and_explicit (test_publication_interface.PublicationInterface.test_commands_are_isolated_and_explicit) ... ok
+test_data_missing_fails (test_publication_interface.PublicationInterface.test_data_missing_fails) ... ok
+test_source_bytes (test_publication_interface.PublicationInterface.test_source_bytes) ... ok
+test_complete_and_lock_selection (test_reviewer_logic.Reports.test_complete_and_lock_selection) ... ok
+test_missing_and_duplicate_rejected (test_reviewer_logic.Reports.test_missing_and_duplicate_rejected) ... ok
+test_reference (test_reviewer_logic.Reports.test_reference) ... ok
+test_resume (test_reviewer_logic.Reports.test_resume) ... ok
+test_runtime_early_exit (test_reviewer_logic.S8.test_runtime_early_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.183s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "active": [
+    {
+      "job": "s2026_f3",
+      "log": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/logs/test/s2026_f3_1796299093788761862.log",
+      "progress": "66 tested epochs"
+    },
+    {
+      "job": "s2026_f4",
+      "log": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/logs/test/s2026_f4_1796299098815323148.log",
+      "progress": "57 tested epochs"
+    }
+  ],
+  "completed": 13,
+  "phase": "test",
+  "queued": 0,
+  "resources": {
+    "gpu_free_gib": 76.763671875,
+    "gpu_total_gib": 80.0,
+    "gpu_util_percent": 79.0,
+    "ram_free_gib": 94.95269012451172,
+    "shm_free_gib": 61.4094352722168,
+    "uuid": "GPU-c77f6266-92a7-7d51-57df-c8240a591f55"
+  },
+  "total": 15
+}

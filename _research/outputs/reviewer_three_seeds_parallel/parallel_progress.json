@@ -1,0 +1,25 @@
+{
+  "phase": "CST",
+  "overall_completed": 240,
+  "overall_total": 240,
+  "phase_completed": 180,
+  "phase_total": 180,
+  "active": [],
+  "queued_groups": 0,
+  "elapsed_seconds": 48060.054435558035,
+  "estimated_phase_remaining_seconds": 0.0,
+  "telemetry": {
+    "time": 1795621501.8391414,
+    "host_cpu_percent": 2.327514546965914,
+    "ram_available_gib": 101.36159896850586,
+    "shm_free_gib": 61.34433364868164,
+    "gpu_total_mib": 81920.0,
+    "gpu_used_mib": 593.0,
+    "gpu_util_percent": 0.0,
+    "gpu_power_w": 70.4
+  },
+  "log_directory": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/parallel_logs/CST/20261125_022401",
+  "status": "VALIDATION_COMPLETE",
+  "outer_test_queries_evaluated": false,
+  "selection_lock": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/selection_lock.json"
+}

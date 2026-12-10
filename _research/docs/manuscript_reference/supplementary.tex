@@ -1,0 +1,3201 @@
+\documentclass[final,3p,times,authoryear]{elsarticle}
+
+% Same font, citations and bibliography style as the main manuscript.
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{microtype}
+\usepackage[section]{placeins}
+\usepackage[hidelinks]{hyperref}
+
+% Standalone supplementary numbering (independent of the main paper).
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+
+% Avoid forced [H] placement; floats stay near their first mention,
+% and the section barriers prevent tables/figures entering a new topic.
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.94}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.65}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\setlength{\intextsep}{12pt plus 3pt minus 3pt}
+
+\begin{document}
+
+\begin{frontmatter}
+\title{Supplementary Material for:\\[0.25em]
+Longitudinal rainbow trout re-identification over growth periods: learning adaptable visual representations}
+\end{frontmatter}
+
+\noindent\textbf{Scope of the supplementary material.}
+This document accompanies the main manuscript and provides additional
+FishEncoder configuration details, training diagnostics, ablation results,
+temporal-trend analyses, computational measurements, comparisons with
+previous studies, and qualitative retrieval examples. Sections, figures, and tables are numbered independently
+with an ``S'' prefix. PST denotes per-session training; CST denotes
+cross-session transfer; ROI denotes region of interest.
+Image Rank-1 evaluates individual query images against
+individual gallery images, whereas score-fused Rank-1
+(five frames) averages cosine-similarity scores from five
+query images against normalized gallery identity centroids
+before assigning one identity. In the five-image reference
+gallery, the number of relevant gallery images per query is
+\(R=5\), so \(\mathrm{mAP}@R\) corresponds to \(\mathrm{mAP}@5\).
+The detailed retrieval formulations and the separate effects
+of query fusion and gallery aggregation are reported in
+Sections~S7 and S10, respectively.
+
+\section{FishEncoder architecture and encoder ablation}
+\label{sec:supp_fishencoder}
+
+\subsection{Detailed FishEncoder configuration}
+\label{sec:supp_fishencoder_architecture}
+
+FishEncoder uses a ConvNeXt-Small backbone \citep{liu2022convnet}, with its
+stride-8 representation selected to retain fine-grained visual information.
+MixStyle \citep{zhou2024mixstyle} regularizes feature statistics during
+training, and GeM pooling and BNNeck are used to construct the retrieval
+embedding \citep{radenovic2019gem,luo2020bnneck}.
+Table~\ref{tab:fishencoder_architecture} specifies the resulting configuration.
+PST and CST use the same inference architecture; they differ in the way the
+encoder is trained and updated across sessions.
+
+\begin{table}[!htbp]
+\centering
+\caption{Detailed FishEncoder configuration for PST and CST. Inputs are
+$128\times128$-pixel RGB crops; S8 is the stride-8 ConvNeXt feature map.
+Tensor sizes are channels $\times$ height $\times$ width. The final
+configuration is denoted \texttt{s8\_mixstyle\_gem\_bn}.}
+\label{tab:fishencoder_architecture}
+
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}p{2.0cm}
+>{\centering\arraybackslash}p{0.8cm}
+>{\centering\arraybackslash}p{2.0cm}
+>{\raggedright\arraybackslash}X
+>{\raggedright\arraybackslash}p{2.9cm}
+@{}
+}
+\toprule
+\textbf{Block} &
+\textbf{Stride} &
+\textbf{Output tensor} &
+\textbf{Main operation} &
+\textbf{Key setting} \\
+\midrule
+
+ConvNeXt-Small S8 &
+8 &
+$192\times16\times16$ &
+Pretrained ConvNeXt-Small backbone with the stride-8 feature map selected
+as the final backbone representation &
+\texttt{convnext\_small.}\newline
+\texttt{fb\_in22k\_ft\_in1k} \\
+
+MixStyle &
+8 &
+$192\times16\times16$ &
+Feature-statistic mixing applied to the S8 representation during training &
+$p_{\mathrm{ms}}=0.5$, $\alpha=0.3$ \\
+
+Projection &
+8 &
+$512\times16\times16$ &
+Bias-free $1\times1$ convolution ($192\!\rightarrow\!512$) &
+No intermediate activation or normalization \\
+
+GeM &
+-- &
+$512$-D &
+Channel-wise generalized-mean pooling &
+Effective $p_c$ progressively increased from 1 toward 4
+during the first 50 epochs; subsequently
+learned with $p_c\in[1,6]$ \\
+
+BNNeck and normalization &
+-- &
+$512$-D &
+\texttt{BatchNorm1d(512)} followed by $\ell_2$ normalization &
+Normalized post-BN descriptor used for retrieval \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table}
+
+\FloatBarrier
+\subsection{Encoder ablation under cross-session validation}
+\label{sec:supp_encoder_ablation}
+
+The revised encoder investigation used a retrospective,
+fixed-validation protocol rather than comparing architectures
+on the reported test queries. Eight candidate encoders were
+evaluated using the same fixed identity folds, three random
+seeds (42, 123, and 2026), and ten forward session pairs spanning 21--122 days.
+PIT-verified recordings began at dataset session S03;
+for simplicity, sessions S03--S07 are denoted as
+$S_1$--$S_5$ throughout the manuscript. The principal comparison below reports
+six configurations targeting backbone resolution, pooling,
+BNNeck, and MixStyle. Two additional exploratory architecture
+variants were included in the locked selection; the complete
+candidate results and selection record are retained in the
+encoder-validation archive.
+
+Each model was trained using pool and support observations
+from training identities in one source session only.
+Checkpoint selection used same-session validation queries
+against the training-plus-validation gallery, as specified
+in Section~S7. For temporal configuration selection, five
+pool images per validation identity from the source session
+formed the gallery, and five support images per validation
+identity from the later session served as queries. The
+primary gallery contained 62--63 identities; the secondary
+diagnostic gallery contained 248--249 training and validation
+identities with the same validation-only queries. Test
+identities were excluded from both temporal validation
+protocols.
+
+Each architecture contributed 60 model checkpoints (four
+source sessions, five folds, and three seeds), giving 480
+checkpoint combinations. For seven candidates, 420 models
+were newly trained; for the existing FishEncoder, 60
+previously trained checkpoints were reused after verification
+of checkpoint hashes, dataset and fold assignments, and
+archived training metadata. All checkpoints were evaluated
+under a common inference protocol. New models used the same
+cached pretrained backbone; historic pretrained weight bytes
+were not separately recorded for the reused models.
+Reevaluation of the 60 reused FishEncoder checkpoints
+yielded 150 forward observations per gallery scope;
+the largest absolute change from the archived
+$\mathrm{mAP}@5$ values was 0.39 percentage points
+across the two scopes. The updated evaluation is therefore
+not assumed to be bit-identical to the earlier runtime.
+
+The selection criterion was mean temporal validation
+$\mathrm{mAP}@5$ under the validation-only gallery protocol,
+averaging the ten pairs and three seeds within each fold
+before averaging the five fold means. Exact ties were
+resolved by the recorded candidate order. The selected
+configuration, \texttt{s8\_mixstyle\_gem\_bn}, achieved
+86.08\% mean $\mathrm{mAP}@5$ and was locked for subsequent
+test evaluation. It had the highest observed mean among all
+eight candidates and was the fold-specific winner in four
+of five folds. These results support retaining the
+FishEncoder architecture in Table~\ref{tab:fishencoder_architecture}
+but do not establish superiority over every alternative.
+The comparison is retrospective because earlier test results
+had already been inspected and the training, validation and
+test fold roles rotate. It is not independent nested
+cross-validation.
+
+\begin{table}[!htbp]
+\centering
+\caption{Temporal validation results for the six principal
+encoder configurations across ten forward pairs. Values are
+means $\pm$ sample SD across five fold-level means, obtained
+by averaging three seeds and ten pairs within each fold.
+The validation-only gallery contains 62--63 identities
+with five reference images per identity. S8 and S16 denote
+stride-8 and stride-16 feature maps, respectively; GAP denotes
+global average pooling. The overall selection summary gives
+each pair equal weight, not each temporal horizon.}
+\label{tab:encoder_ablation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}
+\toprule
+\textbf{Encoder} &
+\shortstack{\textbf{$\mathrm{mAP}@5$}\\\textbf{(\%)}} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+\midrule
+S16 + GAP & $20.21 \pm 0.96$ & $29.16 \pm 1.10$ & $33.72 \pm 0.98$ \\
+S16 + GeM + BNNeck & $62.46 \pm 2.95$ & $70.85 \pm 2.90$ & $73.97 \pm 2.95$ \\
+S8 + GAP & $43.26 \pm 1.93$ & $52.47 \pm 2.47$ & $56.12 \pm 2.46$ \\
+S8 + GAP + BNNeck & $52.10 \pm 2.33$ & $61.13 \pm 2.52$ & $64.97 \pm 2.58$ \\
+S8 + GeM + BNNeck & $82.12 \pm 1.75$ & $87.11 \pm 1.72$ & $88.44 \pm 1.76$ \\
+\textbf{S8 + MixStyle + GeM + BNNeck} & $\mathbf{86.08 \pm 1.53}$ & $\mathbf{90.38 \pm 1.26}$ & $\mathbf{91.82 \pm 1.57}$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+
+\noindent\textbf{Fold-specific temporal validation $\mathrm{mAP}@5$ (\%).}
+The following values give the five seed- and pair-averaged
+fold means underlying the primary selection metric.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}
+\toprule
+Encoder & F1 & F2 & F3 & F4 & F5 \\
+\midrule
+S16 + GAP & 20.50 & 19.44 & 20.57 & 19.08 & 21.47 \\
+S16 + GeM + BNNeck & 61.05 & 59.26 & 61.67 & 63.26 & 67.07 \\
+S8 + GAP & 41.72 & 41.29 & 45.52 & 42.71 & 45.07 \\
+S8 + GAP + BNNeck & 51.34 & 49.12 & 54.05 & 51.13 & 54.85 \\
+S8 + GeM + BNNeck & 79.98 & 81.50 & 82.60 & 81.75 & 84.75 \\
+S8 + MixStyle + GeM + BNNeck & 85.97 & 85.05 & 85.31 & 85.32 & 88.76 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent\textbf{Horizon-specific temporal validation $\mathrm{mAP}@5$ (\%).}
+The means below describe the four session-gap horizons,
+which contain four, three, two, and one forward pairs,
+respectively. They are descriptive and were not used to
+replace the locked equal-pair selection criterion.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+Encoder & H1 & H2 & H3 & H4 \\
+\midrule
+S16 + GAP & 31.23 & 17.32 & 9.40 & 6.46 \\
+S16 + GeM + BNNeck & 84.82 & 63.00 & 36.64 & 23.07 \\
+S8 + GAP & 64.41 & 39.98 & 20.52 & 14.03 \\
+S8 + GAP + BNNeck & 74.73 & 49.47 & 27.63 & 18.40 \\
+S8 + GeM + BNNeck & 96.83 & 86.35 & 63.99 & 46.85 \\
+S8 + MixStyle + GeM + BNNeck & 97.99 & 91.12 & 71.15 & 53.17 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent\textbf{Controlled component comparisons.}
+
+The matched comparisons isolate changes within the
+investigated encoder families rather than constituting a
+complete factorial design. With GAP fixed, switching from
+S16 to S8 increased temporal validation $\mathrm{mAP}@5$
+by $23.05\pm1.50$ percentage points (nominal paired
+95\% CI: [21.18, 24.92]). At S8, adding BNNeck while
+retaining GAP increased $\mathrm{mAP}@5$ by
+$8.84\pm0.84$ points (95\% CI: [7.80, 9.87]).
+Replacing GAP with GeM while retaining S8 and BNNeck
+increased it by $30.02\pm1.58$ points (95\% CI:
+[28.05, 31.98]). Switching from S16 to S8 with GeM
+and BNNeck fixed increased it by $19.66\pm1.88$ points
+(95\% CI: [17.33, 21.99]); adding MixStyle to S8 + GeM
++ BNNeck increased it by $3.96\pm1.23$ points
+(95\% CI: [2.44, 5.48]). All five folds favoured the
+modified configuration in each of these comparisons.
+
+Differences were calculated from the paired fold-level
+means after averaging seeds and the ten forward pairs.
+Intervals are nominal paired $t$ intervals with four
+degrees of freedom; overlapping folds and shared recording
+sessions limit independence, and no multiplicity correction
+was applied. The comparison evaluates the inclusion of
+MixStyle at its fixed settings ($p_{\mathrm{ms}}=0.5$,
+$\alpha=0.3$), not the separate optimization of these
+hyperparameters or of the fixed CLAHE settings.
+
+\noindent\textbf{GAP baseline diagnostics.}
+The original single-seed test ablation reported
+12.57\% $\mathrm{mAP}@5$ for the stride-16 GAP configuration.
+In the revised three-seed investigation, the same architectural
+configuration achieved $89.30\pm0.92\%$ in same-session
+validation but $20.21\pm0.96\%$ in forward validation using
+the validation-only gallery. With the larger training-plus-
+validation gallery, the corresponding means were
+$86.03\pm0.86\%$ and $14.76\pm0.82\%$. At the 122-day
+interval, the validation-only result was $6.46\pm0.61\%$.
+These findings show that low temporal performance persists
+after repeated training and is not representative of
+within-session retrieval performance.
+
+At the selected GAP checkpoints, the mean recorded positive
+and negative prototype distances were 0.271 and 1.404,
+respectively, and the mean recorded triplet-violation fraction
+was 0.57\%. These diagnostics are consistent with learning
+within-session identity separation, but do not by themselves
+establish reliable representations across sessions. Coarser
+spatial features and global averaging may attenuate local
+identity cues, although the biological mechanism was not
+directly isolated. The controlled comparisons above provide
+empirical evidence for the relevance of the stride-8
+representation, BNNeck, and GeM pooling.
+
+Same-session validation scores should be interpreted
+in the context of the protocol described in Section~S7.
+\medskip
+\noindent\textbf{Full-gallery temporal test evaluation.}
+
+Following configuration selection, the locked checkpoints
+were evaluated using the full 311-identity gallery and
+held-out test queries across the same ten forward session
+pairs, five identity-disjoint folds, and three random seeds.
+The selected encoder remained unchanged after testing.
+The remaining configurations were evaluated for descriptive
+architectural comparisons.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}
+\toprule
+\textbf{Encoder} &
+\shortstack{\textbf{$\mathrm{mAP}@5$}\\\textbf{(\%)}} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+\midrule
+S16 + GAP
+& $12.28 \pm 0.98$
+& $19.75 \pm 1.79$
+& $23.68 \pm 2.42$ \\
+
+S16 + GeM + BNNeck
+& $53.79 \pm 2.32$
+& $63.14 \pm 2.82$
+& $66.86 \pm 3.41$ \\
+
+S8 + GAP
+& $31.20 \pm 1.28$
+& $40.73 \pm 1.49$
+& $44.87 \pm 1.80$ \\
+
+S8 + GAP + BNNeck
+& $41.53 \pm 1.48$
+& $51.74 \pm 2.10$
+& $56.58 \pm 2.35$ \\
+
+S8 + GeM + BNNeck
+& $75.24 \pm 1.73$
+& $81.68 \pm 1.91$
+& $83.73 \pm 1.97$ \\
+
+\textbf{S8 + MixStyle + GeM + BNNeck}
+& $\mathbf{80.97 \pm 1.55}$
+& $\mathbf{86.40 \pm 1.61}$
+& $\mathbf{88.52 \pm 1.78}$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Values are means $\pm$ sample SD across five fold-level
+means, obtained by averaging the ten forward pairs and
+three random seeds within each fold.
+
+The S16 + GAP configuration achieved $82.68\pm1.08\%$
+$\mathrm{mAP}@5$ in within-session test evaluations,
+compared with $12.28\pm0.98\%$ across forward temporal
+evaluations. The latter is consistent with the previously
+reported single-seed result of 12.57\%, providing
+additional evidence that its low temporal performance
+persists across repeated training runs.
+
+With GAP fixed, replacing S16 with S8 improved test
+$\mathrm{mAP}@5$ by $18.92\pm1.28$ percentage points
+(nominal paired 95\% CI: [17.33, 20.51]).
+Adding BNNeck at S8 increased performance by
+$10.32\pm1.35$ points (95\% CI: [8.64, 12.01]),
+while replacing GAP with GeM increased performance
+by $33.71\pm1.39$ points (95\% CI: [31.99, 35.44]).
+With GeM and BNNeck fixed, replacing S16 with S8
+improved $\mathrm{mAP}@5$ by $21.45\pm2.35$ points
+(95\% CI: [18.52, 24.37]). Adding MixStyle to
+S8 + GeM + BNNeck yielded a further improvement of
+$5.73\pm0.64$ points (95\% CI: [4.93, 6.53]).
+All five folds favoured the modified configuration
+in each comparison.
+
+The consistency of these descriptive validation and
+test comparisons supports retaining the adopted
+FishEncoder architecture. However, the retrospective
+study design precludes interpreting these results as
+an independent confirmatory evaluation.
+
+\FloatBarrier
+\subsection{Qualitative feature attribution of FishEncoder}
+\label{sec:supp_fishencoder_attribution}
+
+Figure~\ref{fig:supp_fishencoder_gradcam} illustrates FishEncoder feature
+attribution with guided backpropagation \citep{springenberg2015striving}
+and Grad-CAM \citep{selvaraju2017gradcam}. Guided backpropagation highlights
+fine-scale pigmentation and texture structure. Grad-CAM at stride 4 provides
+finer spatial localization, while the stride-8 map emphasizes broader
+pigmentation-rich regions of the flank. These results are qualitative
+illustrations of model responses, not independent evidence that particular
+spots are causal identity markers.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=0.58\textheight,
+        keepaspectratio
+    ]{S8_mixstyle.png}
+    \caption{Qualitative FishEncoder feature attribution on a fish ROI:
+(a) input image, (b) guided-backpropagation saliency, (c) Grad-CAM at the
+intermediate stride-4 representation, and (d) Grad-CAM at the stride-8
+representation used for retrieval. Responses highlight pigmentation-rich
+flank regions, but do not establish that individual spots are causal
+biological markers.}
+    \label{fig:supp_fishencoder_gradcam}
+\end{figure}
+
+\FloatBarrier
+\section{Additional training diagnostics}
+\label{sec:supp_training_diagnostics}
+
+Figure~\ref{fig:s1_s2_learning_curves} shows representative training loss
+and same-session validation \(\mathrm{mAP}@5\) for the five identity-disjoint
+PST folds trained on \(S_1\). Validation used images from the source session,
+without accessing later sessions. Checkpoint selection
+prioritized \(\mathrm{mAP}@R\), followed by
+alignment--uniformity \citep{wang2020alignment}
+when the primary scores were within the specified
+tolerance. RankMe \citep{garrido2023rankme} was
+included as a tertiary criterion for resolving
+remaining geometry ties. Diamond markers indicate
+the selected checkpoints rather than necessarily
+the final training epochs.
+
+The checkpoint-selection audit recorded the final
+selection reason for all 480 PST model combinations
+investigated in Section~S1.2. Across all eight candidate
+architectures, 201 of 480 final selections were recorded
+as geometry-based tie-breaks.
+
+For the six principal configurations in Table~S2
+(in table order), the corresponding counts were 0, 12,
+4, 6, 42, and 48 out of 60 checkpoints per configuration.
+
+For the adopted FishEncoder under PST, 48 of the 60
+final checkpoint selections (80\%) were determined
+by the alignment--uniformity tie-breaker, while the
+remaining 12 were determined by the primary retrieval
+criterion.
+
+For the adopted replay-restricted CST formulation,
+35 of the 45 final selections (77.78\%) were determined
+by alignment--uniformity and 10 by the primary
+retrieval criterion. These selections comprise three
+training seeds, five identity folds, and three
+adaptation stages.
+
+RankMe was retained as the tertiary checkpoint-selection
+criterion but was not decisive in any final selection
+under either adopted protocol. To investigate this
+observation, intermediate checkpoint-selection
+decisions were additionally examined for the 15 PST
+diagnostic retraining runs described in Section~S11
+and the 45 adopted CST training runs.
+
+No eligible geometry tie was observed in the PST
+diagnostic runs, while only one occurred in the CST
+runs. In the latter case, RankMe did not improve
+relative to the incumbent checkpoint. Consequently,
+no intermediate checkpoint update in these 60 audited
+runs was determined by RankMe.
+
+The limited activation of RankMe reflects the narrow
+geometry tie tolerance under the implemented
+hierarchical rule and does not establish its
+ineffectiveness as an alternative checkpoint-selection
+criterion.
+
+Across the 60 original PST models of the adopted
+encoder, 9,452 of 9,757 eligible training epochs
+(96.87\%) achieved at least 99\% same-session
+validation $\mathrm{mAP}@5$. For the 15 original
+models trained on $S_1$, the corresponding proportion
+was 2,193 of 2,201 epochs (99.64\%).
+
+The sensitivity of temporal test performance to
+alternative checkpoints within this near-saturated
+validation regime is examined separately in
+Section~\ref{sec:supp_checkpoint_sensitivity}.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=0.54\textheight,
+        keepaspectratio
+    ]{identity_fold_learning_curves.png}
+    \caption{Representative PST learning curves for the five identity-disjoint
+folds trained on \(S_1\). Light curves show training loss (left axis)
+and darker curves show same-session validation \(\mathrm{mAP}@5\)
+(right axis). Diamond markers indicate selected checkpoints, using
+\(\mathrm{mAP}@R\) as the primary selection criterion,
+alignment--uniformity as the secondary criterion,
+and RankMe as the tertiary criterion for resolving
+remaining geometry ties.}
+    \label{fig:s1_s2_learning_curves}
+\end{figure}
+
+\section{Ablation analysis of cross-session transfer components}
+\label{sec:cst_ablation}
+
+The initial exploratory six-way CST ablation compared sequential
+versus fresh student initialization, cumulative replay, and
+teacher-guided embedding distillation. These historical results
+were obtained using the test identities and are retained to
+document the original investigation. They were not used as the
+selection criterion in the subsequent temporal validation
+comparison reported in Supplementary Section~S8.
+
+All configurations used the same FishEncoder architecture, identity folds,
+validation protocol, and six forward adaptation--test pairs. Replay-enabled
+configurations shared the same fixed exemplars.
+Table~\ref{tab:cst_ablation} reports the matched results.
+Sequential initialization starts the student from the preceding selected
+checkpoint; fresh initialization starts a new student from the pretrained
+backbone. Where distillation is enabled, the preceding checkpoint serves as
+a frozen teacher, with a cosine-distance constraint between normalized
+teacher and student embeddings. The identity-discriminative objective remains
+the prototypical triplet loss \citep{doras2020prototypical}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Six-way cross-session transfer (CST) ablation over six matched
+forward adaptation--test pairs and five identity-disjoint folds.
+Values are means $\pm$ standard deviations across the five fold-specific
+means, after averaging the six evaluations within each fold. Here
+\(R=5\), so \(\mathrm{mAP}@R=\mathrm{mAP}@5\).}
+\label{tab:cst_ablation}
+
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.16}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}X
+>{\centering\arraybackslash}p{1.25cm}
+>{\centering\arraybackslash}p{0.95cm}
+>{\centering\arraybackslash}p{0.95cm}
+>{\centering\arraybackslash}p{2.05cm}
+>{\centering\arraybackslash}p{2.05cm}
+>{\centering\arraybackslash}p{2.05cm}
+@{}
+}
+\toprule
+
+\textbf{Configuration} &
+\shortstack{\textbf{Sequential}\\\textbf{init.}} &
+\textbf{Replay} &
+\shortstack{\textbf{Emb.}\\\textbf{distill.}} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{\(\mathrm{mAP}@R\)}\\\textbf{(\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+
+\midrule
+
+Sequential + replay + distillation
+& Yes & Yes & Yes
+& \(93.60 \pm 2.09\)
+& \(89.18 \pm 1.98\)
+& \(95.43 \pm 2.12\) \\
+
+Sequential + replay
+& Yes & Yes & No
+& \(92.01 \pm 1.89\)
+& \(87.20 \pm 1.76\)
+& \(93.93 \pm 2.18\) \\
+
+Sequential + distillation
+& Yes & No & Yes
+& \(93.02 \pm 1.89\)
+& \(88.67 \pm 2.02\)
+& \(94.58 \pm 1.73\) \\
+
+Sequential only
+& Yes & No & No
+& \(92.35 \pm 1.93\)
+& \(88.32 \pm 2.36\)
+& \(93.50 \pm 2.22\) \\
+
+Fresh + replay
+& No & Yes & No
+& \(94.39 \pm 1.63\)
+& \(90.65 \pm 2.70\)
+& \(95.71 \pm 1.38\) \\
+
+\textbf{Fresh + replay + distillation}
+& No & Yes & Yes
+& \(\mathbf{94.85 \pm 1.00}\)
+& \(\mathbf{91.40 \pm 1.75}\)
+& \(\mathbf{96.24 \pm 1.34}\) \\
+
+\bottomrule
+\end{tabularx}
+
+\vspace{1mm}
+
+\begin{minipage}{\linewidth}
+\footnotesize
+\raggedright
+Sequential initialization means that the trainable student was initialized
+from the previously selected checkpoint. In the fresh configurations, a new
+student was initialized from the pretrained backbone at every transition.
+For Fresh + replay + distillation, the previous checkpoint model was used
+only as the frozen teacher. Distillation denotes teacher--student embedding
+distillation; no classification-logit distillation was used.
+\end{minipage}
+
+\end{table}
+
+\FloatBarrier
+
+Among these configurations, fresh initialization with replay and distillation
+produced the highest results for all three metrics:
+\(94.85\pm1.00\%\) Image Rank-1, \(91.40\pm1.75\%\)
+\(\mathrm{mAP}@R\), and \(96.24\pm1.34\%\) Score-fused Rank-1.
+Relative to sequential initialization with replay and distillation,
+fresh initialization improved Image Rank-1 by 1.25 percentage points,
+\(\mathrm{mAP}@R\) by 2.22 points, and Score-fused Rank-1 by 0.81 points.
+The fold-paired \(\mathrm{mAP}@R\) difference was +2.22 points, with a
+descriptive 95\% confidence interval from 0.80 to 3.64 points.
+
+With fresh initialization, adding distillation to replay improved
+\(\mathrm{mAP}@R\) by 0.75 percentage points. With sequential initialization,
+adding distillation to replay improved it by 1.98 points, while adding replay
+to the sequential-only condition changed it by \(-1.13\) points.
+These comparisons are descriptive ablation results; they do not imply that
+all component effects are independent.
+
+Within this initial exploratory ablation, fresh initialization
+with cumulative replay and constant-weight embedding
+distillation achieved the highest observed mean performance
+across all three evaluation metrics. Although adding embedding
+distillation to cumulative replay improved mean retrieval
+performance, the corresponding paired confidence interval
+included zero. These observations motivated further investigation
+of alternative distillation formulations through the temporal
+validation comparison reported in Section~S8.
+
+The paired variability of the historical single-seed
+exploratory ablation was calculated using the five
+fold-level means. Adding constant-weight distillation
+to fresh initialization with replay changed
+$\mathrm{mAP}@5$ by $+0.75\pm1.80$ percentage points
+(nominal paired 95\% CI: [$-1.48$, 2.98]).
+
+For sequential initialization with replay, the
+corresponding distillation contrast was
+$+1.98\pm1.42$ percentage points
+(nominal paired 95\% CI: [0.22, 3.74]).
+Fresh versus sequential initialization with replay
+and distillation changed $\mathrm{mAP}@5$ by
+$+2.22\pm1.14$ percentage points
+(nominal paired 95\% CI: [0.80, 3.64]).
+
+Adding replay to sequential initialization without
+distillation changed $\mathrm{mAP}@5$ by
+$-1.13\pm1.46$ percentage points
+(nominal paired 95\% CI: [$-2.94$, 0.69]).
+
+These historical contrasts are descriptive and belong
+to the original single-seed investigation. They should
+not be interpreted as evidence of the incremental
+contribution of the adopted replay-restricted distillation
+configuration. The revised three-seed test comparisons
+are reported in Section~S9.
+
+\FloatBarrier
+
+\section{Statistical analysis of temporal degradation}
+\label{sec:supp_temporal_trend}
+
+Temporal performance was summarized using the ten PST
+source--test pair means, averaged across three random
+seeds and five identity-disjoint folds per pair.
+Actual elapsed days were used for the descriptive
+Spearman rank correlations, Theil--Sen slopes, and
+ordinary least-squares $R^2$ values reported in
+Table~\ref{tab:supp_pst_day_based_trend}.
+
+Because the ten temporal comparisons share recording
+sessions, these statistics were interpreted as
+descriptive measures of temporal association rather
+than independent-sample inferential evidence.
+Accordingly, no inferential $p$-values are reported.
+
+\begin{table}[!htbp]
+\centering
+\caption{Descriptive association between elapsed time
+and PST retrieval performance across ten overlapping
+session pairs. Each pair is averaged across three
+random seeds and five identity-disjoint folds.
+Theil--Sen slopes are expressed in percentage points
+per 30 days.}
+\label{tab:supp_pst_day_based_trend}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}X
+ccc
+@{}
+}
+\toprule
+
+\textbf{Metric} &
+\shortstack{\textbf{Spearman}\\\textbf{$\rho$}} &
+\shortstack{\textbf{Theil--Sen slope}\\
+\textbf{(pp/30 days)}} &
+\shortstack{\textbf{Ordinary}\\
+\textbf{least-squares $R^2$}} \\
+
+\midrule
+
+Image Rank-1
+& $-0.964$
+& $-13.03$
+& $0.896$ \\
+
+$\mathrm{mAP}@5$
+& $-0.964$
+& $-16.73$
+& $0.932$ \\
+
+Score-fused Rank-1
+& $-0.964$
+& $-11.49$
+& $0.876$ \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table}
+
+Mean $\mathrm{mAP}@5$ across temporal gaps of one,
+two, three, and four sessions was $96.67\%$, $86.22\%$,
+$60.82\%$, and $42.72\%$, respectively.
+
+The observed performance decline differed across
+temporal horizons. Therefore, the Theil--Sen slope
+of $-16.73$ percentage points per 30 days summarizes
+the overall temporal association rather than a constant
+rate of retrieval-performance degradation.
+
+These descriptive statistics characterize performance
+changes associated with elapsed time but do not isolate
+the contributions of biological growth from other
+session-dependent acquisition effects.
+
+\FloatBarrier
+
+\section{Computational efficiency and model-update cost}
+\label{sec:supp_computational_efficiency}
+
+Table~\ref{tab:computational_efficiency} reports the FishEncoder inference
+cost, ROI detection-plus-embedding estimates, and training times measured
+in the reported setup. Encoder inference used FP32 precision with batch size 1
+on an NVIDIA A100 GPU. Five-image processing times are calculated from
+single-image measurements, assuming sequential execution, rather than
+from a separately timed end-to-end five-frame pipeline.
+
+\begin{table}[!htbp]
+\centering
+
+\caption{Computational cost of FishEncoder and the associated pipeline.
+FishEncoder inference was measured in 32-bit floating-point precision
+at batch size 1 on an NVIDIA A100 GPU. Five-image processing times
+are derived from the measured per-image latency assuming sequential
+processing. PST time includes runner and evaluation overhead,
+whereas adopted CST time sums the recorded training-epoch
+times; the runs used parallel training. CST values are mean
+$\pm$ sample SD across 45 seed--fold--transition runs.}
+\label{tab:computational_efficiency}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+
+\begin{tabular}{
+@{}
+l
+@{\hspace{1.0cm}}
+r
+@{}
+}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+
+\multicolumn{2}{@{}l}{\textit{FishEncoder inference}} \\
+
+Input resolution & \(128\times128\) \\
+Embedding dimension & 512 \\
+Registered parameters (M) & 34.18 \\
+Executed retrieval parameters (M) & 1.335 \\
+MACs per ROI (G) & 0.523 \\
+Estimated FLOPs per ROI (G) & 1.047 \\
+Encoder latency (ms/ROI) & $1.556 \pm 0.022$ \\
+Throughput (ROIs/s) & 642.83 \\
+Peak allocated GPU memory (GiB) & 0.149 \\
+Embedding time for five query ROIs (ms) & 7.78 \\
+Reference-gallery size (images) & 1,555 \\
+Reference-gallery size (identity centroids) & 311 \\
+Five-query comparisons (individual images) & 7,775 \\
+Five-query comparisons (identity centroids) & 1,555 \\
+Five-query search, individual gallery (ms)
+& $0.03916 \pm 0.00010$ \\
+Five-query search, centroid gallery (ms)
+& $0.02788 \pm 0.00081$ \\
+
+\midrule
+
+\multicolumn{2}{@{}l}{\textit{Detection + embedding pipeline}} \\
+
+YOLO OBB latency (ms/image) & 12.26 \\
+YOLO OBB time for five images (ms) & 61.30 \\
+FishEncoder time for five ROIs (ms) & 7.78 \\
+Detection + embedding, five images (ms) & 69.08 \\
+
+\midrule
+
+\multicolumn{2}{@{}l}{\textit{Model updating}} \\
+
+PST training time per fold/update (min) & 15.22 \\
+CST recorded epoch-training time per fold/transition (min) & \(31.76\pm7.70\) \\
+CST mean epoch-training time (s) & \(13.45\pm3.47\) \\
+CST peak recorded allocated memory (GiB) & \(1.4835\pm0.0004\) \\
+
+\bottomrule
+\end{tabular}
+
+\vspace{0.8mm}
+
+\begin{minipage}{\linewidth}
+\footnotesize\raggedright
+\textit{Note.} Gallery embeddings were precomputed.
+The numbers of similarity comparisons distinguish matching
+against individual gallery embeddings from matching against
+normalized gallery identity centroids. Centroids can be
+constructed in advance for a fixed encoder and reference
+gallery. Similarity-search latency was separately benchmarked with
+precomputed synthetic normalized embeddings. Five-image
+component-time estimates assume sequential processing.
+\end{minipage}
+
+\end{table}
+
+\FloatBarrier
+
+The registered parameter count includes inactive deeper
+backbone modules and the classifier. Executed parameters
+were verified through module execution and embedding
+dependency analysis. MACs include convolutional and
+linear operations, with two FLOPs counted per MAC.
+Normalization, pooling, activation functions, and other
+elementwise operations are excluded from this estimate.
+Latency measurements used preallocated synthetic GPU
+inputs, with 50 warm-up iterations and ten repetitions
+of 100 forward passes. Gallery-search latency was
+measured separately using precomputed synthetic
+normalized embeddings. The combined detection and
+embedding times are estimates derived from separately
+measured component latencies.
+
+The estimated five-image detection-plus-embedding time of
+69.08 ms is the sum of separately measured components; it
+excludes search, preprocessing, data transfer and acquisition.
+The CST update-cost statistics use the 45 training
+histories of the adopted CST formulation (three seeds, five folds, three stages).
+Per-run times are sums of logged training-epoch durations;
+mean epoch times and per-run maximum allocated memory are
+summarized across runs. These are not end-to-end update
+latencies. The archived PST total includes runner and
+evaluation overhead, and concurrency and runtime conditions
+may differ; the values are not a controlled speed comparison.
+
+\FloatBarrier
+
+\section{Comparison with prior image-based fish re-identification methods}
+\label{sec:supp_prior_comparison}
+
+Table~\ref{tab:temporal_reid_comparison} places the longitudinal results
+in the context of previously published image-based identification studies.
+The original studies are cited in the first column and in the discussion
+below. Because species, numbers of individuals, acquisition settings, time
+intervals, and metrics differ, the table is a contextual comparison rather
+than a directly controlled performance benchmark.
+
+\begin{table}[!htbp]
+\centering
+\caption{Contextual comparison of longitudinal image-based fish
+identification studies. For this study, PST denotes per-session training and
+CST denotes cross-session transfer. Species, sample sizes, image acquisition,
+evaluation protocols, and performance metrics differ among studies;
+reported values must not be interpreted as directly comparable.}
+\label{tab:temporal_reid_comparison}
+
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.08}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}p{2.45cm}
+>{\raggedright\arraybackslash}p{2.50cm}
+>{\centering\arraybackslash}p{1.45cm}
+>{\centering\arraybackslash}p{1.30cm}
+>{\raggedright\arraybackslash}X
+@{}
+}
+\toprule
+
+\textbf{Study} &
+\textbf{Species} &
+\textbf{Individuals} &
+% \shortstack{\textbf{Interval}\\\textbf{(days)}} &
+\textbf{Interval} &
+\textbf{Performance} \\
+
+\midrule
+
+\citet{bekkozhayeva2021automatic}
+&
+Sumatra barb (\textit{Puntigrus tetrazona})
+&
+25
+&
+$\sim$60
+&
+88.0\% accuracy \\
+
+\citet{cisar2021computer}
+&
+Atlantic salmon (\textit{Salmo salar})
+&
+30
+&
+$\sim$180
+&
+\begin{tabular}[t]{@{}l@{}}
+100\% tent\\
+70\% aquarium$^{a}$
+\end{tabular}
+\\
+
+\citet{bekkozhayeva2022image}
+&
+Common carp (\textit{Cyprinus carpio})
+&
+32
+&
+$\sim$90
+&
+90.32\% accuracy$^{b}$ \\
+
+\citet{mcivor2024photoid}
+&
+Blue-spotted ribbontail ray (\textit{Taeniura lymma})
+&
+161$^{c}$
+&
+Up to 496
+&
+90.32\% TPR; AUC = 0.98$^{c}$ \\
+
+% \citet{puchalla2025zebrafish}
+% &
+% Zebrafish (\textit{Danio rerio})
+% &
+% 5
+% &
+% 18
+% &
+% $\geq95\%$ average test accuracy$^{d}$ \\
+
+% \midrule
+
+
+\citet{puchalla2025zebrafish}
+&
+Zebrafish (\textit{Danio rerio})
+&
+5
+&
+18
+&
+$\geq95\%$ average test accuracy$^{d}$ \\
+
+\citet{shi2024aging}
+&
+Masu salmon (\textit{Oncorhynchus masou})
+&
+NR$^{g}$
+&
+$\sim$18 mo
+&
+73.2\% Top-1; 92.7\% Top-5
+(S1--S4) \\
+
+\citet{wang2026fishmae}
+&
+Pearl gentian grouper
+(\textit{E. fuscoguttatus} $\times$
+\textit{E. lanceolatus})
+&
+30
+&
+$>$5 mo
+&
+91.6\% mAP; 92.3\% Rank-1
+(main benchmark).\newline
+86.1\% multi-ID; 94.7\% single-ID
+(cross-temporal)$^{h}$ \\
+
+\midrule
+
+
+\multirow[t]{3}{*}{\textbf{Present study}}
+&
+\multirow[t]{3}{2.50cm}{%
+\raggedright
+\textbf{Rainbow trout}\newline
+(\textit{Oncorhynchus mykiss})}
+&
+\multirow[t]{3}{*}{\textbf{311}}
+&
+30.5$^{e}$
+&
+\textbf{PST}: 99.46\% Score-fused Rank-1\newline
+96.67\% \(\mathrm{mAP}@5\)
+\\[2pt]
+
+&
+&
+&
+122
+&
+\textbf{PST}: $55.83 \pm 3.48$\% Score-fused Rank-1\newline
+$42.72 \pm 2.77$\% \(\mathrm{mAP}@5\)
+\\[2pt]
+
+&
+&
+&
+93$^{f}$
+&
+\textbf{CST}: $86.59 \pm 3.65$\% Score-fused Rank-1\newline
+$74.74 \pm 3.89$\% \(\mathrm{mAP}@5\)
+\\
+
+\bottomrule
+\end{tabularx}
+
+\vspace{0.6mm}
+
+\begin{minipage}{\linewidth}
+\footnotesize
+\raggedright
+\textit{Notes.} PST, per-session training; CST, cross-session transfer.
+$^{a}$Six-month results for the dot-based method: 100\% using controlled out-of-water tent images and 70\% using aquarium images.
+$^{b}$Best-performing scale-pattern region at the longest longitudinal comparison.
+$^{c}$Of 161 identified individuals, 29 were physically recaptured.
+The maximum recapture interval was 496 days. The reported 90.32\%
+is the true-positive rate from the I$^3$S ROC analysis.
+$^{d}$Experiment-averaged test accuracy using rolling-window updating over the 18-day first-to-last imaging interval.
+$^{e}$Mean interval across the four consecutive-session comparisons
+(range: 21--42 days).
+$^{f}$Longest forward CST horizon, measured from the latest labelled
+session (S2) to the future test session (S5); the complete longitudinal
+experiment covered 122 days. $^{g}$NR, number of unique individuals not explicitly
+reported in the cited AgCo article.
+$^{h}$FishMAE reports mAP and Rank-1 for its main benchmark,
+whereas multi-ID and single-ID accuracies refer to separate
+cross-temporal evaluations over nine sessions.
+Unless otherwise specified, intervals are expressed in days;
+mo denotes months. Temporal intervals follow the definitions
+used in the respective studies and are not directly equivalent.
+\end{minipage}
+
+\end{table}
+
+\FloatBarrier
+
+% The aquaculture cohorts reported over approximately 60--180 days in the
+% listed studies contained 25--32 individuals
+% \citep{bekkozhayeva2021automatic,cisar2021computer,bekkozhayeva2022image}.
+% For the blue-spotted ribbontail ray, 161 identified animals were reported,
+% although only 29 were physically recaptured, with a maximum interval of
+% 496 days \citep{mcivor2024photoid}. In comparison, the present dataset
+% followed 311 rainbow trout over 122 days. The differences in gallery size,
+% species, and acquisition conditions prevent a like-for-like accuracy ranking.
+
+
+Earlier longitudinal aquaculture studies covering
+approximately 60--180 days reported cohorts of
+25--32 individuals
+\citep{bekkozhayeva2021automatic,
+cisar2021computer,bekkozhayeva2022image}.
+More recent studies have investigated temporal
+robustness over longer periods. AgCo used
+contrastive representation learning to identify
+masu salmon across four seasonal observations
+from spring 2020 to autumn 2021
+\citep{shi2024aging}. FishMAE combined masked
+autoencoder pretraining with discriminative
+fine-tuning and evaluated 30 pearl gentian
+groupers, including cross-temporal comparisons
+across nine sessions spanning more than
+five months \citep{wang2026fishmae}.
+
+For the blue-spotted ribbontail ray,
+161 identified animals were reported, although
+only 29 were physically recaptured, with a
+maximum interval of 496 days
+\citep{mcivor2024photoid}. In comparison,
+the present study followed 311 PIT-verified
+rainbow trout over 122 days and evaluated
+temporal degradation and supervised
+cross-session adaptation using fixed
+identity-disjoint folds and a full-population
+retrieval gallery. Differences in species,
+acquisition conditions, temporal protocols,
+gallery sizes, and evaluation metrics prevent
+direct performance rankings across studies.
+
+In the present study, PST achieved $99.46\%$ score-fused Rank-1 and $96.67\%$ $\mathrm{mAP}@5$ over the four
+consecutive-session comparisons (mean interval of
+30.5 days). At the longest temporal interval of
+122 days, these values decreased to $55.83\pm3.48\%$
+and $42.72\pm2.77\%$, respectively.
+
+At the longest CST forward interval of 93 days,
+Score-fused Rank-1 reached $86.59\pm3.65\%$, while
+$\mathrm{mAP}@5$ reached $74.74\pm3.89\%$.
+Relative to the matched PST comparison between
+$S_2$ and $S_5$, these values represent improvements
+of 9.44 and 9.74 percentage points, respectively.
+All reported results for the present study summarize
+three random seeds and five identity-disjoint folds.
+
+In a different experimental setting, rolling-window
+updating maintained experiment-averaged test accuracy
+of at least 95\% in five zebrafish over 18 days
+\citep{puchalla2025zebrafish}.
+
+Taken together, these comparisons illustrate why
+longitudinal re-identification should be assessed
+using explicit temporal intervals and clearly specified
+gallery and model-update protocols, rather than direct
+performance rankings across different experimental
+settings.
+
+
+\FloatBarrier
+\section{Training, preprocessing, and model-selection specifications}
+\label{sec:supp_training_specifications}
+
+Table~\ref{tab:supp_training_specifications} summarizes the
+optimization and model-selection settings for per-session training
+(PST) and cross-session transfer (CST). The two strategies use the
+same selected FishEncoder inference architecture but differ in
+their optimization schedules and available training observations.
+
+\begin{table}[!htbp]
+\centering
+\caption{Training and model-selection specifications for PST and
+CST. Values correspond to the recorded configurations used
+for the three-seed PST experiments and the selected
+replay-restricted CST experiments.}
+\label{tab:supp_training_specifications}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+
+\begin{tabularx}{\linewidth}{@{}
+>{\raggedright\arraybackslash}X
+>{\centering\arraybackslash}p{2.1cm}
+>{\centering\arraybackslash}p{2.1cm}
+@{}}
+\toprule
+\textbf{Parameter} & \textbf{PST} & \textbf{CST} \\
+\midrule
+Optimizer & AdamW & AdamW \\
+Initial learning rate & $3\times10^{-4}$ & $3\times10^{-4}$ \\
+Minimum learning rate & $10^{-6}$ & $5\times10^{-6}$ \\
+Maximum epochs & 300 & 400 \\
+Weight decay & $5\times10^{-4}$ & $10^{-4}$ \\
+LR schedule & Cosine & Cosine \\
+LR warm-up epochs & 10 & 5 \\
+Initial backbone freeze & None & 3 epochs \\
+AMP & Enabled & Enabled \\
+Identity sampling ($P\times K$) & $32\times2$ & $32\times2$ \\
+Effective batch size & 64 & 64 \\
+Gradient accumulation & 1 & 1 \\
+Gradient clipping & 5.0 & 3.0 initially; 5.0 thereafter \\
+Prototype-triplet margin & 1.0 & 1.0 \\
+Prototype-triplet weight & 1.0 & 1.0 \\
+Current-session training subsets & Pool + support & Pool \\
+Current-session images per identity & 10 & 5 \\
+Replay exemplars per earlier session & -- & 4 per identity \\
+Replay selection & -- & Sorted file paths \\
+Replay identity labels & -- & Retained \\
+Training seeds & 42, 123, 2026 & 42, 123, 2026 \\
+Embedding-distillation scope & -- & Historical replay only \\
+KD reduction & -- & Mean over replay images \\
+Initial embedding-distillation weight & -- & 0.06 \\
+Constant KD period (epochs) & -- & 1--10 \\
+Linear KD decay (epochs) & -- & 11--49 \\
+KD disabled from epoch & -- & 50 \\
+Minimum selection epoch & 30 & 30 \\
+Early-stopping patience & 50 & 50 \\
+Primary selection metric & mAP@5 & mAP@5 \\
+Primary-score tolerance & $10^{-4}$ & $10^{-4}$ \\
+Geometry tie-break threshold & $10^{-5}$ & $10^{-5}$ \\
+RankMe tie-break threshold & $10^{-3}$ & $10^{-3}$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The replay memory retains four of the five pool images
+per training identity from each preceding session.
+This setting preserves most of the available historical
+pool observations while reducing the number of images
+relative to retaining the complete pool and support sets
+from all earlier sessions.
+
+Replay size, the prototypical triplet margin, MixStyle
+parameters, and CLAHE parameters were held fixed during
+the distillation configuration investigation to maintain
+comparability across configurations. These settings were
+inherited from the original experimental configuration
+and were not independently optimized in the subsequent
+distillation study. The encoder comparison in Section~S1.2
+evaluates the inclusion of MixStyle at the inherited
+settings, not a separate search over its probability or
+Beta-distribution parameter. CLAHE was held fixed.
+
+In contrast, the embedding-distillation coefficient
+and its formulation were investigated through the
+temporal validation comparison reported in Section~S8.
+
+\subsection{Shared encoder and GeM configuration}
+
+The backbone was initialized with ImageNet-pretrained
+weights \citep{deng2009imagenet}.
+The selected FishEncoder uses the pretrained ConvNeXt-Small
+stem and stride-8 feature representation, followed by
+MixStyle, a bias-free $1\times1$ projection from 192 to
+512 channels, channel-wise generalized-mean (GeM) pooling,
+BNNeck, and $\ell_2$ normalization. MixStyle is applied to
+stride-8 features during training with probability 0.5
+and Beta-distribution parameter $\alpha=0.3$; it is
+inactive during inference.
+
+GeM uses one learnable pooling exponent per output channel.
+Although the GeM parameter vector is constructed with an
+initial value of $p_c=3$, the training loop explicitly
+overwrites these values at the beginning of each of the
+first 50 epochs using
+
+\begin{equation}
+p_c^{(e)}=1+3\frac{e}{50},
+\qquad e=0,\ldots,49.
+\end{equation}
+
+Thus, the effective pooling exponent starts at 1 and is
+progressively increased toward 4. After this warm-up
+period, the exponents continue to be optimized through
+backpropagation. During the forward pass, each exponent
+is constrained to the interval $[1,6]$. The same
+GeM schedule is applied in PST and CST.
+
+\subsection{Preprocessing and data augmentation}
+
+Contrast-limited adaptive histogram equalization (CLAHE)
+is applied to the luminance channel in CIELAB colour
+space before resizing and normalization. The clip limit
+is 1.5 and the tile grid is $8\times8$. The probability
+of applying CLAHE is 0.5 during training and 1.0 during
+validation and testing.
+
+The elongated ROI crops are mapped to square inputs
+through direct bicubic resizing, without aspect-ratio
+preserving padding. During training, images are initially
+resized to $144\times144$ pixels and subsequently processed
+using a random resized crop to $128\times128$ pixels,
+with a crop-area scale of $[0.95,1.0]$ and an aspect-ratio
+range of $[0.95,1.05]$.
+Additional augmentations include mild affine and
+perspective transformations, upper-body deformation,
+soft polygonal attenuation, illumination and gamma
+adjustments, colour jitter, synthetic reflections,
+resampling, blur, JPEG compression, and Gaussian noise.
+No horizontal or vertical flipping is applied. 
+
+Fourier-domain augmentation is also applied with probability
+0.5, using a low-frequency region parameter sampled from
+$[0.02,0.06]$ and a mixing coefficient sampled from
+$[0.5,0.8]$. Its internal style bank is constructed from
+training images; no external validation or test images
+are supplied as style references.
+
+Validation and test images undergo deterministic CLAHE,
+bicubic resizing to $128\times128$, conversion to tensors,
+and ImageNet normalization.
+
+\subsection{Validation and checkpoint selection}
+
+Five identity-disjoint folds are used, with three folds
+assigned to training, one to validation, and one to
+testing in each cross-validation run. The identity
+assignments remain fixed across sessions and methods.
+
+For PST trained on session $S_t$, the validation gallery
+contains five pool images per training and validation
+identity from $S_t$. Validation queries consist of the
+five support images per validation identity from $S_t$.
+
+For CST updated on session $S_{t+1}$, the validation
+gallery contains the corresponding pool images from
+$S_{t+1}$ for training and validation identities.
+Validation queries consist of support images belonging
+to validation identities in $S_{t+1}$.
+
+The pool and support subsets are disjoint at the file level.
+Of the 15,550 ROI file entries, 15,285 distinct image-content
+hashes were identified. A total of 137 hashes were shared
+between the pool and support subsets, involving 106
+fish--session groups and 92 individuals. No identical
+image-content hash crossed an identity or recording-session
+boundary. Such within-session overlap may influence
+validation scores and checkpoint selection; its effect
+was not assessed separately.
+The primary checkpoint-selection criterion is
+image-level $\mathrm{mAP}@5$. When the primary-score
+tie-breaking condition is satisfied, a lower
+alignment--uniformity score (the sum of alignment
+and uniformity) is preferred.
+
+RankMe, an entropy-based measure of the effective
+rank of the validation embedding matrix, is considered
+only when the primary-score tie-breaking condition
+is satisfied and the geometry score differs from
+that of the incumbent checkpoint by no more than
+$10^{-5}$.
+
+The primary-score tolerance is $10^{-4}$, the
+geometry improvement and tie tolerance is $10^{-5}$,
+and the minimum required RankMe improvement is
+$10^{-3}$.
+
+The primary-score tolerance corresponds to 0.01
+percentage points and is distinct from the absolute
+validation $\mathrm{mAP}@5\geq99\%$ threshold used
+to characterize validation saturation.
+
+The frequency of checkpoint-selection decisions and
+the limited activation of the tertiary criterion are
+reported in Section~S2. The retrospective sensitivity
+analysis in Section~\ref{sec:supp_checkpoint_sensitivity}
+additionally examines alternative checkpoints within
+the validation plateau and the primary-metric tie band.
+
+Checkpoint selection begins at epoch 30. Training
+terminates after 50 consecutive eligible epochs
+without an improvement under the hierarchical
+selection rule, or when the maximum epoch limit
+is reached.
+
+For the final forward evaluation, held-out test
+identities provide query observations from later
+recording sessions. These queries are matched
+against a full-population gallery containing five
+reference images for each of the 311 enrolled
+identities from the latest labelled source or
+adaptation session. Future-session test queries
+are not used for model updating or checkpoint
+selection.
+
+\subsection{Retrieval metrics and score-level fusion}
+\label{sec:supp_retrieval_metrics}
+
+Let $g_{k,j}\in\mathbb{R}^{512}$ denote the
+$\ell_2$-normalized embedding of reference image $j$
+belonging to gallery identity $k$, where
+$j=1,\ldots,5$. The normalized gallery identity
+centroid is constructed as
+
+\begin{equation}
+\bar{g}_k=\frac{1}{5}\sum_{j=1}^{5}g_{k,j},
+\qquad
+c_k=\frac{\bar{g}_k}{\|\bar{g}_k\|_2}.
+\label{eq:supp_gallery_centroid}
+\end{equation}
+
+Let $q_\ell\in\mathbb{R}^{512}$ denote the
+$\ell_2$-normalized embedding of query image $\ell$.
+Cosine similarities against individual gallery images
+and gallery identity centroids are calculated as
+
+\begin{equation}
+s_{\ell,k,j}=q_\ell^\top g_{k,j},
+\qquad
+s_{\ell,k}=q_\ell^\top c_k.
+\label{eq:supp_gallery_similarity}
+\end{equation}
+
+Four retrieval configurations were evaluated to
+separate the effects of query-score fusion and
+gallery aggregation:
+
+\begin{enumerate}
+
+\item \textit{Single query with individual gallery images.}
+The identity of the highest-scoring reference image
+is assigned independently to each query image.
+This corresponds to the reported Image Rank-1 metric.
+
+\item \textit{Single query with gallery identity centroids.}
+Each query image is independently assigned to the
+identity associated with the highest-scoring normalized
+gallery centroid.
+
+\item \textit{Five-query fusion with individual gallery images.}
+The cosine-similarity scores of the five query images
+are averaged separately for each reference image:
+
+\begin{equation}
+\bar{s}_{k,j}=
+\frac{1}{5}\sum_{\ell=1}^{5}s_{\ell,k,j}.
+\end{equation}
+
+The identity of the reference image with the highest
+averaged score is assigned to the query group.
+
+\item \textit{Five-query fusion with gallery identity centroids.}
+The cosine-similarity scores are averaged separately
+for each normalized gallery identity centroid:
+
+\begin{equation}
+\bar{s}_{k}=
+\frac{1}{5}\sum_{\ell=1}^{5}s_{\ell,k},
+\qquad
+\hat{k}=\arg\max_k\bar{s}_{k}.
+\label{eq:supp_query_score_fusion}
+\end{equation}
+
+This corresponds to the reported score-fused Rank-1
+(five frames) metric.
+
+\end{enumerate}
+
+Single-query Rank-1 accuracy is calculated over all
+individual query images, corresponding to 315 queries
+in fold 1 and 310 queries in each of folds 2--5.
+Five-query Rank-1 accuracy is calculated over one
+identity decision per fish, corresponding to 63
+decisions in fold 1 and 62 decisions in each of
+folds 2--5.
+
+All four configurations use the same reference
+images, query observations, and trained encoder
+within each evaluation. The five query images are
+manually selected, temporally separated frames
+from the same video clip. Their grouping is known
+in advance rather than obtained through automatic
+tracking, and the frames should not be considered
+independent observations.
+
+The image-level $\mathrm{mAP}@5$ metric remains
+unchanged and is calculated using rankings of
+individual gallery images.
+
+\paragraph{Full-gallery identity separation margin.}
+
+For the geometric analysis in Fig.~6 of the main
+manuscript, the five query embeddings of fish $i$
+are averaged and normalized:
+
+\begin{equation}
+\bar{\mathbf{q}}_i =
+\frac{1}{5}\sum_{\ell=1}^{5}\mathbf{q}_{i,\ell},
+\qquad
+\hat{\mathbf{q}}_i =
+\frac{\bar{\mathbf{q}}_i}
+{\|\bar{\mathbf{q}}_i\|_2}.
+\end{equation}
+
+The identity separation margin is defined as
+
+\begin{equation}
+M_i =
+\hat{\mathbf{q}}_i^\top\mathbf{c}_i -
+\max_{j\neq i}
+\hat{\mathbf{q}}_i^\top\mathbf{c}_j,
+\label{eq:supp_identity_margin}
+\end{equation}
+
+where $\mathbf{c}_i$ denotes the normalized gallery
+centroid of the correct identity and the maximum is
+taken over the other 310 gallery identities.
+Positive margins indicate that the correct identity
+has a higher similarity than every competing
+gallery identity.
+
+This geometric diagnostic differs from the score-fused
+retrieval metric in that the averaged query embedding
+is additionally normalized.
+
+For each matched evaluation, PST and CST use identical
+query identities, query images, and reference images.
+Margins are averaged over the three random seeds for
+each held-out fish and subsequently combined across
+the five identity-disjoint folds, yielding 311 distinct
+fish per method and stage.
+
+The paired margin difference is calculated as
+
+\begin{equation}
+\Delta_i =
+M_i^{\mathrm{CST}}-M_i^{\mathrm{PST}},
+\qquad
+\widetilde{\Delta} =
+\operatorname{median}_{i}(\Delta_i).
+\end{equation}
+
+The initial $S_1\rightarrow S_2$ evaluation is shared
+by both training strategies before cross-session
+adaptation. Comparisons between subsequent stages
+are descriptive, whereas comparisons between PST
+and CST within each stage control for the reference
+and query sessions.
+
+\FloatBarrier
+
+\section{Temporal validation assessment of the adopted CST formulation}
+\label{sec:supp_cst_validation_selection}
+
+\subsection{Configuration-comparison protocol}
+
+The reported CST configuration comparison considers nine
+configurations, including cumulative replay without
+distillation and alternative embedding distillation
+formulations.
+All used fresh student initialization, the same FishEncoder,
+fixed replay exemplars, three seeds (42, 123, 2026), five
+identity folds, and same-session checkpoint selection.
+Temporal validation used only the 62--63 validation identities,
+with five pool reference images from the latest labelled
+session and five support query images from a later session.
+Test identities were excluded from this validation protocol.
+The original primary criterion averaged the six forward
+validation pairs and three seeds within each fold, then
+averaged the five fold means. The horizon-balanced (HB)
+summary was introduced retrospectively; it averages pairs
+within each horizon before weighting the three horizons equally.
+
+Table~\ref{tab:cst_validation_selection} summarizes the
+temporal validation results of the adopted CST formulation
+and its matched replay-only control. The comparison focuses
+on the contribution of embedding distillation beyond
+cumulative replay.
+
+\begin{table}[!htbp]
+\centering
+\caption{Temporal validation $\mathrm{mAP}@5$ (\%)
+for the replay-only control and the adopted CST formulation.
+Values are mean $\pm$ sample SD across five fold means after
+averaging three seeds and the relevant pairs. H1--H3 contain
+three, two and one pairs, respectively. HB weights horizons
+equally; EP weights the six pairs equally and serves as
+the configuration ranking criterion.}
+\label{tab:cst_validation_selection}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}
+\toprule
+Configuration & H1 & H2 & H3 & HB & EP \\
+\midrule
+Fresh + replay
+& $99.326 \pm 0.301$
+& $93.783 \pm 1.827$
+& $81.598 \pm 4.030$
+& $91.569 \pm 1.917$
+& $94.524 \pm 1.255$ \\
+
+Replay-restricted distillation (CST)
+& $99.279 \pm 0.350$
+& $93.959 \pm 1.567$
+& $82.223 \pm 3.687$
+& $91.820 \pm 1.781$
+& $94.663 \pm 1.211$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\subsection{Adopted distillation configuration}
+
+The adopted formulation uses mean cosine-distance distillation
+on historical replay images, with weight 0.06 for epochs 1--10
+and linear decay to zero at epoch 50. Current-session images
+enter only the task loss as direct loss terms. This design
+limits direct teacher constraints on new observations while
+retaining guidance on historical observations.
+
+The adopted CST formulation achieved 94.663\% equal-pair
+and 91.820\% horizon-balanced validation $\mathrm{mAP}@5$.
+Within the restricted nine-configuration comparison, it
+achieved the highest mean equal-pair validation
+$\mathrm{mAP}@5$. These results, together with the
+restriction of teacher guidance to historical observations,
+support the adopted CST formulation. No checkpoints were
+reselected using test queries.
+
+\FloatBarrier
+
+\section{Three-seed matched test results and paired variability}
+\label{sec:supp_three_seed_tests}
+
+The adopted CST (\texttt{kd06\_replay\_mean\_decay50})
+and the replay-only control were evaluated in a common native
+mixed-precision runtime. PST, fresh new-session-only and joint
+training results are the archived matched evaluations. All
+methods use the same five identity folds, seeds (42, 123, 2026),
+six forward pairs and full 311-identity gallery. Fold 1 contains
+63 test fish (315 query images), and folds 2--5 contain 62
+(310 query images). No test-based checkpoint reselection was
+performed. Matched seeds and training settings do not imply
+identical stochastic training trajectories; the archived KD
+teacher-loading path does not preserve RNG state.
+All CST results presented in this and subsequent sections
+correspond to the adopted replay-restricted distillation
+formulation described in Section~S8. The initial CST
+ablation is reported separately in Section~S3.
+
+For each method and metric, we first average the three seeds
+within each fold and pair, then the pairs within each horizon.
+The horizon-balanced (HB) mean weights the three horizons equally.
+The equal-pair (EP) summary instead weights each of the six pairs
+equally. Sample SDs are calculated across five fold means, not
+across seeds or individual query images. Paired nominal 95\%
+intervals use five fold differences and a $t$ distribution with
+four degrees of freedom. Overlapping training folds and shared
+sessions limit independence; intervals are descriptive and not
+adjusted for multiplicity.
+
+\noindent\textbf{Horizon-specific $\mathrm{mAP}@5$ (\%).}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}
+\toprule
+Configuration & H1 (21--42 d) & H2 (63--72 d) & H3 (93 d) \\
+\midrule
+PST
+& $97.36 \pm 0.68$
+& $83.45 \pm 1.97$
+& $65.00 \pm 6.03$ \\
+Fresh new-session-only
+& $96.56 \pm 1.12$
+& $80.46 \pm 3.04$
+& $62.06 \pm 5.85$ \\
+Joint training
+& $98.21 \pm 0.63$
+& $87.88 \pm 3.77$
+& $72.16 \pm 7.06$ \\
+Fresh + replay
+& $98.77 \pm 0.54$
+& $89.91 \pm 2.25$
+& $73.94 \pm 5.01$ \\
+Proposed CST
+& $98.71 \pm 0.43$
+& $90.08 \pm 1.79$
+& $74.74 \pm 3.89$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent\textbf{Individual fold-paired $\mathrm{mAP}@5$ differences (pp).}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Comparison & F1 & F2 & F3 & F4 & F5 \\
+\midrule
+CST $-$ PST (H1)
+& +1.353
+& +1.766
+& +0.651
+& +0.891
+& +2.089 \\
+CST $-$ PST (H2)
+& +7.909
+& +8.250
+& +5.361
+& +5.239
+& +6.386 \\
+CST $-$ PST (H3)
+& +8.129
+& +14.737
+& +5.142
+& +8.247
+& +12.438 \\
+CST $-$ PST (HB)
+& +5.797
+& +8.251
+& +3.718
+& +4.792
+& +6.971 \\
+CST $-$ replay (H1)
+& -0.161
+& +0.176
+& -0.205
+& +0.121
+& -0.212 \\
+CST $-$ replay (H2)
+& +0.305
+& +1.207
+& -1.173
+& +1.587
+& -1.114 \\
+CST $-$ replay (H3)
+& -0.411
+& +1.599
+& -2.918
+& +2.671
+& +3.058 \\
+CST $-$ replay (HB)
+& -0.089
+& +0.994
+& -1.432
+& +1.459
+& +0.577 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{table}[!htbp]
+\centering
+\caption{Fold-specific horizon-balanced test results (\%) for
+all five matched methods. Each fold mean gives equal weight to
+the three horizons after averaging seeds and pairs within each
+horizon.}
+\label{tab:supp_fold_metrics}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Configuration & F1 & F2 & F3 & F4 & F5 \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{mAP@5 (\%)}} \\
+\midrule
+PST
+& 85.406
+& 78.542
+& 83.416
+& 82.690
+& 79.635 \\
+Fresh new-session-only
+& 83.096
+& 75.180
+& 82.149
+& 79.709
+& 78.329 \\
+Joint training
+& 92.029
+& 82.488
+& 87.138
+& 84.278
+& 84.471 \\
+Fresh + replay
+& 91.292
+& 85.799
+& 88.566
+& 86.023
+& 86.029 \\
+Proposed CST
+& 91.203
+& 86.793
+& 87.134
+& 87.482
+& 86.606 \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Image R1 (\%)}} \\
+\midrule
+PST
+& 90.576
+& 84.600
+& 89.462
+& 87.963
+& 86.470 \\
+Fresh new-session-only
+& 90.153
+& 81.685
+& 89.086
+& 86.732
+& 85.789 \\
+Joint training
+& 95.785
+& 88.023
+& 92.354
+& 89.247
+& 89.833 \\
+Fresh + replay
+& 94.286
+& 90.645
+& 93.519
+& 90.508
+& 90.550 \\
+Proposed CST
+& 94.974
+& 91.446
+& 91.774
+& 91.452
+& 91.810 \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Score-fused R1 (\%)}} \\
+\midrule
+PST
+& 92.916
+& 86.440
+& 90.562
+& 90.173
+& 88.889 \\
+Fresh new-session-only
+& 93.063
+& 85.603
+& 90.532
+& 88.710
+& 89.845 \\
+Joint training
+& 97.002
+& 91.756
+& 94.594
+& 91.487
+& 90.711 \\
+Fresh + replay
+& 96.120
+& 92.384
+& 94.295
+& 92.742
+& 93.548 \\
+Proposed CST
+& 96.649
+& 94.892
+& 93.070
+& 92.473
+& 93.757 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\begin{table}[!htbp]
+\centering
+\caption{Paired differences for the adopted CST (percentage
+points). HB gives equal weight to temporal horizons. H1--H3
+are horizon-specific. The 93-day replay contrast is H3.
+Intervals are nominal fold-paired 95\% $t$ intervals; wins
+are strictly positive differences among five folds.}
+\label{tab:supp_paired_ci}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xlccr@{}}
+\toprule
+Comparison & Metric & Mean $\pm$ SD & 95\% CI & Wins \\
+\midrule
+CST $-$ PST (HB)
+& mAP@5
+& $+5.906 \pm 1.780$
+& $[3.696,\ 8.116]$
+& 5/5 \\
+
+& Image R1
+& $+4.477 \pm 1.734$
+& $[2.324,\ 6.630]$
+& 5/5 \\
+
+& Score-fused R1
+& $+4.373 \pm 2.504$
+& $[1.264,\ 7.481]$
+& 5/5 \\
+\midrule
+CST $-$ replay (HB)
+& mAP@5
+& $+0.302 \pm 1.124$
+& $[-1.093,\ 1.698]$
+& 3/5 \\
+
+& Image R1
+& $+0.390 \pm 1.212$
+& $[-1.115,\ 1.895]$
+& 4/5 \\
+
+& Score-fused R1
+& $+0.351 \pm 1.376$
+& $[-1.358,\ 2.059]$
+& 3/5 \\
+\midrule
+CST $-$ fresh-only (HB)
+& mAP@5
+& $+8.151 \pm 2.354$
+& $[5.229,\ 11.074]$
+& 5/5 \\
+
+& Image R1
+& $+5.602 \pm 2.615$
+& $[2.355,\ 8.849]$
+& 5/5 \\
+
+& Score-fused R1
+& $+4.618 \pm 2.666$
+& $[1.308,\ 7.929]$
+& 5/5 \\
+\midrule
+CST $-$ joint (HB)
+& mAP@5
+& $+1.763 \pm 2.150$
+& $[-0.907,\ 4.433]$
+& 3/5 \\
+
+& Image R1
+& $+1.243 \pm 1.855$
+& $[-1.060,\ 3.545]$
+& 3/5 \\
+
+& Score-fused R1
+& $+1.058 \pm 2.057$
+& $[-1.496,\ 3.613]$
+& 3/5 \\
+\midrule
+CST $-$ PST (H1)
+& mAP@5
+& $+1.350 \pm 0.596$
+& $[0.611,\ 2.089]$
+& 5/5 \\
+CST $-$ PST (H2)
+& mAP@5
+& $+6.629 \pm 1.402$
+& $[4.888,\ 8.370]$
+& 5/5 \\
+CST $-$ PST (H3)
+& mAP@5
+& $+9.739 \pm 3.815$
+& $[5.002,\ 14.476]$
+& 5/5 \\
+CST $-$ replay (H1)
+& mAP@5
+& $-0.056 \pm 0.189$
+& $[-0.290,\ 0.178]$
+& 2/5 \\
+CST $-$ replay (H2)
+& mAP@5
+& $+0.162 \pm 1.280$
+& $[-1.427,\ 1.752]$
+& 3/5 \\
+CST $-$ replay (H3)
+& mAP@5
+& $+0.800 \pm 2.476$
+& $[-2.275,\ 3.874]$
+& 3/5 \\
+\midrule
+CST $-$ replay (93 d)
+& Image R1
+& $+1.265 \pm 3.165$
+& $[-2.665,\ 5.194]$
+& 4/5 \\
+
+& Score-fused R1
+& $+0.964 \pm 3.884$
+& $[-3.859,\ 5.787]$
+& 3/5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\noindent\textbf{Equal-pair sensitivity summary (\%).}
+To make the change in aggregation explicit, the following
+values use all six pairs with equal weight. They do not replace
+horizon-specific reporting. The paired CST minus PST and CST
+minus replay $\mathrm{mAP}@5$ differences are $+4.508\pm1.257$
+pp (nominal CI: [2.946, 6.069]) and $+0.159\pm0.787$ pp
+(nominal CI: [$-0.818$, 1.137]), respectively.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}
+\toprule
+Configuration & mAP@5 & Image Rank-1 & Score-fused Rank-1 \\
+\midrule
+PST
+& $87.33 \pm 1.92$
+& $91.95 \pm 1.58$
+& $93.55 \pm 1.49$ \\
+Fresh new-session-only
+& $85.44 \pm 2.39$
+& $90.95 \pm 2.26$
+& $93.17 \pm 1.81$ \\
+Joint training
+& $90.42 \pm 2.64$
+& $94.11 \pm 2.04$
+& $95.74 \pm 1.63$ \\
+Fresh + replay
+& $91.68 \pm 1.63$
+& $94.85 \pm 1.15$
+& $96.21 \pm 0.96$ \\
+Proposed CST
+& $91.84 \pm 1.30$
+& $95.00 \pm 0.98$
+& $96.39 \pm 1.08$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{table}[!htbp]
+\centering
+\caption{Separate horizon-balanced test summaries for each
+training seed. Each value is the mean $\pm$ sample SD across
+five fold means, weighting the three horizons equally.}
+\label{tab:supp_seed_metrics}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}cXccc@{}}
+\toprule
+Seed & Configuration & mAP@5 & Image Rank-1 & Score-fused Rank-1 \\
+\midrule
+42
+& PST
+& $81.12 \pm 1.71$
+& $86.84 \pm 1.79$
+& $88.90 \pm 1.75$ \\
+
+& Fresh new-session-only
+& $80.21 \pm 2.55$
+& $87.16 \pm 2.72$
+& $90.65 \pm 3.09$ \\
+
+& Joint training
+& $86.85 \pm 3.42$
+& $91.67 \pm 2.99$
+& $93.72 \pm 2.36$ \\
+
+& Fresh + replay
+& $87.59 \pm 2.64$
+& $91.85 \pm 2.03$
+& $93.77 \pm 1.80$ \\
+
+& Proposed CST
+& $88.28 \pm 1.36$
+& $93.13 \pm 1.02$
+& $94.55 \pm 1.50$ \\
+\midrule
+123
+& PST
+& $82.40 \pm 3.33$
+& $88.23 \pm 2.45$
+& $90.22 \pm 2.32$ \\
+
+& Fresh new-session-only
+& $80.03 \pm 3.05$
+& $87.67 \pm 3.53$
+& $89.72 \pm 2.59$ \\
+
+& Joint training
+& $86.04 \pm 4.23$
+& $91.09 \pm 3.60$
+& $92.98 \pm 3.32$ \\
+
+& Fresh + replay
+& $87.80 \pm 2.57$
+& $92.12 \pm 1.95$
+& $94.10 \pm 1.55$ \\
+
+& Proposed CST
+& $86.80 \pm 2.59$
+& $90.96 \pm 2.03$
+& $92.99 \pm 2.06$ \\
+\midrule
+2026
+& PST
+& $82.28 \pm 3.64$
+& $88.37 \pm 3.23$
+& $90.27 \pm 3.21$ \\
+
+& Fresh new-session-only
+& $78.84 \pm 4.22$
+& $85.23 \pm 4.06$
+& $88.28 \pm 2.99$ \\
+
+& Joint training
+& $85.36 \pm 3.98$
+& $90.38 \pm 2.96$
+& $92.63 \pm 2.58$ \\
+
+& Fresh + replay
+& $87.24 \pm 2.27$
+& $91.73 \pm 2.17$
+& $93.58 \pm 1.41$ \\
+
+& Proposed CST
+& $88.45 \pm 2.02$
+& $92.78 \pm 1.73$
+& $94.97 \pm 1.95$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+The adopted CST exceeds replay alone in horizon-balanced
+$\mathrm{mAP}@5$ for two of the three seeds. Its paired
+mean gain is 0.30 pp (nominal 95\% CI: [$-1.09$, 1.70]);
+the interval includes zero. At 93 days, the observed
+$\mathrm{mAP}@5$ gain is 0.80 pp, but the paired interval
+also includes zero. The results do not establish a consistent
+incremental distillation benefit. All fold--seed--pair evaluation records
+are retained in the accompanying experiment archive.
+
+\FloatBarrier
+
+\section{Separate effects of query fusion and gallery aggregation}
+\label{sec:supp_query_gallery_fusion}
+
+The four retrieval configurations were evaluated using the
+same adopted replay-restricted CST checkpoints, five identity
+folds, three seeds and six matched forward pairs. Fold-level
+means give equal weight to the three temporal horizons after
+averaging pairs and seeds within each horizon. Paired nominal
+95\% intervals use five fold differences (four degrees of freedom).
+
+\begin{table}[!htbp]
+\centering
+\caption{Horizon-balanced Rank-1 accuracy (\%) and paired
+contrasts (pp) separating query fusion from gallery aggregation.
+Individual and centroid refer to the reference representation.
+Wins count strictly positive fold differences.}
+\label{tab:supp_query_gallery_fusion}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{A. Fold-level Rank-1 accuracy (\%)}} \\
+\midrule
+& \multicolumn{2}{c}{Single query} & \multicolumn{2}{c}{Five queries} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Fold & Individual & Centroid & Individual & Centroid \\
+\midrule
+1
+& 94.974
+& 94.733
+& 95.885
+& 96.649 \\
+2
+& 91.446
+& 92.007
+& 94.564
+& 94.892 \\
+3
+& 91.774
+& 91.798
+& 92.802
+& 93.070 \\
+4
+& 91.452
+& 91.386
+& 92.234
+& 92.473 \\
+5
+& 91.810
+& 92.001
+& 94.385
+& 93.757 \\
+\midrule
+Mean
+& 92.291
+& 92.385
+& 93.974
+& 94.169 \\
+SD
+& 1.509
+& 1.336
+& 1.464
+& 1.653 \\
+\bottomrule
+\end{tabularx}
+\medskip
+
+\begin{tabularx}{\linewidth}{@{}Xccr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textbf{B. Fold-paired contrasts (pp)}} \\
+\midrule
+Comparison & Mean $\pm$ SD & 95\% CI & Wins \\
+\midrule
+Five vs. single (individual gallery)
+& $+1.683 \pm 1.083$
+& $[0.338,\ 3.028]$
+& 5/5 \\
+Five vs. single (centroid gallery)
+& $+1.784 \pm 0.703$
+& $[0.910,\ 2.657]$
+& 5/5 \\
+Centroid vs. individual (single query)
+& $+0.094 \pm 0.304$
+& $[-0.284,\ 0.472]$
+& 3/5 \\
+Centroid vs. individual (five queries)
+& $+0.195 \pm 0.506$
+& $[-0.434,\ 0.823]$
+& 4/5 \\
+Combined change
+& $+1.878 \pm 0.946$
+& $[0.703,\ 3.052]$
+& 5/5 \\
+\bottomrule
+\end{tabularx}
+\medskip
+
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{C. Horizon-specific mean Rank-1 (\%)}} \\
+\midrule
+& \multicolumn{2}{c}{Single query} & \multicolumn{2}{c}{Five queries} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Horizon & Individual & Centroid & Individual & Centroid \\
+\midrule
+H1
+& 99.514
+& 99.493
+& 99.786
+& 99.892 \\
+H2
+& 94.119
+& 94.162
+& 96.190
+& 96.027 \\
+H3
+& 83.240
+& 83.500
+& 85.946
+& 86.586 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+Five-query fusion improved horizon-balanced Rank-1 by 1.68
+pp with the individual gallery and 1.78 pp with the centroid
+gallery; all five folds favoured fusion in both comparisons.
+The centroid-gallery gains were 0.40, 1.87 and 3.09 pp by
+horizon. Changing only the gallery representation had small
+observed effects, and both nominal paired intervals included
+zero. These findings support score fusion under controlled
+frame selection and known query grouping. The five manually
+selected query frames came from one clip and are correlated;
+this is not a fully automated video-based identification test.
+
+\FloatBarrier
+\section{Sensitivity of temporal generalization to checkpoint selection}
+\label{sec:supp_checkpoint_sensitivity}
+
+\subsection{Experimental protocol}
+
+To investigate whether near-saturated same-session
+validation performance implies equivalent temporal
+generalization, an additional retrospective diagnostic
+experiment was conducted using PST models trained
+on $S_1$.
+
+The adopted FishEncoder architecture, native PST
+training procedure, and fixed identity partitions
+were retained. Three random seeds (42, 123, and 2026)
+and five identity-disjoint folds were used, resulting
+in 15 separate stochastic training runs.
+
+Starting from epoch 30, checkpoints were sampled
+at five-epoch intervals. Additional checkpoints
+were retained at native checkpoint-selection updates,
+strict improvements in the primary validation score,
+and the first and final eligible training epochs.
+
+The validation plateau was defined as the sampled
+checkpoints achieving same-session validation
+$\mathrm{mAP}@5\geq99\%$. A narrower primary-metric
+tie band comprised sampled checkpoints whose primary
+validation scores were within $10^{-4}$ of the maximum
+eligible primary validation score over the completed
+training run.
+
+Five checkpoint-selection strategies were compared:
+the first, central, and last sampled checkpoints
+within the validation plateau, the earliest eligible
+checkpoint attaining the maximum primary validation
+score, and the checkpoint selected by the native
+hierarchical procedure.
+
+For an even number of sampled plateau checkpoints,
+the earlier of the two central checkpoints was selected.
+If no sampled checkpoint satisfied the 99\% threshold,
+the primary-metric tie band was designated as the
+fallback for plateau checkpoint selection. No fallback
+was required in the completed runs.
+
+All candidate checkpoint choices were determined from
+same-session validation and frozen before diagnostic
+temporal test evaluation. The original checkpoint-selection
+procedure and principal manuscript results were not
+modified.
+
+Each retained checkpoint was evaluated on four forward
+temporal pairs, corresponding to 29, 59, 101, and
+122 days after $S_1$. The gallery contained five
+reference images per enrolled identity from $S_1$,
+representing 311 identities and 1,555 reference
+images. Queries consisted of five images per held-out
+test identity from the corresponding later session.
+
+\subsection{Checkpoint-selection sensitivity}
+
+The 15 diagnostic runs contained 2,620 eligible
+training epochs, of which 2,612 (99.69\%) achieved
+at least 99\% same-session validation
+$\mathrm{mAP}@5$.
+
+Among the 709 retained checkpoints, 707 satisfied
+the validation plateau threshold and 237 belonged
+to the primary-metric tie band. Evaluating the
+retained checkpoints over four temporal horizons
+produced 2,836 temporal checkpoint evaluations.
+
+Alignment--uniformity determined the final native
+checkpoint selection in 12 of the 15 diagnostic
+runs. The primary retrieval criterion determined
+the remaining three selections. No final or
+intermediate checkpoint-selection decision in
+these runs was determined by RankMe.
+
+Table~\ref{tab:supp_checkpoint_sensitivity} reports
+the temporal performance of the five checkpoint-selection
+strategies.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sensitivity of temporal test performance to
+checkpoint selection for PST models trained on $S_1$.
+Values are image-level $\mathrm{mAP}@5$ (\%), reported
+as mean $\pm$ sample SD across five folds after
+averaging three training seeds within each fold.
+Bold indicates the highest observed mean rather
+than statistical significance.}
+\label{tab:supp_checkpoint_sensitivity}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+Checkpoint & 29 d & 59 d & 101 d & 122 d \\
+\midrule
+Early plateau
+& $88.09\pm2.21$
+& $85.91\pm1.99$
+& $50.58\pm1.58$
+& $36.86\pm1.69$ \\
+
+Middle plateau
+& $\mathbf{94.77\pm0.68}$
+& $\mathbf{91.65\pm1.31}$
+& $\mathbf{58.20\pm2.66}$
+& $\mathbf{43.41\pm2.83}$ \\
+
+Late plateau
+& $94.66\pm0.99$
+& $91.60\pm0.93$
+& $57.42\pm2.79$
+& $41.88\pm2.39$ \\
+
+Primary only
+& $93.72\pm1.48$
+& $90.26\pm1.47$
+& $56.27\pm3.22$
+& $42.46\pm2.58$ \\
+
+Hierarchical (adopted)
+& $94.63\pm0.81$
+& $91.54\pm0.94$
+& $58.19\pm3.58$
+& $42.32\pm2.21$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Hierarchical selection achieved higher mean temporal
+$\mathrm{mAP}@5$ than early plateau selection at all
+four horizons, with improvements ranging from
+5.46 to 7.61 percentage points.
+
+Middle and late plateau selection yielded broadly
+comparable temporal performance to hierarchical
+selection. Primary-metric-only selection achieved
+lower mean performance at three of the four horizons,
+with a marginally higher mean at 122 days.
+
+These observations indicate that near-saturated
+same-session retrieval performance does not imply
+equivalent generalization across recording sessions.
+However, they do not establish consistent superiority
+of hierarchical selection over all alternative
+checkpoint-selection strategies.
+
+\subsection{Within-run performance variation}
+
+For each seed, fold, and temporal horizon, the
+observed within-run performance range was calculated
+as the difference between the maximum and minimum
+temporal test $\mathrm{mAP}@5$ among sampled
+checkpoints within the corresponding validation
+plateau or primary-metric tie band.
+
+The resulting ranges were averaged across the three
+seeds within each fold and summarized across the
+five folds. The largest observed within-run range
+across the 15 training runs was also recorded.
+
+\begin{table}[!htbp]
+\centering
+\caption{Observed within-run temporal test
+$\mathrm{mAP}@5$ ranges among sampled validation
+plateau and primary tie-band checkpoints.
+Mean ranges are reported as mean $\pm$ sample SD
+across five seed-averaged fold values. Maximum
+denotes the largest observed within-run range across
+the 15 training runs. All values are expressed in
+percentage points.}
+\label{tab:supp_checkpoint_ranges}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Validation plateau}
+& \multicolumn{2}{c}{Primary tie band} \\
+\cmidrule(lr){2-3}
+\cmidrule(lr){4-5}
+Horizon & Mean $\pm$ SD & Maximum
+        & Mean $\pm$ SD & Maximum \\
+\midrule
+29 d
+& $7.90\pm2.06$ & 12.00
+& $1.99\pm1.08$ & 7.42 \\
+
+59 d
+& $7.93\pm1.69$ & 11.26
+& $2.62\pm1.38$ & 5.34 \\
+
+101 d
+& $13.29\pm2.24$ & 20.22
+& $5.78\pm2.51$ & 11.62 \\
+
+122 d
+& $13.66\pm2.69$ & 18.79
+& $5.97\pm3.07$ & 15.93 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The mean within-run temporal performance range
+among sampled plateau checkpoints increased from
+7.90 percentage points at 29 days to 13.66 percentage
+points at 122 days.
+
+The largest observed within-run range was 20.22
+percentage points at the 101-day horizon, despite
+the contributing checkpoints satisfying the same
+99\% validation threshold.
+
+Restricting the comparison to the primary-metric
+tie band reduced the observed variability.
+Nevertheless, mean within-run ranges of 5.78 and
+5.97 percentage points remained at the 101-day
+and 122-day horizons, respectively.
+
+These ranges are descriptive measures of checkpoint
+sensitivity rather than uncertainty estimates based
+on independent epochs. Because temporal evaluation
+was conducted on sampled checkpoints, the reported
+ranges are not exhaustive extrema across all
+eligible training epochs.
+
+\subsection{Paired checkpoint comparisons}
+
+Differences between each alternative checkpoint-selection
+strategy and hierarchical selection were calculated
+within each seed, fold, and temporal horizon. The
+differences were averaged across seeds within each
+fold, and nominal paired 95\% confidence intervals
+were calculated from the five resulting fold
+differences using four degrees of freedom.
+
+\begin{table}[!htbp]
+\centering
+\caption{Paired temporal $\mathrm{mAP}@5$
+differences between alternative checkpoint-selection
+strategies and hierarchical selection.
+Differences and nominal paired 95\% confidence
+intervals are expressed in percentage points.
+Negative differences favor hierarchical selection.
+Intervals are unadjusted for multiple comparisons.}
+\label{tab:supp_checkpoint_paired}
+
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{@{}XXrrr@{}}
+\toprule
+Strategy & Horizon & Difference & Lower CI & Upper CI \\
+\midrule
+Early plateau & 29 d  & -6.54 & -9.01 & -4.07 \\
+              & 59 d  & -5.63 & -8.23 & -3.03 \\
+              & 101 d & -7.61 & -11.39 & -3.84 \\
+              & 122 d & -5.46 & -8.82 & -2.10 \\
+\midrule
+Middle plateau & 29 d  & 0.14 & -0.27 & 0.56 \\
+               & 59 d  & 0.11 & -1.03 & 1.26 \\
+               & 101 d & 0.01 & -1.68 & 1.70 \\
+               & 122 d & 1.08 & -1.08 & 3.25 \\
+\midrule
+Late plateau & 29 d  & 0.03 & -0.26 & 0.31 \\
+             & 59 d  & 0.07 & -0.82 & 0.96 \\
+             & 101 d & -0.77 & -2.88 & 1.35 \\
+             & 122 d & -0.45 & -2.09 & 1.20 \\
+\midrule
+Primary only & 29 d  & -0.91 & -2.02 & 0.20 \\
+             & 59 d  & -1.27 & -3.05 & 0.51 \\
+             & 101 d & -1.92 & -3.51 & -0.32 \\
+             & 122 d & 0.13 & -2.62 & 2.89 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Early plateau selection yielded lower performance
+than hierarchical selection in all five seed-averaged
+folds at each temporal horizon.
+
+The nominal confidence intervals for middle and
+late plateau selection included zero at all horizons.
+For primary-metric-only selection, the nominal
+interval excluded zero at 101 days but included
+zero at the other three horizons.
+
+These intervals should be interpreted descriptively
+because the cross-validation training sets overlap,
+the temporal horizons share the same source models,
+and the comparisons were not adjusted for
+multiplicity. The analysis does not establish
+general statistical superiority of the hierarchical
+procedure.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[
+    width=\linewidth,
+    height=0.78\textheight,
+    keepaspectratio
+]{temporal_map5_vs_epoch.png}
+\caption{Temporal test $\mathrm{mAP}@5$ across
+sampled training checkpoints of PST models trained
+on $S_1$, evaluated at four temporal horizons
+(29, 59, 101, and 122 days). Each panel contains
+trajectories from three training seeds and five
+identity-disjoint folds. Colors identify the
+training seeds, and diamond markers indicate
+checkpoints selected by the native hierarchical
+procedure. Temporal test performance was evaluated
+retrospectively and was not used for checkpoint
+selection.}
+\label{fig:supp_temporal_checkpoint_sensitivity}
+\end{figure}
+
+Figure~\ref{fig:supp_temporal_checkpoint_sensitivity}
+illustrates the variation in temporal retrieval
+performance across sampled training epochs.
+
+Together, these findings demonstrate that
+near-saturation of same-session validation
+$\mathrm{mAP}@5$ does not guarantee stability
+of temporal generalization. Although hierarchical
+selection was competitive with alternative
+validation-based selection strategies, the
+contribution of RankMe as a separate selection
+criterion was not established.
+
+The original checkpoint-selection procedure
+was retained without test-based reselection.
+The diagnostic retraining results are reported
+separately from the principal PST and CST
+performance comparisons.
+
+\FloatBarrier
+
+\section{Comparison with external re-identification baselines}
+\label{sec:supp_external_reid}
+
+The published ResNet-50 re-identification baseline of
+\citet{luo2020bnneck} was evaluated using the authors'
+original architecture and loss implementations, adapted
+to the longitudinal fish re-identification protocol
+(upstream repository commit \texttt{3da7e6f}; full
+commit and file hashes in the experiment archive).
+The baseline uses stride-16 features, global average
+pooling (GAP), BNNeck, and a 2048-dimensional embedding,
+with identity classification and batch-hard triplet
+losses. Label smoothing was set to 0.1, the triplet
+margin to 0.3, and both loss weights to 1.0.
+
+Four ResNet configurations were investigated:
+(i) the published baseline with $P=16$ and $K=4$;
+(ii) the same baseline with $P=32$ and $K=2$,
+matching FishEncoder's identity sampling;
+(iii) the stride-16 ResNet with the prototypical
+triplet objective used by FishEncoder; and
+(iv) a stride-8 ResNet using intermediate backbone
+features followed by MixStyle, a 512-dimensional
+projection, GeM pooling, and BNNeck, matching the
+principal components of the FishEncoder embedding head.
+The latter two configurations use $P=32$ and $K=2$.
+All configurations used 64 images per mini-batch.
+No center loss or re-ranking was applied.
+
+The ResNet models were initialized with ImageNet-1K
+pretrained weights. The corresponding PST and
+replay-training schedules followed Supplementary
+Table~S7, with the respective loss functions and
+identity-sampling settings described above. GAP models
+do not use the GeM schedule; the replay models follow the
+replay-only optimization settings without KD.
+
+All four configurations were trained independently
+under PST and fresh initialization with cumulative
+replay. Replay training used five current-session
+pool images and four fixed historical pool images
+per training identity from each preceding session,
+matching the training-data protocol of FishEncoder
+with cumulative replay.
+
+Experiments used the same five fixed identity folds,
+three random seeds (42, 123, and 2026), image
+preprocessing, within-session checkpoint-selection
+procedure, and full 311-identity gallery.
+All baseline configurations were retained before
+temporal test evaluation, without test-based
+configuration reselection. There were 240 PST and
+180 replay training runs.
+
+\begin{table}[!htbp]
+\centering
+\caption{Controlled comparison with external ResNet-50
+re-identification baselines. Values are $\mathrm{mAP}@5$
+(\%), reported as means $\pm$ sample SD across five
+fold-level means after averaging three seeds and the
+corresponding session pairs within each horizon.
+Panel A contains ten forward pairs, with four, three,
+two, and one pairs for horizons H1--H4, respectively.
+Panel B contains six matched adaptation--test pairs,
+with three, two, and one pairs for H1--H3, respectively.
+The horizon-balanced mean (HB) gives equal weight
+to the horizons within each panel. The full gallery
+contains 311 identities, with 63 test fish in fold 1
+and 62 in folds 2--5, and five query images per fish.}
+\label{tab:external_reid_comparison}
+
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}
+\toprule
+\textbf{Configuration} &
+\textbf{H1} &
+\textbf{H2} &
+\textbf{H3} &
+\textbf{H4} &
+\textbf{HB} \\
+\midrule
+
+\multicolumn{6}{@{}l}{
+\textbf{A. Per-session training}} \\
+
+ResNet-50 BoT ($K=4$)
+& $58.67\pm2.14$
+& $36.88\pm2.19$
+& $19.01\pm2.82$
+& $10.01\pm1.03$
+& $31.14\pm1.41$ \\
+
+ResNet-50 BoT ($K=2$)
+& $49.80\pm0.97$
+& $30.32\pm2.00$
+& $16.04\pm2.46$
+& $9.45\pm1.87$
+& $26.40\pm1.72$ \\
+
+ResNet-50 S16 + PT
+& $20.79\pm1.23$
+& $10.87\pm0.51$
+& $5.42\pm0.65$
+& $3.16\pm0.47$
+& $10.06\pm0.45$ \\
+
+ResNet-50 S8 + matched head
+& $82.36\pm1.41$
+& $59.51\pm1.57$
+& $33.53\pm2.14$
+& $21.67\pm1.91$
+& $49.27\pm1.31$ \\
+
+\textbf{FishEncoder}
+& $96.65\pm0.61$
+& $86.20\pm1.53$
+& $60.86\pm3.65$
+& $42.78\pm2.77$
+& $71.62\pm1.89$ \\
+
+\midrule
+
+\multicolumn{6}{@{}l}{
+\textbf{B. Fresh training with cumulative replay}} \\
+
+ResNet-50 BoT ($K=4$)
+& $85.67\pm2.60$
+& $57.02\pm4.32$
+& $34.85\pm4.97$
+& --
+& $59.18\pm3.76$ \\
+
+ResNet-50 BoT ($K=2$)
+& $82.24\pm2.63$
+& $51.80\pm4.32$
+& $30.86\pm5.12$
+& --
+& $54.96\pm3.94$ \\
+
+ResNet-50 S16 + PT
+& $39.05\pm1.81$
+& $16.57\pm1.98$
+& $8.82\pm1.12$
+& --
+& $21.48\pm1.46$ \\
+
+ResNet-50 S8 + matched head
+& $87.84\pm1.39$
+& $60.96\pm2.37$
+& $43.05\pm3.12$
+& --
+& $63.95\pm2.09$ \\
+
+\textbf{FishEncoder + replay}
+& $98.77\pm0.54$
+& $89.91\pm2.25$
+& $73.94\pm5.01$
+& --
+& $87.54\pm2.38$ \\
+
+\textbf{FishEncoder + CST}
+& $98.71\pm0.43$
+& $90.08\pm1.79$
+& $74.74\pm3.89$
+& --
+& $87.84\pm1.91$ \\
+
+\bottomrule
+\end{tabularx}
+
+\smallskip
+
+\begin{minipage}{\linewidth}
+\footnotesize
+\textit{Notes.} BoT denotes the published Bag of Tricks
+baseline; PT denotes prototypical triplet loss.
+FishEncoder PST results are from the locked encoder
+reevaluation described in Section~S1.2 and differ
+slightly from the original PST results in the main
+manuscript. FishEncoder replay and CST results correspond
+to the same matched replay-only and adopted CST test
+records reported in Sections~S9--S10. CST denotes
+only the adopted replay-restricted formulation.
+\end{minipage}
+\end{table}
+
+Under PST, FishEncoder exceeded the published
+ResNet-50 baseline and the stride-8 matched-head
+ResNet by 40.48 and 22.36 percentage points,
+respectively, in horizon-balanced $\mathrm{mAP}@5$.
+The corresponding nominal paired 95\% confidence
+intervals were [37.40, 43.56] and [20.49, 24.22].
+
+Under matched cumulative replay, the corresponding
+differences were 28.36 and 23.59 percentage points,
+with nominal paired confidence intervals of
+[24.67, 32.05] and [21.28, 25.91], respectively.
+All five folds favoured FishEncoder in these
+comparisons. The intervals use five paired fold means;
+overlapping training folds and shared recording
+sessions limit their interpretation.
+
+The ResNet baselines also benefited from incorporating
+historical labelled observations. However, differences
+between PST and replay-training schedules prevent
+attributing their entire improvement to replay alone.
+Differences in backbone architecture, depth, and
+pretraining also prevent interpreting these comparisons
+as an isolated estimate of the effect of spatial
+resolution or backbone choice.
+
+The comparisons provide evidence of FishEncoder's
+advantage over the evaluated ResNet configurations
+under the present longitudinal protocol, rather than
+general superiority over all existing ReID methods.
+Fold-level results, seed-specific results, and detailed
+experiment configurations are provided in the
+accompanying external-comparison results archive.
+
+\FloatBarrier
+\FloatBarrier
+
+\section{ROI detector evaluation and descriptive image
+characteristics across recording sessions}
+\label{sec:supp_roi_session_statistics}
+
+\noindent\textbf{ROI detector configuration and validation.}
+
+The YOLOv8s-OBB detector was trained using 500
+manually annotated fish images obtained from individuals
+not included in the TroutReID-MorphoTrack dataset.
+The fish were recorded under the same acquisition
+conditions as those used for re-identification.
+The dataset was randomly partitioned at the fish
+identity level into 425 training images (85\%)
+and 75 validation images (15\%), ensuring no
+identity overlap between the subsets.
+
+Training was conducted for 300 epochs at an input
+resolution of $1088\times1088$ pixels using
+Ultralytics version 8.3.235.
+The selected checkpoint achieved a validation
+precision of 99.9\%, recall of 100.0\%,
+$\mathrm{mAP}@50$ of 99.5\%, and
+$\mathrm{mAP}@50$--$95$ of 97.6\%.
+These results were obtained on the validation subset
+used during detector development.
+
+\medskip
+\noindent\textbf{ROI extraction acceptance criteria.}
+
+For dataset preparation, the detector was applied
+to 15,550 manually selected and cropped target-fish
+images. A prediction was accepted when exactly one
+ROI was detected using a confidence threshold of 0.85.
+A total of 15,479 images (99.54\%) satisfied these
+criteria, while the remaining 71 images (0.46\%)
+required manual ROI extraction.
+
+These percentages characterize the ROI extraction
+acceptance and manual fallback rates across all five
+recording sessions, rather than independently measured
+localization accuracy on the re-identification dataset.
+
+\medskip
+\noindent\textbf{Session-specific ROI image characteristics.}
+
+To characterize variations in image appearance across
+recording sessions, all 15,550 stored dorsal ROI file
+entries from the pool and support subsets were analyzed.
+Each session comprised 311 individuals, with ten ROI
+file entries per individual.
+
+Brightness and contrast were calculated as the mean
+and population standard deviation of grayscale pixel
+intensities, respectively. Color saturation was
+calculated as mean HSV saturation and expressed as a
+percentage. Image detail was characterized by the
+variance of the four-neighbour discrete Laplacian
+after bilinear resizing of grayscale ROIs to
+$128\times128$ pixels, excluding the one-pixel image
+boundary. Stored ROI width and height were measured
+before resizing. No CLAHE, model normalization, or
+augmentation was applied in this analysis.
+
+For each characteristic, image-level measurements
+were averaged within each individual and session.
+The resulting distributions were summarized using
+the median and first and third quartiles across the
+311 individuals in each session
+(Table~\ref{tab:supp_roi_session_statistics}).
+
+\begin{table*}[!htbp]
+\centering
+\caption{Descriptive image characteristics of retained
+dorsal ROIs across recording sessions. Image-level
+measurements were averaged within each individual
+and session (ten ROI file entries per individual).
+Values are medians [first, third quartiles] across
+311 individuals per session. Laplacian variance was
+calculated after resizing grayscale ROIs to
+$128\times128$ pixels. Other measurements were
+calculated at the stored ROI resolution.}
+\label{tab:supp_roi_session_statistics}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lccccc}
+\toprule
+Characteristic & $S_1$ & $S_2$ & $S_3$ & $S_4$ & $S_5$ \\
+\midrule
+
+Individuals
+& 311 & 311 & 311 & 311 & 311 \\
+
+ROI file entries
+& 3,110 & 3,110 & 3,110 & 3,110 & 3,110 \\
+
+\midrule
+
+Brightness (0--255)
+& \shortstack{92.1\\{}[81.4, 107.1]}
+& \shortstack{109.0\\{}[101.8, 117.6]}
+& \shortstack{120.6\\{}[106.2, 131.9]}
+& \shortstack{110.4\\{}[98.0, 119.9]}
+& \shortstack{116.3\\{}[102.6, 127.4]} \\
+
+Contrast (gray-level SD)
+& \shortstack{22.1\\{}[19.4, 25.1]}
+& \shortstack{28.5\\{}[23.0, 33.7]}
+& \shortstack{32.5\\{}[26.0, 39.6]}
+& \shortstack{34.3\\{}[29.2, 39.8]}
+& \shortstack{36.8\\{}[29.9, 44.3]} \\
+
+Saturation (\%)
+& \shortstack{6.1\\{}[4.7, 8.7]}
+& \shortstack{11.1\\{}[8.8, 13.5]}
+& \shortstack{7.9\\{}[6.1, 9.5]}
+& \shortstack{8.7\\{}[7.0, 10.8]}
+& \shortstack{9.7\\{}[7.9, 11.9]} \\
+
+Laplacian variance
+& \shortstack{163.1\\{}[108.4, 232.7]}
+& \shortstack{245.7\\{}[163.0, 340.0]}
+& \shortstack{403.8\\{}[288.2, 532.6]}
+& \shortstack{504.4\\{}[370.2, 641.2]}
+& \shortstack{578.1\\{}[407.5, 721.9]} \\
+
+Stored ROI width (px)
+& \shortstack{219.4\\{}[193.2, 251.2]}
+& \shortstack{217.0\\{}[195.1, 249.5]}
+& \shortstack{227.4\\{}[195.1, 260.6]}
+& \shortstack{245.4\\{}[224.1, 271.6]}
+& \shortstack{275.5\\{}[246.6, 312.0]} \\
+
+Stored ROI height (px)
+& \shortstack{84.0\\{}[73.9, 94.2]}
+& \shortstack{79.9\\{}[69.8, 89.8]}
+& \shortstack{84.5\\{}[72.8, 95.2]}
+& \shortstack{87.6\\{}[79.2, 97.3]}
+& \shortstack{99.6\\{}[88.0, 110.4]} \\
+
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Brightness and color saturation exhibited non-monotonic
+variations across recording sessions, whereas median
+per-fish contrast increased from 22.1 to 36.8 and
+Laplacian variance increased from 163.1 to 578.1
+between $S_1$ and $S_5$.
+
+The distributions of stored ROI pixel dimensions
+across the 3,110 ROI file entries in each session
+are reported separately in
+Table~\ref{tab:supp_stored_roi_dimensions}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Pixel dimensions of stored dorsal ROI files
+across recording sessions, measured before resizing
+in this analysis. Values are medians [first, third
+quartiles] and full observed ranges across the
+3,110 ROI file entries in each session.}
+\label{tab:supp_stored_roi_dimensions}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Width (px)}
+& \multicolumn{2}{c}{Height (px)} \\
+\cmidrule(lr){2-3}
+\cmidrule(lr){4-5}
+Session
+& Median [Q1, Q3]
+& Range
+& Median [Q1, Q3]
+& Range \\
+\midrule
+
+$S_1$
+& 220 [193, 251]
+& 100--345
+& 83 [73, 94]
+& 44--126 \\
+
+$S_2$
+& 217 [193, 248]
+& 122--395
+& 79 [69, 91]
+& 42--177 \\
+
+$S_3$
+& 227 [195, 261]
+& 120--422
+& 84 [72, 96]
+& 45--146 \\
+
+$S_4$
+& 244 [222, 273]
+& 132--383
+& 87 [78, 98]
+& 44--181 \\
+
+$S_5$
+& 275 [246, 314.8]
+& 149--476
+& 99 [88, 111]
+& 56--169 \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+These statistics characterize the retained ROI images
+rather than the complete distribution of raw video
+frames. The observed variations may reflect combined
+effects of biological appearance, acquisition
+conditions, frame selection, and ROI extraction.
+Laplacian variance characterizes image detail
+and is not an isolated measure of motion blur.
+Consequently, these descriptive statistics do not
+separate biological growth from recording-session
+effects.
+
+The corresponding per-individual distributions are
+illustrated in Figure~\ref{fig:supp_roi_session_statistics}.
+
+\begin{figure*}[!htbp]
+\centering
+\includegraphics[
+    width=\textwidth,
+    height=0.82\textheight,
+    keepaspectratio
+]{Fig_R5_M3_roi_session_statistics.png}
+\caption{Descriptive image characteristics of stored
+dorsal ROIs across recording sessions. Each point
+represents the mean of ten ROI file entries for one
+individual ($n=311$ individuals per session).
+Boxes show the median and interquartile range;
+whiskers extend to observations within 1.5 times
+the interquartile range. Laplacian variance was
+calculated after resizing grayscale ROIs to
+$128\times128$ pixels. Other measurements were
+calculated at the stored ROI resolution before
+model preprocessing.}
+\label{fig:supp_roi_session_statistics}
+\end{figure*}
+
+\section{Qualitative comparison of PST and CST retrieval}
+\label{sec:supp_retrieval_examples}
+
+Figure~\ref{fig:supp_retrieval_examples} presents
+selected retrieval examples from matched PST and CST
+evaluations at temporal intervals of 63, 72, and 93 days.
+Both methods use identical query observations and
+reference galleries within each comparison.
+
+The examples include five cases in which CST corrects
+an individual-image retrieval error, one new CST
+image-level error, and one case in which both methods
+retrieve an incorrect gallery image.
+
+For query image $\ell$ belonging to identity $i$,
+the image-level separation margin is defined as
+\[
+m_{i,\ell} =
+\max_j s_{\ell,i,j}
+-
+\max_{k\neq i,\,j} s_{\ell,k,j},
+\]
+using the individual-gallery similarity scores defined
+in Supplementary Section~S7.
+
+The five-frame identity separation margin $M_i$
+follows Eq.~\eqref{eq:supp_identity_margin}.
+Unlike the seed-averaged margins in Fig.~6 of the
+main manuscript, the margins displayed here correspond
+to the individual models trained with seed 42.
+
+The selected examples illustrate challenging
+near-boundary decisions, including cases where
+individual-image retrieval fails but five-frame
+score fusion identifies the correct fish.
+Three examples demonstrate recovery by CST at both
+the individual-image and five-frame levels.
+These selected cases are illustrative rather than
+a statistical characterization of retrieval errors.
+
+\begin{figure*}[!p]
+\centering
+\includegraphics[
+    width=\textwidth,
+    height=0.92\textheight,
+    keepaspectratio
+]{FigS_PST_CST_retrieval_examples.png}
+\caption{Selected PST and CST retrieval examples at
+63, 72, and 93 days. Columns show the held-out query,
+PST top-ranked gallery image, and CST top-ranked gallery
+image, respectively. Green and red borders indicate
+correct and incorrect image-level predictions.
+The margins $m$ and $M$ denote image-level and normalized
+five-frame centroid separation, respectively.
+All examples use seed 42. ROIs were resized to uniform
+dimensions for visualization only.}
+\label{fig:supp_retrieval_examples}
+\end{figure*}
+
+\FloatBarrier
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{cas-refs}
+
+\end{document}
+
+

@@ -1,0 +1,22 @@
+{
+  "design_sha256": "1350ffd5956b61e87fd0472ff2009355cc8b8493abbc074524760e8065c97fa9",
+  "frozen_before_any_diagnostic_test": true,
+  "jobs": {
+    "s123_f1": "da141c41f9fca1d71f7eee2230fab081c91851a952fe962f067cd1579b5333e4",
+    "s123_f2": "10c2bcfac7b5c880b403dd502e42013e1c1976f89d1789deca9ca186a4fb1563",
+    "s123_f3": "8cca916393bca041b20914d97f7f33af0a75cd79c0704c8e5b2b01e15c470243",
+    "s123_f4": "bf1da675253fcf41dbe72a27a42835edde7e6e1e4b3a27ce5edbe095314d8144",
+    "s123_f5": "72365e91d2b4f97f1554f52ea2ad033e9ea06cc2a6c1d3abaf5a06f38c724f62",
+    "s2026_f1": "4c4bafd23af5630df06bc214c00a78da7e372ca3da19c4daf1634fb73ca6e965",
+    "s2026_f2": "90cdb5f6bec5cd2d7079c6c71beac1c06192d58c860980c5a270b8904bdd89eb",
+    "s2026_f3": "6a7b95a6412065021845bc1fb302dfb2863c3349cdb3356522950aa9489204fb",
+    "s2026_f4": "8d4e2e5bdce37e1f3b498d421353a909157db0fd722c5eb4343b68ce57435b71",
+    "s2026_f5": "0100fa7f3fc676ae817c7629ac1d350a00d66771183e187aeb6a81f844109bf9",
+    "s42_f1": "3c0cad3694dcc314bd78147f35d3d225edcca4467fd3bf10da1e3ec088d3ff21",
+    "s42_f2": "46afdf2d52331c9891f726e7513fa97d4d6f35e5e228c45ba47478b4085877e0",
+    "s42_f3": "52289d08f4f4d17a6ff50e2ace01b3b9b5e6e1080cea867ea43fc028133ded1f",
+    "s42_f4": "a9b77e8a7f453e53ff0396e164c26519933acce575c0abed1caea195cd580548",
+    "s42_f5": "d691c2a8ddafd1533818b2bffce0b71942272d5414fec13f905e6209ad056106"
+  },
+  "statement": "Retrospective diagnostic; no changes to original selected models or reported headline results. No test-based reselection."
+}

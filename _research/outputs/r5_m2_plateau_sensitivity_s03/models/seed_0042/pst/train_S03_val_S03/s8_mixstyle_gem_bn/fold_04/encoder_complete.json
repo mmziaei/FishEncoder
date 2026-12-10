@@ -1,0 +1,16 @@
+{
+  "checkpoint_sha256": "bcf54d9e6de3cb11eacfe8f5c4d61cb23f72838e8546bf6b191531024dd80995",
+  "config_hash": "159e1673c8925c47dbd882981448b9484ad96c4c7e86b72e214bfdaf41dc03a5",
+  "design_hash": "1350ffd5956b61e87fd0472ff2009355cc8b8493abbc074524760e8065c97fa9",
+  "job": {
+    "fold": 4,
+    "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+    "origin": "new_training",
+    "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+    "seed": 42,
+    "source_session": "S03",
+    "variant": "s8_mixstyle_gem_bn"
+  },
+  "selected_epoch": 200,
+  "summary_sha256": "050cd29c7c6bf0b292b6f1ffd546c881423a339bd426b2842a43bd81b19460ab"
+}

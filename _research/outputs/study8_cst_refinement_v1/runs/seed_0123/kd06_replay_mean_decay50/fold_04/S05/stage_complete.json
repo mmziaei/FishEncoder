@@ -1,0 +1,32 @@
+{
+  "files": {
+    "best_checkpoint.pt": "8176e10db8fb2e82f75c8a5e842323baaa8a79604909da46d7cf927049e08478",
+    "distillation_diagnostics.csv": "b66703fe10366860697dc09ed90a95238de6373b77352b37e1806cc5fa008749",
+    "initial_student.json": "85889828976e57f906986d418f2d433937232de9a4c653dbc623583e3beb09db",
+    "kd_by_source_session.csv": "5da7bd3c57832a919cbba2d82db45dab3284e979f597fc2297165b34f0e41b17",
+    "kd_progress.json": "efcc619540a9ed7d9eaddc2c8de83658ba9efba421dfc8cd8559ce9b39410124",
+    "replay_memory.json": "a6fcfae29d4d7048015fa1dd023c662a5ee84958c873ac7fdf3be114fb322db4",
+    "run_spec.json": "64532bf38a10d8a680ce209f8d569fc74b326837db730cde37445c26ac7d8baf",
+    "study8_scope_diagnostics.csv": "cbe186a6f3c7bbdd9ae67b060085257826d78ea7eaa35d47bfd90d1387c19c94",
+    "training_access.json": "d63dc36dba24abcd6bbce5c41065a2ac70731d2fb6bd6848f588ce8b5a823404",
+    "training_history.csv": "a40fbdaef45d76e0228e8fdca49697d5195ab5b980f74fe593f771833d6d5743",
+    "training_protocol.json": "01acc9fca88d7b17a92c821f185e5eab45dc6f5aacf32871eef28b8188f1cfac",
+    "training_summary.json": "8b8ae97cb263373e95f0374160aff283c1ac5fa39ca7c9f05a7c6bb9cb7d41a3",
+    "validation/native/complete.json": "e4b53a60f1f5f73924233bb2bc8bd3391860ec480f073f947795ee0ea3543860",
+    "validation/native/raw.csv": "ea460e9e8fb2be07182ac353b1c75e742f08d3e5e5782fb3ef58e3bdf07fb37f",
+    "validation/native/same_session_reproduction.json": "3942ce6e0fe33d8e864efb3a6113781359ba05c493dae01cbdab48d61a5bcff5",
+    "validation_identity_results.csv": "d6b2d9eb84479b45a8ec10d25e93920c0c901dd57849fd2a5af2cb406bcd5c3e",
+    "validation_metrics.csv": "ac871d74730b57599458829e1a82be1f4502de938c9701be767a8c74eb9f6c06",
+    "validation_query_results.csv": "c8ea5c9f1969656a4838d6f422d7abe4f1d1f29dc594586910f67d08f7517cf5"
+  },
+  "key": {
+    "config_hash": "a390e867e066923b57f973897af02353e1336ef285833dd1d413d6276d00403c",
+    "design_hash": "d09a2de96bb9dc7ffbddcfd6bf3b7f735faf50fca95637f69f1b13e7bd8dbb5d",
+    "fold": 4,
+    "replay_hash": "eac74940edaf31bcf257279f63b565ddfcf0149d6e01cfbf2015682c6f84fd4b",
+    "seed": 123,
+    "stage": "S05",
+    "teacher_sha256": "328e948a4d7663ac1a5383355dc06e5f29d55b15d63137dd022f437aa80e7cf3",
+    "variant": "kd06_replay_mean_decay50"
+  }
+}

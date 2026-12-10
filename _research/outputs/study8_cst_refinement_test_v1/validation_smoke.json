@@ -1,0 +1,191 @@
+{
+  "deltas": [
+    {
+      "archived": {
+        "image_mapr": 0.9940645160982685,
+        "image_rank1": 1.0,
+        "mean_score_rank1": 1.0
+      },
+      "delta_fraction": {
+        "image_mapr": 0.0,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "delta_pp": {
+        "image_mapr": 0.0,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "n_gallery_identities": 62,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": true,
+      "rank1_net_correct_difference": 0.0,
+      "reproduced": {
+        "image_mapr": 0.9940645160982685,
+        "image_rank1": 1.0,
+        "mean_score_rank1": 1.0
+      },
+      "scope": "validation",
+      "target": "S05"
+    },
+    {
+      "archived": {
+        "image_mapr": 0.9849677418124292,
+        "image_rank1": 1.0,
+        "mean_score_rank1": 1.0
+      },
+      "delta_fraction": {
+        "image_mapr": 0.0001612903225806095,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "delta_pp": {
+        "image_mapr": 0.01612903225806095,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "n_gallery_identities": 248,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": true,
+      "rank1_net_correct_difference": 0.0,
+      "reproduced": {
+        "image_mapr": 0.9851290321350098,
+        "image_rank1": 1.0,
+        "mean_score_rank1": 1.0
+      },
+      "scope": "train_validation",
+      "target": "S05"
+    },
+    {
+      "archived": {
+        "image_mapr": 0.9318494622938095,
+        "image_rank1": 0.9774193548387097,
+        "mean_score_rank1": 1.0
+      },
+      "delta_fraction": {
+        "image_mapr": -5.3763466496659085e-05,
+        "image_rank1": 0.003225806451612856,
+        "mean_score_rank1": 0.0
+      },
+      "delta_pp": {
+        "image_mapr": -0.0053763466496659085,
+        "image_rank1": 0.3225806451612856,
+        "mean_score_rank1": 0.0
+      },
+      "n_gallery_identities": 62,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": false,
+      "rank1_net_correct_difference": 0.9999999999999853,
+      "reproduced": {
+        "image_mapr": 0.9317956988273128,
+        "image_rank1": 0.9806451612903225,
+        "mean_score_rank1": 1.0
+      },
+      "scope": "validation",
+      "target": "S06"
+    },
+    {
+      "archived": {
+        "image_mapr": 0.8921720428620614,
+        "image_rank1": 0.9548387096774194,
+        "mean_score_rank1": 0.967741935483871
+      },
+      "delta_fraction": {
+        "image_mapr": 0.00038709677034820533,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "delta_pp": {
+        "image_mapr": 0.03870967703482053,
+        "image_rank1": 0.0,
+        "mean_score_rank1": 0.0
+      },
+      "n_gallery_identities": 248,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": true,
+      "rank1_net_correct_difference": 0.0,
+      "reproduced": {
+        "image_mapr": 0.8925591396324096,
+        "image_rank1": 0.9548387096774194,
+        "mean_score_rank1": 0.967741935483871
+      },
+      "scope": "train_validation",
+      "target": "S06"
+    },
+    {
+      "archived": {
+        "image_mapr": 0.8593978494213472,
+        "image_rank1": 0.9129032258064517,
+        "mean_score_rank1": 0.9193548387096774
+      },
+      "delta_fraction": {
+        "image_mapr": 0.00048387091967383444,
+        "image_rank1": -0.003225806451612967,
+        "mean_score_rank1": 0.0
+      },
+      "delta_pp": {
+        "image_mapr": 0.048387091967383444,
+        "image_rank1": -0.3225806451612967,
+        "mean_score_rank1": 0.0
+      },
+      "n_gallery_identities": 62,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": false,
+      "rank1_net_correct_difference": -1.0000000000000198,
+      "reproduced": {
+        "image_mapr": 0.8598817203410211,
+        "image_rank1": 0.9096774193548387,
+        "mean_score_rank1": 0.9193548387096774
+      },
+      "scope": "validation",
+      "target": "S07"
+    },
+    {
+      "archived": {
+        "image_mapr": 0.7984301075243181,
+        "image_rank1": 0.8580645161290322,
+        "mean_score_rank1": 0.8709677419354839
+      },
+      "delta_fraction": {
+        "image_mapr": 6.451629823256422e-05,
+        "image_rank1": -0.003225806451612856,
+        "mean_score_rank1": 0.016129032258064502
+      },
+      "delta_pp": {
+        "image_mapr": 0.006451629823256422,
+        "image_rank1": -0.3225806451612856,
+        "mean_score_rank1": 1.6129032258064502
+      },
+      "n_gallery_identities": 248,
+      "n_query_identities": 62,
+      "num_queries": 310,
+      "passed": false,
+      "rank1_net_correct_difference": -0.9999999999999853,
+      "reproduced": {
+        "image_mapr": 0.7984946238225507,
+        "image_rank1": 0.8548387096774194,
+        "mean_score_rank1": 0.8870967741935484
+      },
+      "scope": "train_validation",
+      "target": "S07"
+    }
+  ],
+  "key": {
+    "checkpoint_sha256": "4bd4bb69900fe092b3525a5885a443e0e0e86f19c018419787624fbde264f8ff",
+    "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+    "lock_sha256": "73faaa4a136dccfb75c4b3f866a9728d717072ac63b5d147cfa97638faa76666",
+    "protocol": "archived_dual_scope_v2",
+    "scopes": [
+      "validation",
+      "train_validation"
+    ]
+  },
+  "note": "Archived dual-scope batching restored; no tolerance relaxation, no selection changes.",
+  "status": "FAIL",
+  "tolerance_fraction": 0.002
+}

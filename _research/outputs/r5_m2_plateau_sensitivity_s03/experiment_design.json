@@ -1,0 +1,185 @@
+{
+  "cache_gib": 3.0,
+  "data": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+  "data_digest": "22bfe536ff3264c882e7c9c97a648d29c52449354ff69b232c1b0ebef369dbbf",
+  "device_name": "NVIDIA A100 80GB PCIe",
+  "eval_workers": 0,
+  "every": 5,
+  "execution_jobs": [
+    {
+      "fold": 1,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "origin": "new_training",
+      "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "seed": 42,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 2,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "origin": "new_training",
+      "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "seed": 42,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 3,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "origin": "new_training",
+      "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "seed": 42,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 4,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "origin": "new_training",
+      "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "seed": 42,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 5,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "origin": "new_training",
+      "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "seed": 42,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 1,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "origin": "new_training",
+      "relative_dir": "seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "seed": 123,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 2,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "origin": "new_training",
+      "relative_dir": "seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "seed": 123,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 3,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "origin": "new_training",
+      "relative_dir": "seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "seed": 123,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 4,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "origin": "new_training",
+      "relative_dir": "seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "seed": 123,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 5,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "origin": "new_training",
+      "relative_dir": "seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "seed": 123,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 1,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "origin": "new_training",
+      "relative_dir": "seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+      "seed": 2026,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 2,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "origin": "new_training",
+      "relative_dir": "seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02",
+      "seed": 2026,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 3,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "origin": "new_training",
+      "relative_dir": "seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03",
+      "seed": 2026,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 4,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "origin": "new_training",
+      "relative_dir": "seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04",
+      "seed": 2026,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    },
+    {
+      "fold": 5,
+      "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "origin": "new_training",
+      "relative_dir": "seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+      "seed": 2026,
+      "source_session": "S03",
+      "variant": "s8_mixstyle_gem_bn"
+    }
+  ],
+  "fast_s8": true,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "native_metrics": false,
+  "native_pst_sha256": "bac538b9769dd677a6f43cba6bf1cb1c8f7807b96d612bcc2f7b052b44b66ce4",
+  "plateau_threshold": 0.99,
+  "pretrained_backbone_sha256": "c25fd38797503065f9001a6b1606b25cb7344d7f756e2b0226996f598163e155",
+  "primary_tie_tolerance": 0.0001,
+  "roles_hash": "131a82ca9914dcc1db1b7f00fb1fbc551d35136a0673e342ef9630bb40747e4e",
+  "root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2",
+  "runner_sha256": "a7b466f4e138169a3a34d79455004ce2afd2a7b03cf5111f89ee021866d75ad0",
+  "runtime": {
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "pillow": "11.1.0",
+    "timm": "1.0.15",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121"
+  },
+  "script_sha256": "5b6aadd55822e475cc70575c0f237c8bf5c505c4a8398b58eb57a9598be02aa0",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "selection": "native source-session validation only; diagnostic candidates frozen before test; never reselect from test",
+  "source": "S03",
+  "targets": [
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "train_workers": 2,
+  "version": "1.0.1"
+}

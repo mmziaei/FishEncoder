@@ -1,0 +1,5 @@
+variant,label,n_seeds,n_folds,image_rank1_mean_percent,image_rank1_sd_pp,image_rank1_mean_rank,image_rank1_fold_wins,image_mapr_mean_percent,image_mapr_sd_pp,image_mapr_mean_rank,image_mapr_fold_wins,mean_score_rank1_mean_percent,mean_score_rank1_sd_pp,mean_score_rank1_mean_rank,mean_score_rank1_fold_wins
+fresh_replay,Fresh + replay,3,5,95.05848552085111,1.297681564024292,1.4,3,92.06536476820895,1.688122809404888,1.2,4,96.29914092279684,1.0952707863073663,1.4,3
+fresh_replay_distillation,Fresh + replay + distillation,3,5,94.6668942367867,1.4945330460041497,2.6,1,91.43633288303886,2.0800144451939184,2.4,1,95.70802753598453,1.42277173016708,2.6,0
+fresh_only,Fresh current-session pool only,3,5,91.34516697957558,1.6773025965325272,4.0,0,85.89917883807267,2.161475608615002,4.0,0,93.38169198384253,1.6328755133870925,4.0,0
+joint_all,Fresh joint all labelled images,3,5,94.77612789440747,1.2825431163724779,2.0,1,91.35634388817691,1.532807248737207,2.4,0,96.06701940035273,1.1129041786683067,2.0,2

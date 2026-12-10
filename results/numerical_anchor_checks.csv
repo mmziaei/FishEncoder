@@ -1,0 +1,37 @@
+check,recalculated,manuscript,decimal_places,status
+PST H1 mAP@5,96.67104197805205,96.67,2,MATCH
+PST H2 mAP@5,86.2158130781296,86.22,2,MATCH
+PST H3 mAP@5,60.82210615023011,60.82,2,MATCH
+PST H4 mAP@5,42.718454794789935,42.72,2,MATCH
+pst_matched HB,81.9378888353093,81.94,2,MATCH
+pst_matched 93 days,65.00161004530771,65.0,2,MATCH
+fresh_only HB,79.69257260211953,79.69,2,MATCH
+fresh_only 93 days,62.057695832394316,62.06,2,MATCH
+joint_all HB,86.08061265883563,86.08,2,MATCH
+joint_all 93 days,72.15652612999531,72.16,2,MATCH
+fresh_replay HB,87.54174513787332,87.54,2,MATCH
+fresh_replay 93 days,73.94051088078027,73.94,2,MATCH
+kd06_replay_mean_decay50 HB,87.84375685352695,87.84,2,MATCH
+kd06_replay_mean_decay50 93 days,74.74026054535268,74.74,2,MATCH
+CST restricted EP validation,94.662909665071,94.663,3,MATCH
+CST restricted HB validation,91.82023937953738,91.82,3,MATCH
+Five-frame fusion gain HB,1.7835428874855381,1.78,2,MATCH
+encoder validation orig_gap,20.214017987485768,20.21,2,MATCH
+encoder validation orig_gem_bn,62.46246946383874,62.46,2,MATCH
+encoder validation s8_gap,43.26366967410149,43.26,2,MATCH
+encoder validation s8_gap_bn,52.10050678644851,52.1,2,MATCH
+encoder validation s8_gem_bn,82.11871706540053,82.12,2,MATCH
+encoder validation s8_mixstyle_gem_bn,86.08063513719745,86.08,2,MATCH
+encoder test orig_gap,12.28337828741909,12.28,2,MATCH
+encoder test orig_gem_bn,53.79474596412642,53.79,2,MATCH
+encoder test s8_gap,31.20291346329291,31.2,2,MATCH
+encoder test s8_gap_bn,41.52772963420383,41.53,2,MATCH
+encoder test s8_gem_bn,75.24221333222506,75.24,2,MATCH
+encoder test s8_mixstyle_gem_bn,80.97082026718796,80.97,2,MATCH
+external pst longest bot_resnet50_k4,10.010043816999637,10.01,2,MATCH
+external pst longest resnet50_s8_matched,21.670938164513554,21.67,2,MATCH
+external pst longest fishencoder_pst,42.77791430936024,42.78,2,MATCH
+external replay longest bot_resnet50_k4,34.85208056855474,34.85,2,MATCH
+external replay longest resnet50_s8_matched,43.04762244642767,43.05,2,MATCH
+external replay longest fishencoder_replay,73.94051088078027,73.94,2,MATCH
+CST update cost minutes,31.76164857561347,31.76,2,MATCH

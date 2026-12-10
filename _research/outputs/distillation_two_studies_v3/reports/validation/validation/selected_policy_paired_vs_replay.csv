@@ -1,0 +1,16 @@
+variant,reference,metric,mean_delta_pp,nominal_95ci_low_pp,nominal_95ci_high_pp,nominal_ci_positive,nominal_ci_negative,n_fold_differences,verdict,seed_wins,n_seeds,fold_wins,n_folds,pair_mean_wins,n_pair_means,seed_fold_pair_wins,seed_fold_pair_ties,n_seed_fold_pairs
+fresh_replay,fresh_replay,image_mapr,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+fresh_replay,fresh_replay,image_rank1,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+fresh_replay,fresh_replay,mean_score_rank1,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+selected_kd,fresh_replay,image_mapr,0.3238643324271123,-0.17085234212427114,0.8185810069784958,False,False,5,higher observed mean,3,3,4,5,5,6,49,7,90
+selected_kd,fresh_replay,image_rank1,0.3346418615235791,-0.23617854510458736,0.9054622681517456,False,False,5,higher observed mean,2,3,4,5,4,6,38,32,90
+selected_kd,fresh_replay,mean_score_rank1,0.3205894066109124,-0.058570979597532546,0.6997497928193573,False,False,5,higher observed mean,2,3,4,5,2,6,20,59,90
+selected_any,fresh_replay,image_mapr,0.37668392387797384,-0.00613641960408301,0.7595042673600307,False,False,5,higher observed mean,3,3,4,5,3,6,41,25,90
+selected_any,fresh_replay,image_rank1,0.4134949081185596,0.02332369335467599,0.8036661228824432,True,False,5,higher observed mean,3,3,4,5,4,6,31,46,90
+selected_any,fresh_replay,mean_score_rank1,0.33851055356431914,-0.004861819685751556,0.6818829268143898,False,False,5,higher observed mean,3,3,4,5,2,6,17,65,90
+selected_previous_kd,fresh_replay,image_mapr,0.14839240908436863,-0.529089602838317,0.8258744210070541,False,False,5,higher observed mean,3,3,4,5,3,6,43,4,90
+selected_previous_kd,fresh_replay,image_rank1,0.2557888149285986,-0.42907312490578187,0.9406507547629791,False,False,5,higher observed mean,2,3,4,5,3,6,35,30,90
+selected_previous_kd,fresh_replay,mean_score_rank1,0.3385105535643163,-0.28618054279328736,0.96320164992192,False,False,5,higher observed mean,3,3,4,5,3,6,21,58,90
+selected_previous_any,fresh_replay,image_mapr,0.28453338677979334,-0.12388231245636155,0.6929490860159482,False,False,5,higher observed mean,3,3,4,5,4,6,39,22,90
+selected_previous_any,fresh_replay,image_rank1,0.37765261421175184,-0.043265451399303156,0.7985706798228068,False,False,5,higher observed mean,3,3,4,5,4,6,32,45,90
+selected_previous_any,fresh_replay,mean_score_rank1,0.4460374352847481,0.10507691656952439,0.7869979539999719,True,False,5,higher observed mean,3,3,4,5,3,6,17,68,90

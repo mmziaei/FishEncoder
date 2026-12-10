@@ -1,0 +1,11 @@
+{
+  "data_loader": "native sampler/generator/worker settings; deterministic metadata wrapper",
+  "data_records_sha256": "ac7c0501949f5f9b9fe4d2d52f89cb4ee61bc37222fb1c5aadad2ce74975678f",
+  "effective_batch_size": 64,
+  "loader_construction_rng_unchanged": true,
+  "n_images": 1683,
+  "n_replay_images": 748,
+  "note": "Retains archived KD-path RNG behavior. This does not retroactively establish paired replay/KD trajectories.",
+  "teacher_loader": "unchanged native loader",
+  "teacher_loading_preserves_rng": false
+}

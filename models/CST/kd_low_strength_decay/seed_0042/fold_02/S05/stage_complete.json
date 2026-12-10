@@ -1,0 +1,31 @@
+{
+  "files": {
+    "best_checkpoint.pt": "270ea7bae1a3ecdb787d4d64559ce155a8625a9554f7ff6d2f4c36c4f3221624",
+    "distillation_diagnostics.csv": "423627a6d272cf18a02d0b6b51fc75223e634fc1bb069c8ae434f8625173aaa7",
+    "initial_student.json": "367518d6103f84341a2333f4328f21c32a44b031273df28dd3ab255d76a65d86",
+    "kd_by_source_session.csv": "ac78a6c2826d17cc5b50bb59f0ab42dd321540efc3ec7e8aa32dea04b012e87d",
+    "kd_progress.json": "2d4b4a83928c9da81164a3e79d6b820eb7622bba482b5877892826b1989e5f07",
+    "replay_memory.json": "919b4a5c18b3c2480970a37ea03c44292fe9bfe86f7aff81ff5b186d65340ff4",
+    "run_spec.json": "215b72ecdc1af6d9f70f878a48ccb15a4360947194f255739c3dcce87a61d9ab",
+    "training_access.json": "56d071089745efb35e27d2374ae78b0f82568558b3f544e57b744d19be733503",
+    "training_history.csv": "66e95ca4bf74b52a3eb5da053975064f9a0c30962f83c2f60cd1708ff065acc8",
+    "training_protocol.json": "5376b14fac432aafd18a632ece2dddf08defafaf336a0340f8fe5240b9a5c1ad",
+    "training_summary.json": "4e9b07d6037f3af581f14bd7afa53cd75a99076d6880b041016c113ad169e26a",
+    "validation/native/complete.json": "cff90bfe18de4a5921cee221c193bbdb5ea8c4025c663f0929587d33d4712d9f",
+    "validation/native/raw.csv": "ca49c93ea6bfca88a0ec404a4b70b3bd5622f14bbfed6283e4899cba03aa89bd",
+    "validation/native/same_session_reproduction.json": "3942ce6e0fe33d8e864efb3a6113781359ba05c493dae01cbdab48d61a5bcff5",
+    "validation_identity_results.csv": "1cef72fc02599d0b24f7ea9cef2a1f93d92cb9238398eca7e8867d735c12a6de",
+    "validation_metrics.csv": "0137a0a73f1210fe315c793a712bee467f7776c5abf6f7cc871fa27f4fed5f30",
+    "validation_query_results.csv": "f1adb85cb4dcf5891ace05a5ab609e4d4373b125b31d81f228bf4c28a8031b0b"
+  },
+  "key": {
+    "config_hash": "ff2a37470cfa461984f7d426702c9956c4f86729fe9eb25472fb641568eda0f2",
+    "design_hash": "96a3f6ed50eb3592d9dd45e08d04ef2a90bac07b599bf9e02929468e096790ae",
+    "fold": 2,
+    "replay_hash": "d77497ac4c11a5e3afb079f7add61419b2d8b966ce5f2a405adfc98a228489cd",
+    "seed": 42,
+    "stage": "S05",
+    "teacher_sha256": "c26a487ca2ab1c7c198e622020ce0d99b667d1534221e62ce83f218b824d9d33",
+    "variant": "kd_low_strength_decay"
+  }
+}

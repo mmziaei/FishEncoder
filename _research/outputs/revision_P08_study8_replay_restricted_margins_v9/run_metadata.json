@@ -1,0 +1,127 @@
+{
+  "adopted_cst": "kd06_replay_mean_decay50",
+  "archive_versions": {
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "pillow": "11.1.0",
+    "timm": "1.0.15",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121"
+  },
+  "archived_reference_hashes": {
+    "matched_seed_fold_metrics.csv": "044468002c48867dc94e2cc79301c5728966dab62c747714eb2e00143968ba26",
+    "old_P08": "0b67654446fa229b0a31b77e8bed789c08aa56e61d813a365bf1374a290509b5",
+    "study8_v3": "b457f56c7abe883f85f75a6a66a5494aec701127bb446c339257ee5ae0c65217"
+  },
+  "caution": "Retrospective diagnostic of the adopted configuration. The historical Study 8 locked primary was kd06_decay30, not the adopted recipe. Previously observed test data and archived pool/support content overlap limit independence. No selection is performed here.",
+  "figure_margin": "cosine(normalized query centroid, correct normalized gallery centroid) minus maximum cosine to incorrect gallery centroid",
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "historical_primary": "kd06_decay30",
+  "native_retrieval_margin": "mean of five query-to-correct-gallery-centroid cosine scores minus maximum mean score to incorrect gallery centroid",
+  "pairs": [
+    [
+      "S06",
+      "S07"
+    ],
+    [
+      "S04",
+      "S05"
+    ],
+    [
+      "S05",
+      "S06"
+    ],
+    [
+      "S05",
+      "S07"
+    ],
+    [
+      "S04",
+      "S06"
+    ],
+    [
+      "S04",
+      "S07"
+    ]
+  ],
+  "paths": {
+    "cst": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1",
+    "cst_test": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_test_v1",
+    "data": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+    "output": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9",
+    "previous_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v2",
+    "previous_v3_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v3",
+    "previous_v4_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v4",
+    "previous_v5_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v5",
+    "previous_v6_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v6",
+    "previous_v7_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v7",
+    "previous_v8_cache": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v8",
+    "pst": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel",
+    "root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2"
+  },
+  "r4_stages": [
+    [
+      "PST",
+      "S03",
+      "S04"
+    ],
+    [
+      "CST",
+      "S04",
+      "S05"
+    ],
+    [
+      "CST",
+      "S05",
+      "S06"
+    ],
+    [
+      "CST",
+      "S06",
+      "S07"
+    ]
+  ],
+  "reference_id": "68edbce163db9d6f1b4fd680827c1fa876e4cccb2264d3f4f51dc26738227feb",
+  "runtime": {
+    "allow_bounded_reproduction": false,
+    "collect_archive_drift": true,
+    "cst_test_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_test_v1",
+    "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+    "device": "cuda:0",
+    "fast_s8": true,
+    "protocol": "P08_v6_native_score_fusion_and_august_normalized_centroid_margin",
+    "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+    "settings": {
+      "benchmark": false,
+      "cuda": "12.1",
+      "cudnn": 90100,
+      "cudnn_deterministic": false,
+      "cudnn_tf32": true,
+      "deterministic_algorithms": false,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "matmul_precision": "highest",
+      "matmul_tf32": false,
+      "threads": 1,
+      "torch": "2.5.1+cu121"
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "opencv": "5.0.0",
+      "pillow": "11.1.0",
+      "timm": "1.0.15",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121"
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ]
+}

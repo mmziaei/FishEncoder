@@ -1,0 +1,2 @@
+variant,label,n_seeds,n_folds,image_rank1_mean_percent,image_rank1_sd_pp,image_rank1_mean_rank,image_rank1_fold_wins,image_mapr_mean_percent,image_mapr_sd_pp,image_mapr_mean_rank,image_mapr_fold_wins,mean_score_rank1_mean_percent,mean_score_rank1_sd_pp,mean_score_rank1_mean_rank,mean_score_rank1_fold_wins
+selected_pst,Validation-selected PST,3,5,86.40163850486431,1.6324030970810974,1.0,5,80.96942742418472,1.5516179428727077,1.0,5,88.51237412527735,1.7783952134087069,1.0,5

@@ -1,0 +1,2 @@
+variant,label,n_seeds,n_folds,image_rank1_mean_percent,image_rank1_sd_pp,image_rank1_mean_rank,image_rank1_fold_wins,image_mapr_mean_percent,image_mapr_sd_pp,image_mapr_mean_rank,image_mapr_fold_wins,mean_score_rank1_mean_percent,mean_score_rank1_sd_pp,mean_score_rank1_mean_rank,mean_score_rank1_fold_wins
+s8_mixstyle_gem_bn,ConvNeXt-S8 + MixStyle + GeM + BNNeck,3,5,87.25765488991296,1.3107691587660253,1.0,5,81.9325340950903,1.4050005219630581,1.0,5,89.18825738180577,1.3939471636912875,1.0,5

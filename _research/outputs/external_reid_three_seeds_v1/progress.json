@@ -1,0 +1,14 @@
+{
+  "active": [
+    {
+      "epoch": "190",
+      "job": "runs/replay/bot_resnet50_k2/seed_2026/fold_05/S05",
+      "log": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/external_reid_three_seeds_v1/logs/runs__replay__bot_resnet50_k2__seed_2026__fold_05__S05.log"
+    }
+  ],
+  "completed": 419,
+  "concurrency_cap": 12,
+  "free_gpu_gib": 76.49578857421875,
+  "queued": 0,
+  "total": 420
+}

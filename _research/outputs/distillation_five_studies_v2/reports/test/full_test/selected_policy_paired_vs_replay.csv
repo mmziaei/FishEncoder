@@ -1,0 +1,10 @@
+variant,reference,metric,mean_delta_pp,nominal_95ci_low_pp,nominal_95ci_high_pp,nominal_ci_positive,nominal_ci_negative,n_fold_differences,verdict,seed_wins,n_seeds,fold_wins,n_folds,pair_mean_wins,n_pair_means,seed_fold_pair_wins,seed_fold_pair_ties,n_seed_fold_pairs
+fresh_replay,fresh_replay,image_mapr,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+fresh_replay,fresh_replay,image_rank1,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+fresh_replay,fresh_replay,mean_score_rank1,0.0,0.0,0.0,False,False,5,reference,0,3,0,5,0,6,0,90,90
+selected_kd,fresh_replay,image_mapr,0.06482713815701117,-0.8461947405873899,0.9758490169014121,False,False,5,higher observed mean,2,3,3,5,3,6,39,0,90
+selected_kd,fresh_replay,image_rank1,0.4564487682767265,-0.6452798785452711,1.558177415098724,False,False,5,higher observed mean,3,3,4,5,4,6,41,21,90
+selected_kd,fresh_replay,mean_score_rank1,0.5706320760084168,-0.18821907208597422,1.3294832241028078,False,False,5,higher observed mean,3,3,4,5,2,6,23,53,90
+selected_any,fresh_replay,image_mapr,0.1343970324332247,-0.7354382174520331,1.0042322823184824,False,False,5,higher observed mean,2,3,3,5,3,6,33,18,90
+selected_any,fresh_replay,image_rank1,0.3847641804631053,-0.7468286749814124,1.5163570359076228,False,False,5,higher observed mean,3,3,3,5,3,6,31,36,90
+selected_any,fresh_replay,mean_score_rank1,0.44518404733458394,-0.3732270177859899,1.2635951124551577,False,False,5,higher observed mean,3,3,3,5,3,6,19,61,90

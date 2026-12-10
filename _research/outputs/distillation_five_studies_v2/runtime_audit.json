@@ -1,0 +1,32 @@
+{
+  "design_hash": "0cc6eea1be5a288b9f715361fded13c9c7bcae7af4338824adfd3c4dafd9b731",
+  "new_kd_audit": {
+    "limitation": "One real data batch and tensor loss/gradient checks, not a repeated full training run",
+    "native_loader_first_batch_exact": true,
+    "native_loader_first_labels_exact": true,
+    "native_loader_rng_after_first_batch_exact": true,
+    "status": "PASS",
+    "tensor_checks": {
+      "checks": [
+        {
+          "amp": false,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        },
+        {
+          "amp": true,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        }
+      ],
+      "reuse_scope": "S04, identical seed/fold/teacher/data/native training protocol",
+      "status": "PASS"
+    }
+  },
+  "no_control_training_or_inference": true,
+  "reused_stride8_audit_sha256": "7e78c205f89362ba9c0f1e52ff6e96535c8d683a45aec4c487a8b87e8dfd6a20",
+  "shared_S04_proof": "Study4/5 loss and embedding-gradient equality at all-one recency weights",
+  "status": "PASS"
+}

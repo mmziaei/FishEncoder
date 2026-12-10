@@ -1,0 +1,6 @@
+fold,train_identities,validation_identities,test_identities,test_query_images,gallery_identities,gallery_images
+1,186,62,63,315,311,1555
+2,187,62,62,310,311,1555
+3,187,62,62,310,311,1555
+4,187,62,62,310,311,1555
+5,186,63,62,310,311,1555

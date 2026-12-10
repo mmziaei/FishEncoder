@@ -1,0 +1,173 @@
+{
+  "audit": {
+    "limitation": "Finite sampled-step equivalence, not proof of an identical full training trajectory.",
+    "reports": [
+      {
+        "checks": [
+          {
+            "amp": false,
+            "embedding_max_abs": 0.0,
+            "feature_max_abs": 0.0,
+            "mode": "eval"
+          },
+          {
+            "amp": true,
+            "embedding_max_abs": 0.0,
+            "feature_max_abs": 0.0,
+            "mode": "eval"
+          },
+          {
+            "amp": false,
+            "distill": false,
+            "finite_scale": 1.0,
+            "frozen": false,
+            "gradient_max_abs": 1.1920928955078125e-07,
+            "matched_overflow_scales": [],
+            "mode": "train",
+            "post_step_max_abs": 3.725290298461914e-09,
+            "rng_identical": true
+          },
+          {
+            "amp": true,
+            "distill": false,
+            "finite_scale": 32768.0,
+            "frozen": false,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [
+              65536.0
+            ],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          }
+        ],
+        "full_seconds": 0.008533455594442785,
+        "inference_speedup": 4.313194710825149,
+        "label": "PST/s8_mixstyle_gem_bn",
+        "short_seconds": 0.001978453597985208,
+        "status": "PASS"
+      },
+      {
+        "checks": [
+          {
+            "amp": false,
+            "embedding_max_abs": 0.0,
+            "feature_max_abs": 0.0,
+            "mode": "eval"
+          },
+          {
+            "amp": true,
+            "embedding_max_abs": 0.0,
+            "feature_max_abs": 0.0,
+            "mode": "eval"
+          },
+          {
+            "amp": false,
+            "distill": false,
+            "finite_scale": 1.0,
+            "frozen": true,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          },
+          {
+            "amp": true,
+            "distill": false,
+            "finite_scale": 16384.0,
+            "frozen": true,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [
+              65536.0,
+              32768.0
+            ],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          },
+          {
+            "amp": false,
+            "distill": true,
+            "finite_scale": 1.0,
+            "frozen": true,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          },
+          {
+            "amp": true,
+            "distill": true,
+            "finite_scale": 16384.0,
+            "frozen": true,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [
+              65536.0,
+              32768.0
+            ],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          },
+          {
+            "amp": false,
+            "distill": false,
+            "finite_scale": 1.0,
+            "frozen": false,
+            "gradient_max_abs": 1.1920928955078125e-07,
+            "matched_overflow_scales": [],
+            "mode": "train",
+            "post_step_max_abs": 3.725290298461914e-09,
+            "rng_identical": true
+          },
+          {
+            "amp": true,
+            "distill": false,
+            "finite_scale": 32768.0,
+            "frozen": false,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [
+              65536.0
+            ],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          },
+          {
+            "amp": false,
+            "distill": true,
+            "finite_scale": 1.0,
+            "frozen": false,
+            "gradient_max_abs": 1.1920928955078125e-07,
+            "matched_overflow_scales": [],
+            "mode": "train",
+            "post_step_max_abs": 3.725290298461914e-09,
+            "rng_identical": true
+          },
+          {
+            "amp": true,
+            "distill": true,
+            "finite_scale": 32768.0,
+            "frozen": false,
+            "gradient_max_abs": 0.0,
+            "matched_overflow_scales": [
+              65536.0
+            ],
+            "mode": "train",
+            "post_step_max_abs": 0.0,
+            "rng_identical": true
+          }
+        ],
+        "full_seconds": 0.008066701609641314,
+        "inference_speedup": 4.209474394454192,
+        "label": "CST/s8_mixstyle_gem_bn",
+        "short_seconds": 0.001916320389136672,
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS"
+  },
+  "design_hash": "5161987ce17eaf6d48a5c0aab86d3a8f98c17ef04f7f5a2bbfcf825ee7eb2edc"
+}

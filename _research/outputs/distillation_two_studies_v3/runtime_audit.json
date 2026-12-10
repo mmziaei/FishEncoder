@@ -1,0 +1,49 @@
+{
+  "design_hash": "96a3f6ed50eb3592d9dd45e08d04ef2a90bac07b599bf9e02929468e096790ae",
+  "extension_note": "tensor, native loader and training-only prototype-bank audits; no control retraining",
+  "new_kd_audit": {
+    "extension_tensor_checks": {
+      "all_zero_weights": true,
+      "cross_session_gate": true,
+      "finite_student_grad": true,
+      "status": "PASS",
+      "teacher_detached": true,
+      "wrong_identity_zero": true
+    },
+    "limitation": "One real data batch and tensor loss/gradient checks, not a repeated full training run",
+    "native_loader_first_batch_exact": true,
+    "native_loader_first_labels_exact": true,
+    "native_loader_rng_after_first_batch_exact": true,
+    "real_training_only_bank": {
+      "report": "audit/cross_session/cross_session_bank.json",
+      "shape": [
+        2,
+        186,
+        512
+      ],
+      "status": "PASS"
+    },
+    "status": "PASS",
+    "tensor_checks": {
+      "checks": [
+        {
+          "amp": false,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        },
+        {
+          "amp": true,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        }
+      ],
+      "reuse_scope": "S04, identical seed/fold/teacher/data/native training protocol",
+      "status": "PASS"
+    }
+  },
+  "no_control_training_or_inference": true,
+  "reused_stride8_audit_sha256": "7e78c205f89362ba9c0f1e52ff6e96535c8d683a45aec4c487a8b87e8dfd6a20",
+  "status": "PASS"
+}

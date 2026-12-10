@@ -1,0 +1,18 @@
+{
+  "design_sha256": "86d97a99eac72cbd8d2197938ab7c812681ff373bc1b9139dd8793a898b8b069",
+  "job": {
+    "fold": 1,
+    "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S06_val_S06/s8_mixstyle_gem_bn/fold_01",
+    "origin": "verified_recent_reuse",
+    "relative_dir": "seed_0042/pst/train_S06_val_S06/s8_mixstyle_gem_bn/fold_01",
+    "seed": 42,
+    "source_session": "S06",
+    "variant": "s8_mixstyle_gem_bn"
+  },
+  "note": "Two repeated native-AMP benchmark-off evaluations on validation identities only; finite diagnostic, not proof of all inference reproducibility.",
+  "prediction_signatures": [
+    "d531792945c1be006f6f5d06c692f77fbca944197dbe962c03f8675956105178",
+    "d531792945c1be006f6f5d06c692f77fbca944197dbe962c03f8675956105178"
+  ],
+  "status": "PASS"
+}

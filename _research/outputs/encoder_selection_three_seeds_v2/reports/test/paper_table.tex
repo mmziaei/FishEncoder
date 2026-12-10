@@ -1,0 +1,14 @@
+\begin{tabular}{lrrr}
+\toprule
+Encoder & mAP@5 (\%) & Image Rank-1 (\%) & Score-fused Rank-1 (\%) \\
+\midrule
+S8 + MixStyle + GeM + BNNeck & $80.971 \pm 1.549$ & $86.400 \pm 1.606$ & $88.523 \pm 1.783$ \\
+S8 + fusion + MixStyle + GeM + BNNeck & $80.605 \pm 1.625$ & $86.227 \pm 1.654$ & $88.301 \pm 1.471$ \\
+S8 + GeM + BNNeck & $75.242 \pm 1.727$ & $81.684 \pm 1.909$ & $83.725 \pm 1.971$ \\
+S8 + fusion + GeM + BNNeck & $75.063 \pm 1.811$ & $81.431 \pm 2.008$ & $83.743 \pm 1.995$ \\
+S16 + GeM + BNNeck & $53.795 \pm 2.322$ & $63.139 \pm 2.818$ & $66.861 \pm 3.412$ \\
+S8 + GAP + BNNeck & $41.528 \pm 1.479$ & $51.744 \pm 2.102$ & $56.583 \pm 2.354$ \\
+S8 + GAP & $31.203 \pm 1.278$ & $40.729 \pm 1.486$ & $44.871 \pm 1.797$ \\
+S16 + GAP & $12.283 \pm 0.977$ & $19.754 \pm 1.794$ & $23.685 \pm 2.417$ \\
+\bottomrule
+\end{tabular}

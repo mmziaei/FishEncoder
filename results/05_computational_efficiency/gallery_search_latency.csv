@@ -1,0 +1,3 @@
+method,mean_ms,sd_ms
+individual_gallery_top5,0.03915525088086724,0.00010467167628311583
+centroid_gallery_five_query_fusion,0.027879166649654508,0.0008050327899530509

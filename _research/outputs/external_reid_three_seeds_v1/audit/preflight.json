@@ -1,0 +1,78 @@
+{
+  "design_sha256": "14011bf89f782c4c12031c883c77e7b8e8450af9ef7c96e1b435176cb4c3f623",
+  "models": [
+    {
+      "audit_validation_map5": 0.9800000000000001,
+      "embedding": [
+        16,
+        2048
+      ],
+      "feature_map": [
+        16,
+        2048,
+        8,
+        8
+      ],
+      "loss": 4.536767482757568,
+      "native_real_image_batch": 16,
+      "parameters": 23520320,
+      "real_replay_batch": 16,
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "audit_validation_map5": 0.9800000000000001,
+      "embedding": [
+        8,
+        2048
+      ],
+      "feature_map": [
+        8,
+        2048,
+        8,
+        8
+      ],
+      "loss": 3.195545196533203,
+      "native_real_image_batch": 8,
+      "parameters": 23520320,
+      "real_replay_batch": 8,
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "audit_validation_map5": 0.9800000000000001,
+      "embedding": [
+        8,
+        2048
+      ],
+      "feature_map": [
+        8,
+        2048,
+        8,
+        8
+      ],
+      "loss": 0.28383827209472656,
+      "native_real_image_batch": 8,
+      "parameters": 23520320,
+      "real_replay_batch": 8,
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "audit_validation_map5": 1.0,
+      "embedding": [
+        8,
+        512
+      ],
+      "feature_map": [
+        8,
+        512,
+        16,
+        16
+      ],
+      "loss": 0.3549935519695282,
+      "native_real_image_batch": 8,
+      "parameters": 1710656,
+      "real_replay_batch": 8,
+      "variant": "resnet50_s8_matched"
+    }
+  ],
+  "status": "PASS"
+}

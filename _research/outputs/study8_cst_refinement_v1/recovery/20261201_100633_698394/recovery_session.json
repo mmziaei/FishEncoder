@@ -1,0 +1,852 @@
+{
+  "audit": {
+    "command": "train_validate",
+    "complete_chains": 37,
+    "completed_stage_policy": "reuse after full artifact and native dependency verification",
+    "incomplete_stage_policy": "retain folder and restart stage at epoch 1",
+    "incomplete_stages": 4,
+    "issues": [],
+    "live_workers": [],
+    "minimum_expected_completed_stages": 116,
+    "not_started_stages": 14,
+    "original_code_checks_retained": true,
+    "original_code_hash": "2973e3b43c2f41854e7b8d4a79e621c4bf9a273a7ee2d46e3d31f89822ff3b15",
+    "original_design_hash": "d09a2de96bb9dc7ffbddcfd6bf3b7f735faf50fca95637f69f1b13e7bd8dbb5d",
+    "output": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1",
+    "recovery_version": "1.0.0-scheduler-recovery",
+    "remaining_stages": 18,
+    "runner": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/run_study8_cst_refinement.py",
+    "stages": [
+      {
+        "job_id": "kd04_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_01/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_01/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f1",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_01/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_02/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_02/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f2",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_02/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_03/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_03/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f3",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_03/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_04/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_04/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f4",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_04/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd04_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_05/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_05/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_decay30/fold_05/S06",
+        "stage": "S06",
+        "status": "INCOMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s42_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0042/kd06_replay_mean_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "INCOMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "INCOMPLETE"
+      },
+      {
+        "job_id": "kd04_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd04_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_05/S04",
+        "stage": "S04",
+        "status": "VERIFIED_COMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_05/S05",
+        "stage": "S05",
+        "status": "INCOMPLETE"
+      },
+      {
+        "job_id": "kd06_decay30_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_decay30/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s123_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_0123/kd06_replay_mean_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd04_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd04_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_05/S04",
+        "stage": "S04",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_05/S05",
+        "stage": "S05",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_decay30_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_decay30/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_05/S04",
+        "stage": "S04",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_05/S05",
+        "stage": "S05",
+        "status": "NOT_STARTED"
+      },
+      {
+        "job_id": "kd06_replay_mean_decay50_s2026_f5",
+        "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/runs/seed_2026/kd06_replay_mean_decay50/fold_05/S06",
+        "stage": "S06",
+        "status": "NOT_STARTED"
+      }
+    ],
+    "stamp": "20261201_100633_698394",
+    "status": "AUDIT_PASS",
+    "total_chains": 45,
+    "total_stages": 135,
+    "verified_stages": 117
+  },
+  "change_scope": "scheduler, progress and diagnostics only; original workers unchanged",
+  "error": "Worker failed (exit 1): kd06_replay_mean_decay50_s123_f5. Inspect /home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/worker_logs/train_validate/20261201_100633_698394_recovery/job_0041.log",
+  "frozen_jobs": 4,
+  "initial_verified_stages": 117,
+  "log_directory": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_v1/worker_logs/train_validate/20261201_100633_698394_recovery",
+  "original_code_hash": "2973e3b43c2f41854e7b8d4a79e621c4bf9a273a7ee2d46e3d31f89822ff3b15",
+  "original_design_hash": "d09a2de96bb9dc7ffbddcfd6bf3b7f735faf50fca95637f69f1b13e7bd8dbb5d",
+  "original_runner": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/run_study8_cst_refinement.py",
+  "queued_chains": 8,
+  "recovery_file": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/resume_study8_cst_refinement.py",
+  "recovery_sha256": "2410c07f615a961fe20380888147a1667fa927a11c3967fc8b5850c756b7550b",
+  "reused_complete_chains": 37,
+  "stamp": "20261201_100633_698394",
+  "status": "FAILED",
+  "version": "1.0.0-scheduler-recovery"
+}

@@ -1,0 +1,42 @@
+{
+  "1": {
+    "scores": {
+      "fresh_replay": 94.3293906742954,
+      "fresh_replay_distillation": 93.82538828130906
+    },
+    "validation_map5_percent": 94.3293906742954,
+    "winner": "fresh_replay"
+  },
+  "2": {
+    "scores": {
+      "fresh_replay": 94.96636796889553,
+      "fresh_replay_distillation": 94.07974909662559
+    },
+    "validation_map5_percent": 94.96636796889553,
+    "winner": "fresh_replay"
+  },
+  "3": {
+    "scores": {
+      "fresh_replay": 94.11051373611001,
+      "fresh_replay_distillation": 93.85358422129384
+    },
+    "validation_map5_percent": 94.11051373611001,
+    "winner": "fresh_replay"
+  },
+  "4": {
+    "scores": {
+      "fresh_replay": 92.89091994210169,
+      "fresh_replay_distillation": 92.31415769217476
+    },
+    "validation_map5_percent": 92.89091994210169,
+    "winner": "fresh_replay"
+  },
+  "5": {
+    "scores": {
+      "fresh_replay": 96.32069370402861,
+      "fresh_replay_distillation": 96.63486183982678
+    },
+    "validation_map5_percent": 96.63486183982678,
+    "winner": "fresh_replay_distillation"
+  }
+}

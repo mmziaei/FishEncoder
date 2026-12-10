@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "73ea531d8688606607ce6bf1bb3238fd937fb148f203e1497aa5f0de7c4e1da0",
+  "key": {
+    "config_hash": "fc1f06489762806e7399435b09940a8eb61250ef7b6b0c284fb3fb30d00a694b",
+    "dependencies": {},
+    "encoder": "s8_mixstyle_gem_bn",
+    "fold": 2,
+    "seed": 123,
+    "source_session": "S03",
+    "study": "PST",
+    "variant": "s8_mixstyle_gem_bn"
+  }
+}

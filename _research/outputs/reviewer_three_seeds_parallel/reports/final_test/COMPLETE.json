@@ -1,0 +1,8 @@
+{
+  "cst_encoder_policy": "validation_selected",
+  "external_resnet": "deferred",
+  "historical_dataset_previously_examined": true,
+  "plateau_diagnostics_used_for_selection": false,
+  "selection_lock_sha256": "3611d1bee234b403c1674a7216c204e1f14df11faf0227b243ca5f1541d88977",
+  "status": "COMPLETE"
+}

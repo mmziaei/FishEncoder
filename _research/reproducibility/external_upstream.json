@@ -1,0 +1,14 @@
+{
+  "commit": "3da7e6f03164a92e696cb6da059b1cd771b0346d",
+  "files": {
+    "configs/softmax_triplet.yml": "4c2559a6e82e62a36aafa391d1978fa89f9823abcbc93ea039321dfe707d32d5",
+    "layers/triplet_loss.py": "dde835dca373a63a34a9f61c93b3b3231e324a514a987b246c9b4b65efc390fc",
+    "modeling/backbones/resnet.py": "c644499ae139197a448cd4e5f66cc044c4d77057d9a91d30ab06d9b4fe8eab1e",
+    "modeling/backbones/resnet_ibn_a.py": "ccb256cafdc2393c8f71318b469f36dca52b03a8a4a842c62c701d0a63d351f4",
+    "modeling/backbones/senet.py": "d9ecdbe95391a955b8dff48a65f1c2c91f560d029bddbce095f3ce5f7d4c265b",
+    "modeling/baseline.py": "78234efb2613be8379fe61c7a48a4ec5e32a8e3c71cec4ba3655e9a82eec977c"
+  },
+  "url": "https://github.com/michuanhaohao/reid-strong-baseline.git",
+  "weights_sha256": "19c8e3572231adff6824a2da93fd67b5986919a2e65f8b6007eab4edee220097",
+  "weights_url": "https://download.pytorch.org/models/resnet50-19c8e357.pth"
+}

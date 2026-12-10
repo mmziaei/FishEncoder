@@ -1,0 +1,5 @@
+{
+  "backbone_sha256": "c25fd38797503065f9001a6b1606b25cb7344d7f756e2b0226996f598163e155",
+  "model": "convnext_small.fb_in22k_ft_in1k",
+  "note": "New models use this exact cached pretrained backbone; historic S8 pretrained bytes not separately recorded."
+}

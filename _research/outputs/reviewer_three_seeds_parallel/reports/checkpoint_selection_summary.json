@@ -1,0 +1,6 @@
+{
+  "n_checkpoints": 240,
+  "n_with_plateau": 238,
+  "plateau_definition": "epoch>=30 and same-session mAP@5>=0.99",
+  "selected_by_tiebreak": 181
+}

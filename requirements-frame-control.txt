@@ -1,0 +1,3 @@
+# Optional. Prefer the already working original CUDA/Ultralytics environment.
+-r requirements-revision.txt
+ultralytics

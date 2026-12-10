@@ -1,0 +1,101 @@
+{
+  "architecture": "s8_mixstyle_gem_bn",
+  "checkpoint": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01",
+  "checkpoint_sha256": "af623e9699da3d455b5b9bb6a7496c3fd7480ede914856c66cf854cb045a069e",
+  "design_sha256": "86d97a99eac72cbd8d2197938ab7c812681ff373bc1b9139dd8793a898b8b069",
+  "selection_lock_sha256": "c6a747a2cf71aadc17ebb2c45104fce4857584591d5ed25575b97011f314bdb4",
+  "runtime": {
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "timm": "1.0.15",
+      "torchvision": "0.20.1+cu121",
+      "numpy": "2.4.6",
+      "pillow": "11.1.0",
+      "opencv": "5.0.0"
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "cuda": "12.1",
+    "cudnn": 90100
+  },
+  "input_shape": [
+    1,
+    3,
+    128,
+    128
+  ],
+  "precision": "FP32, TF32 disabled",
+  "registered_parameters": 34177632,
+  "requires_grad_parameters": 34177632,
+  "embedding_dependency_parameters": 1334880,
+  "called_module_parameters": 1334880,
+  "called_only_parameter_names": [],
+  "dependency_only_parameter_names": [],
+  "conv_linear_macs": 523419648,
+  "conv_linear_gmacs": 0.523419648,
+  "conv_linear_gflops_2_per_mac": 1.046839296,
+  "complexity_note": "Conv2d and Linear MAC estimate only; excludes normalization, pooling, activations, bias additions and other elementwise operations. Parameter dependency uses autograd; module-call list is an independent execution cross-check.",
+  "encoder_latency": {
+    "mean_ms": 1.5556230328511447,
+    "sd_ms": 0.022289065565440816,
+    "repeat_mean_ms": [
+      1.5235266089439392,
+      1.5551851713098586,
+      1.5474994597025216,
+      1.5661340299993753,
+      1.5826738392934203,
+      1.5665922896005213,
+      1.5763968019746244,
+      1.5691101597622037,
+      1.513211049605161,
+      1.5559009183198214
+    ],
+    "warmup": 50,
+    "iterations_per_repeat": 100,
+    "repeats": 10
+  },
+  "throughput_rois_per_second": 642.8292580415198,
+  "peak_allocated_gib": 0.1492452621459961,
+  "allocated_before_benchmark_gib": 0.1442403793334961,
+  "incremental_peak_gib": 0.0050048828125,
+  "gallery_search": {
+    "individual_gallery_top5": {
+      "mean_ms": 0.03915525088086724,
+      "sd_ms": 0.00010467167628311583,
+      "repeat_mean_ms": [
+        0.039188154973089695,
+        0.03938219998963177,
+        0.039137307088822126,
+        0.03924256702885032,
+        0.039130233926698565,
+        0.039065532851964235,
+        0.03906518197618425,
+        0.03921738010831177,
+        0.039058618946000934,
+        0.03906533191911876
+      ],
+      "warmup": 100,
+      "iterations_per_repeat": 1000,
+      "repeats": 10
+    },
+    "centroid_gallery_five_query_fusion": {
+      "mean_ms": 0.027879166649654508,
+      "sd_ms": 0.0008050327899530509,
+      "repeat_mean_ms": [
+        0.028495091013610363,
+        0.028215173864737153,
+        0.027780313044786453,
+        0.0285209808498621,
+        0.028013313189148903,
+        0.02681494178250432,
+        0.026910710847005248,
+        0.02671028394252062,
+        0.028328116983175278,
+        0.02900274097919464
+      ],
+      "warmup": 100,
+      "iterations_per_repeat": 1000,
+      "repeats": 10
+    }
+  },
+  "timing_note": "Synthetic preallocated GPU inputs; synchronized repeat means. No detection, transfer, preprocessing or other pipeline overhead. Search uses synthetic normalized precomputed embeddings."
+}

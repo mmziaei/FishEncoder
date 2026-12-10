@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "S03": {
+      "identities": 186,
+      "images": 744,
+      "max_images": 4,
+      "min_images": 4
+    },
+    "S04": {
+      "identities": 186,
+      "images": 930,
+      "max_images": 5,
+      "min_images": 5
+    }
+  },
+  "preprocessing": "native deterministic evaluation transform; no extra images",
+  "prototype_sha256": "a4f1f1f1da50c6e730fcf29d1f9ec8a046a60b764676df4adbd588c965590d04",
+  "reference_sha256": "1dc4051777b9c24a4f581e45f8112f94900c6a4c614fbded45a8fd1857e98ede",
+  "rule": "equal session weight, exclude anchor source; training records only",
+  "sessions": [
+    "S03",
+    "S04"
+  ],
+  "teacher_frozen": true,
+  "validation_or_test_ids_used": false
+}

@@ -1,0 +1,43 @@
+{
+  "videos": [
+    {
+      "name": "20240419-151351.mp4",
+      "path": "/home/dev/Desktop/Madi/5_videos/20240419-151351.mp4",
+      "sha256": "6f6ed6c10e1258c3cfb27a428e7a7cc64301162be5111f32330092cc89b45c65"
+    },
+    {
+      "name": "20240419-151752.mp4",
+      "path": "/home/dev/Desktop/Madi/5_videos/20240419-151752.mp4",
+      "sha256": "d6e53b8dbcfec838dd3dc11d1f5568b0d7be1c70e6535b9833a04cfce9f83981"
+    },
+    {
+      "name": "20240419-151924.mp4",
+      "path": "/home/dev/Desktop/Madi/5_videos/20240419-151924.mp4",
+      "sha256": "236d36866114e648b43c76ddbf15e0e1564e6b32ceea4b7d8e224541c68e89ea"
+    }
+  ],
+  "obb_sha256": "7f57f69c3f44a54d47558b6b6ac0e257148215e69cd914ce25d94aec1051593c",
+  "reid_sha256": "ce0bb93d32cc76a6a2b7a5f5fe83b3843000dfa506f28bb1c443784c9cfcbec6",
+  "eye_sha256": "6b8a058f074022e14d44c558ed51ab0a71a6820e10a30a75b2a1f6354d9ba825",
+  "ultralytics": "8.3.235",
+  "opencv": "5.0.0",
+  "torch": "2.5.1+cu121",
+  "known_ids": [
+    "2410994",
+    "2411452",
+    "2411772",
+    "2643109",
+    "2643125"
+  ],
+  "gallery_sessions": [
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "gallery_splits": [
+    "pool",
+    "support"
+  ],
+  "detector_confidence_is_not_accuracy": true
+}

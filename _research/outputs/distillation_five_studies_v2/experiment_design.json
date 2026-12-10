@@ -1,0 +1,215 @@
+{
+  "archived_provenance_hash": "4e88b0a87b22fd5332fdbddc2b04cdac5df84a83bbf411ec5045b18928e1536f",
+  "candidates": [
+    {
+      "alpha": 0.0,
+      "cached": true,
+      "end": 50,
+      "hold": 10,
+      "id": "fresh_replay",
+      "label": "Fresh + replay (reused)",
+      "recency": false,
+      "reliability": false,
+      "schedule": "constant",
+      "scope": "none"
+    },
+    {
+      "alpha": 0.1,
+      "cached": true,
+      "end": 50,
+      "hold": 10,
+      "id": "kd_original",
+      "label": "Original embedding KD (reused)",
+      "recency": false,
+      "reliability": false,
+      "schedule": "constant",
+      "scope": "all"
+    },
+    {
+      "alpha": 0.1,
+      "cached": false,
+      "end": 50,
+      "hold": 10,
+      "id": "kd_decay",
+      "label": "Decaying embedding KD",
+      "recency": false,
+      "reliability": false,
+      "schedule": "decay",
+      "scope": "all"
+    },
+    {
+      "alpha": 0.1,
+      "cached": false,
+      "end": 50,
+      "hold": 10,
+      "id": "kd_reliable_decay",
+      "label": "Reliability-weighted decaying KD",
+      "recency": false,
+      "reliability": true,
+      "schedule": "decay",
+      "scope": "all"
+    },
+    {
+      "alpha": 0.1,
+      "cached": false,
+      "end": 50,
+      "hold": 10,
+      "id": "kd_age_reliable_decay",
+      "label": "Reliability + replay-age decaying KD",
+      "recency": true,
+      "reliability": true,
+      "schedule": "decay",
+      "scope": "all"
+    }
+  ],
+  "checkpoint_selection": "original same-session validation with original tie breaks and early stopping",
+  "dataset_digest": "22bfe536ff3264c882e7c9c97a648d29c52449354ff69b232c1b0ebef369dbbf",
+  "device_name": "NVIDIA A100 80GB PCIe",
+  "future_test_gap_used_in_training": false,
+  "native_rng_protocol_retained": true,
+  "new_kd_hypotheses": "decay; detached training identity-margin gate; historical replay recency",
+  "original_design_hash": "5161987ce17eaf6d48a5c0aab86d3a8f98c17ef04f7f5a2bbfcf825ee7eb2edc",
+  "own_code_hash": "330eefcc3c10602318178b5d725b6ac9178f4647d1f6e1ec7604922be63eb7da",
+  "roles_hash": "131a82ca9914dcc1db1b7f00fb1fbc551d35136a0673e342ef9630bb40747e4e",
+  "settings": {
+    "cache_gib": 3.0,
+    "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+    "device": "cuda:0",
+    "eval_workers": 0,
+    "fast_s8": true,
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "jobs": 12,
+    "out": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/distillation_five_studies_v2",
+    "pretrained_offline_workers": true,
+    "previous_out": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel",
+    "primary_policy": "native",
+    "root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "threads": 1,
+    "training_counts": {
+      "archived_training_runs_reused": 90,
+      "logical_new_training_runs": 135,
+      "shared_new_S04_runs": 15,
+      "total_studies": 5,
+      "unique_new_training_runs": 120
+    },
+    "workers": 2
+  },
+  "source_hashes": {
+    "reviewer_eval_cache.py": "1912830e7258f31be6dedf56e2475c0b3f2f275fb08052158b26d6b5b9b5b47a",
+    "reviewer_reference.json": "e6818c58f3c970851aa36e670bdddf884165a273e07916fe0d3e9db227a440f7",
+    "reviewer_reports.py": "c60cdd3656dcfc0f5045681fad8c2cf4437a6bfff6b3b37da109ba664c37d700",
+    "reviewer_s8.py": "f572b3c7e4e140df78f8916f186266eb566fd27452e0be4dd86113e77b52110e",
+    "run_reviewer_three_seeds.py": "5632a276675f4e92f0549b408f7726856eab69123a9b44b290f478f1caa94985",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/augmentations.py": "0df74069e8cba1bdcbfcfd34cefd55de0262eb68c75d8337b46c5c8590a73ac8",
+    "src/causal_identity_disjoint_temporal_cv_rankme.py": "bac538b9769dd677a6f43cba6bf1cb1c8f7807b96d612bcc2f7b052b44b66ce4",
+    "src/data.py": "7baa5ff5830323b6efdf51381f8dd15206757382db071c1e3991fd94b49399c8",
+    "src/encoder_ablation_identity_disjoint_cv_runner_allsessiontests.py": "5dd59cae9b2285cf9865665ac09ec28cb648c01f4e42bcc2fb8d8b57bd75622f",
+    "src/losses.py": "ec680a90b99b6aa3bbcac7dc4c6b4c3f80a7bbdac784e5b60c7e0a2c7952896c",
+    "src/main_baseline_identity_disjoint_temporal_cv_V6_full_gallery_test_valid_all.py": "fc71cbd45922f569d45314485421fb926de42e81023d2845058f87417fd24245",
+    "src/main_continual_identity_disjoint_temporal_cv_sixway_ablation_rerun.py": "e6414043ad9c5f507802c501f03c0928b5b43f930fe0bdd39e04ab4c722d933a",
+    "src/model.py": "7d072c7959b72746376ef5222335401f431222d8395fa18c7673d200de33d285",
+    "src/run_cst_sixway_ablation_identity_disjoint_temporal_cv_rerun.py": "a58bda76907c5640065cc1836de7afae88d3f9ce4eb35fb1658b5831d85b65fb",
+    "src/samplers.py": "850430e5dd299a4029a5bd37d426568a54dac1e26e60a5cab3f0f8f365c97ed7",
+    "src/utils.py": "c7259998d7a7cb765e9c799f874364554c72c5b6b85ce83c7f3a22b23e9b97ef"
+  },
+  "teacher_chain": "same-study preceding native checkpoint; Study5 S04 shared from equivalent Study4",
+  "teachers": {
+    "123/1": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01/best_checkpoint.pt",
+      "sha256": "1fcd1cecedc40d8142c780919bc8f4f04fc1679ea5278ba35e93d29e66d7f042"
+    },
+    "123/2": {
+      "bytes": 136856960,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02/best_checkpoint.pt",
+      "sha256": "73ea531d8688606607ce6bf1bb3238fd937fb148f203e1497aa5f0de7c4e1da0"
+    },
+    "123/3": {
+      "bytes": 136856896,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03/best_checkpoint.pt",
+      "sha256": "fa7adecebaf29a97551b60b8fd5faa1ac40ce61550f78c30368ea13e9b57aec1"
+    },
+    "123/4": {
+      "bytes": 136856960,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04/best_checkpoint.pt",
+      "sha256": "e991f33c2c56e37f7917ca4884f4c78c749872ae30be38da234e934b8de75a42"
+    },
+    "123/5": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0123/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05/best_checkpoint.pt",
+      "sha256": "aee400b3ae439f7798aed930d36bee3c740b0cc85d89006482a889056c292226"
+    },
+    "2026/1": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01/best_checkpoint.pt",
+      "sha256": "aafcb53f34a6adbddcb3c934c90b23ed0224e5f760917e2bc09bdff69aaf735d"
+    },
+    "2026/2": {
+      "bytes": 136856896,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02/best_checkpoint.pt",
+      "sha256": "126b116f5c808f2506e96280a4e23ae8c1cbc6331736682ba8ddbcf36e93e1b1"
+    },
+    "2026/3": {
+      "bytes": 136856960,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03/best_checkpoint.pt",
+      "sha256": "bb32152f4d3761b0a93ce27ea93b554010009c3bc1e41d1eebf46cff24ebab9d"
+    },
+    "2026/4": {
+      "bytes": 136856896,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04/best_checkpoint.pt",
+      "sha256": "47e8392c2ff568e0ebc46cbb4d2b7d018d3aa04ebcbd10be846624362fa0fe48"
+    },
+    "2026/5": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_2026/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05/best_checkpoint.pt",
+      "sha256": "4a0a32768cc861c1f7f55740d7fbd77b96da9bc5086ee919d325222262e84d21"
+    },
+    "42/1": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_01/best_checkpoint.pt",
+      "sha256": "af623e9699da3d455b5b9bb6a7496c3fd7480ede914856c66cf854cb045a069e"
+    },
+    "42/2": {
+      "bytes": 136856896,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_02/best_checkpoint.pt",
+      "sha256": "211920cd9862d9aed1f4ceb5d1d0457d83fe3e32cc3860a8be6efeec59a260d9"
+    },
+    "42/3": {
+      "bytes": 136856960,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_03/best_checkpoint.pt",
+      "sha256": "54e80ad760df7d0b62501fb72306c7f2a25d3bbcd821253e9863dcabb6298242"
+    },
+    "42/4": {
+      "bytes": 136856960,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_04/best_checkpoint.pt",
+      "sha256": "e5d247010326619e65d86593cc667c656c831f1f5f47bef22131d7193b035f58"
+    },
+    "42/5": {
+      "bytes": 136854848,
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05/best_checkpoint.pt",
+      "sha256": "6058d3a566bd9e3363665eedb9d5a3cda13086cc4672057b60102d593e8c97d5"
+    }
+  },
+  "test_fold_specific_hyperparameters": false,
+  "version": "2.0.0",
+  "versions": {
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "pillow": "11.1.0",
+    "timm": "1.0.15",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121"
+  }
+}

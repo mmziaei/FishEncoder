@@ -1,0 +1,20 @@
+{
+  "archive_members_verified": 1210,
+  "collected_research_files": 1202,
+  "completion_report_hash_matches": 178,
+  "completion_report_hash_mismatches": 0,
+  "completion_report_files_not_collected": 2,
+  "original_cpu_tests_run": 5,
+  "original_cpu_tests_passed": true,
+  "python_source_files_syntax_checked": 61,
+  "syntax_errors": [],
+  "upstream_required_file_hash_matches": 6,
+  "original_collected_source_bytes_preserved": true,
+  "offline_numerical_anchor_checks": 36,
+  "dataset_bytes_not_present": true,
+  "checkpoint_bytes_not_present": true,
+  "gpu_training_or_inference_tested": false,
+  "historical_reviewer_source_mismatch": true,
+  "provisional_margin_diagnostic": true,
+  "status": "STAGING_WITH_OPEN_ITEMS"
+}

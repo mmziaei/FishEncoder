@@ -1,0 +1,13 @@
+{
+  "aggregation": "equal mean of forward pairs within seed/fold; equal mean of three seeds within fold; sample SD of five fold means",
+  "ci": "nominal fold-paired Student t interval after averaging seeds and pairs; training folds overlap; not an independence claim",
+  "elapsed_days": {
+    "S03": 0,
+    "S04": 29,
+    "S05": 59,
+    "S06": 101,
+    "S07": 122
+  },
+  "primary_metric": "image_mapr (equals mAP@5 with five gallery shots)",
+  "rank_ties": "midrank; wins include ties"
+}

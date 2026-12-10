@@ -1,0 +1,9 @@
+variant,n_checkpoints,selected_by_tiebreak,n_with_plateau,mean_selected_epoch
+orig_gap,60,0,0,35.416666666666664
+orig_gem_bn,60,12,46,47.21666666666667
+s8_gap,60,4,10,129.11666666666667
+s8_gap_bn,60,6,28,91.16666666666667
+s8_gem_bn,60,42,60,139.63333333333333
+s8_mixstyle_gem_bn,60,48,60,143.41666666666666
+s8_fusion_gem_bn,60,43,60,144.06666666666666
+fishencoder_full,60,46,60,124.48333333333333

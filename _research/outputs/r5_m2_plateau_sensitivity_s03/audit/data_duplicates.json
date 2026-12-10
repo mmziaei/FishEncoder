@@ -1,0 +1,1356 @@
+{
+  "groups": [
+    {
+      "n_files": 4,
+      "paths": "S03/pool/2410566/S03_2410566_09_roi.jpg|S03/pool/2410566/S03_2410566_10_roi.jpg|S03/support/2410566/S03_2410566_03_roi.jpg|S03/support/2410566/S03_2410566_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0db0e7ceaf12b4e562842a754b8aa0448f4e0dd87713c7f1ea03fba6efd13260"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410684/S03_2410684_05_roi.jpg|S03/support/2410684/S03_2410684_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "be97daab329d7cb92d462c2cbc1b51d5f35fbb1e940228ad897f756cfd79caf5"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410738/S03_2410738_01_roi.jpg|S03/pool/2410738/S03_2410738_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5846e594b3d914f54d00a6cdb4438dda2feed53a1683d52ea8f3221a61fafe4e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410738/S03_2410738_06_roi.jpg|S03/support/2410738/S03_2410738_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8149cdf0f88af5ba3d9c160a978d7547d25dce55074bd41cbdb040dc7f89ddcf"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410902/S03_2410902_04_roi.jpg|S03/support/2410902/S03_2410902_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9baa6c46298da37f09b2984ce8e4fa49eb809fb3c6782954b91958acac97270d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410902/S03_2410902_08_roi.jpg|S03/support/2410902/S03_2410902_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "bde18d4921d5655b7c65896badfde00988ae6d44d614e09431fbb324a32a570b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410902/S03_2410902_09_roi.jpg|S03/support/2410902/S03_2410902_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8e13da6cc35bfd1b1f72390b6ab8be23cb77c2205fcc681dc647a74e4c353125"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410910/S03_2410910_01_roi.jpg|S03/support/2410910/S03_2410910_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "112d2487463c3d42dead01d82e7791c7f4c4ed91d95b3524df2e85743daa3f45"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410910/S03_2410910_06_roi.jpg|S03/pool/2410910/S03_2410910_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "b3f4bbf07032bd53f8b70e82f8bc058eb4ebe02807a1a0168e77ce962b45848e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410912/S03_2410912_06_roi.jpg|S03/pool/2410912/S03_2410912_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "114af3b8c9f932da0915b689093216ebac5de7f5a285f5b7f65ed0931d113c61"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410928/S03_2410928_03_roi.jpg|S03/pool/2410928/S03_2410928_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "3e8e7ed0dd45ec32d05d47e1ee56de462de00df9d96402f939d94c9b9df6b9b0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410936/S03_2410936_01_roi.jpg|S03/support/2410936/S03_2410936_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "58e85e1d027e5dcdf94500ae313fdcc855e301630c141b4182f93d139c7a6cf8"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410948/S03_2410948_02_roi.jpg|S03/pool/2410948/S03_2410948_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "07d65b6981f1629a81bf773fc7c90d5753bd2a35b4b16df9ec68786794a8cb0e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410948/S03_2410948_03_roi.jpg|S03/support/2410948/S03_2410948_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4e67031e39a1643b8c64cd0e5e05c3176850c31464750d9ff543f954d588f9d7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410954/S03_2410954_06_roi.jpg|S03/pool/2410954/S03_2410954_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0d19513621aae083ec2035fd9940a25ad66542df9c128503c02623000261b195"
+    },
+    {
+      "n_files": 3,
+      "paths": "S03/pool/2410956/S03_2410956_05_roi.jpg|S03/support/2410956/S03_2410956_02_roi.jpg|S03/support/2410956/S03_2410956_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5e5ecde98ed336c17e02aaad10798c171170edaae96bcf06377e968770fe917b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410956/S03_2410956_06_roi.jpg|S03/support/2410956/S03_2410956_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "98909631e01a353822a3a83b7b1d84678bbeac249395171a57083b8d555b1d96"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410957/S03_2410957_02_roi.jpg|S03/pool/2410957/S03_2410957_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "02319e4f5584b4fa60eca1f566a4442b0c019527e5639fe8e8d0534077112aaf"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410957/S03_2410957_03_roi.jpg|S03/support/2410957/S03_2410957_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5af8d3e27caa258606994fd7500c0c480639e665df08e462dd69ec283f425714"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410957/S03_2410957_07_roi.jpg|S03/support/2410957/S03_2410957_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e7a7cd41a15106eb89553a642a8580adc45bf913cf523a666bc678b6ba106a98"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410959/S03_2410959_07_roi.jpg|S03/support/2410959/S03_2410959_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "573c06eea9e79e3ea73945e8c2673237b47cf1c94f745a6d87bb878964d437ac"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410960/S03_2410960_05_roi.jpg|S03/support/2410960/S03_2410960_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c1103d688a68800a2e1d23d829020def096d75b327d11cb5f7aa1e9fdd980752"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410962/S03_2410962_07_roi.jpg|S03/support/2410962/S03_2410962_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d8be8530232eb8b9fcc411cadd324cfdd94d4539930eb7ec73872454267d7a28"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410983/S03_2410983_06_roi.jpg|S03/support/2410983/S03_2410983_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "3f6ea5eddf136fb0c6135077e636f97eebbf890d7ee69a90bb649c8e2b9134d2"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2410983/S03_2410983_07_roi.jpg|S03/pool/2410983/S03_2410983_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "b6afe68330b0895341c98ee45abb5068262d819836a2737f31fa37696818953f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411225/S03_2411225_02_roi.jpg|S03/support/2411225/S03_2411225_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "46482e9dc919504004f49f01e4f91bc315a1bb0f6e0b7b3f57aaa55142dd6f9d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411254/S03_2411254_07_roi.jpg|S03/support/2411254/S03_2411254_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e7ce2915aa6f2219d927045c7e9c331201344853266a67ce0079c2aaac7c128b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411426/S03_2411426_06_roi.jpg|S03/support/2411426/S03_2411426_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c77718f5a04ba63b6abc8a52161568e55074ce810be030c4ab307224f966bb64"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411458/S03_2411458_01_roi.jpg|S03/support/2411458/S03_2411458_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5b5c03218a46181cd809aef4f2b9d62952a46da47c79b52030b91bc94081be4b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411458/S03_2411458_05_roi.jpg|S03/pool/2411458/S03_2411458_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "558270eb3f9dd4b6cc8a75a3d9198526057f093116919c4ed8d53c6bfd571b23"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411504/S03_2411504_06_roi.jpg|S03/support/2411504/S03_2411504_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "09a514f94729223ffd318228f6343206c9c9a01e66e7a240ee8f3738e570c137"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411530/S03_2411530_02_roi.jpg|S03/pool/2411530/S03_2411530_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "f16eaece90bfe207cdf637d5eb80276b4d725677636baeb0dcfc08a2eb956e35"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411530/S03_2411530_07_roi.jpg|S03/support/2411530/S03_2411530_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0cd1b4e06397bfb3f61004f591618735da6ec3b31095af5be0b504509f615029"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411531/S03_2411531_05_roi.jpg|S03/support/2411531/S03_2411531_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ec694e0c0447083335885a65225a53b26359564fff83a04f6199f34f059446af"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411805/S03_2411805_06_roi.jpg|S03/pool/2411805/S03_2411805_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "df1acd99bd51946cdaa9560e7a4144048a5350de0fb4f5fded3a8178f2231695"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411805/S03_2411805_10_roi.jpg|S03/support/2411805/S03_2411805_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "211c0f9e39050cad36ad17c1206b5f087c2140ae6e2cdacd1c7b5ed071e854c0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411836/S03_2411836_08_roi.jpg|S03/support/2411836/S03_2411836_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "98107381832a480743a8a6157b74a084bf52c2a0a3d6c4caf9ccf7b41a7419ae"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411884/S03_2411884_10_roi.jpg|S03/support/2411884/S03_2411884_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5164e64dd657557bfcb5365bf09304b402fede51866a6c5883a873a7fc0d0761"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2411896/S03_2411896_06_roi.jpg|S03/support/2411896/S03_2411896_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e687514c6a394a637414514b13131d2c26c602d379be4a6b9a141ec389344538"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643102/S03_2643102_08_roi.jpg|S03/support/2643102/S03_2643102_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c76caf40ad67c9af345661002213a7841bddae68663d912515f2ef37ad90e0f9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643110/S03_2643120_07_roi.jpg|S03/support/2643110/S03_2643120_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "933b5d6ae4d271581fd29900fc8926deaa80154eb2c3076584fa36e73c5e549f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643111/S03_2643111_01_roi.jpg|S03/support/2643111/S03_2643111_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "78c8d517ece7f2790eeca22c32cc265ecdbf39c56891ea600c9d74d36932f8eb"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643135/S03_2643135_06_roi.jpg|S03/pool/2643135/S03_2643135_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "84eb8afc46b74ab702baa80753d48b1ebe363b7af1068ee267d59e4918c9d4e6"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643136/S03_2643136_01_roi.jpg|S03/pool/2643136/S03_2643136_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6cff10630ec94bb9857aeac6bb452af735c9b2f16ec494da42d8f85559a381c9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643155/S03_2643155_08_roi.jpg|S03/support/2643155/S03_2643155_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ffa1b5b5b1ff433ccc3ed41619c75af0efabf1d8f4d78f9980ff7afffc20e9d5"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643155/S03_2643155_09_roi.jpg|S03/support/2643155/S03_2643155_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "41585f171644dd55f145b731aded4bb32a467530f6793026b31a00cd7eb4f74d"
+    },
+    {
+      "n_files": 3,
+      "paths": "S03/pool/2643166/S03_2643166_02_roi.jpg|S03/pool/2643166/S03_2643166_07_roi.jpg|S03/pool/2643166/S03_2643166_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c3fdcc74c879b823a09a9ae21ada72580968118b38de48313988faf095d74780"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643169/S03_2643169_03_roi.jpg|S03/pool/2643169/S03_2643169_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9758a9a2bfa5b4526b1fe8500634ad6fa70cb566ec3bb3f370c27aa0098a67c5"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643175/S03_2643175_01_roi.jpg|S03/support/2643175/S03_2643175_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "24b36e8d7aa47726f42a1f4e84a3f8c29373aa2f0dfa949b1e59b024205db171"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643175/S03_2643175_09_roi.jpg|S03/support/2643175/S03_2643175_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d9e3404090867efa88167ee5e8ba6a5fa656ed161767c77408caeaeb0f8b001f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643191/S03_2643191_01_roi.jpg|S03/support/2643191/S03_2643191_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9ac36e4a47b97d47ae66ffcbeba99c1dd571233bdbbd332939ffe8f27f74359a"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643452/S03_2643452_03_roi.jpg|S03/support/2643452/S03_2643452_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a74341f486c24ed6beba505e01337b558cdfda7f83c754f77ac64e4f36af17b7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643452/S03_2643452_07_roi.jpg|S03/pool/2643452/S03_2643452_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "270f300033d94020262ad1cf104e6f86b369c1065bb63ff2e679e67d3f79ad92"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/2643470/S03_2643470_01_roi.jpg|S03/support/2643470/S03_2643470_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d70f11fa25e70c409e2c41ef0ebfeb3030ddabdee554ae76cd99e4cae84e1b1e"
+    },
+    {
+      "n_files": 4,
+      "paths": "S03/pool/2643470/S03_2643470_02_roi.jpg|S03/pool/2643470/S03_2643470_04_roi.jpg|S03/support/2643470/S03_2643470_07_roi.jpg|S03/support/2643470/S03_2643470_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a3dce688fc75358fd10ca067802cc27380a8fb82db15c0c516d6014fccda7ce0"
+    },
+    {
+      "n_files": 4,
+      "paths": "S03/pool/2643470/S03_2643470_03_roi.jpg|S03/pool/2643470/S03_2643470_06_roi.jpg|S03/support/2643470/S03_2643470_05_roi.jpg|S03/support/2643470/S03_2643470_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "70861c31b19488739039d1b9f356bdb335780dd05591d4e41d757f7a14e5431a"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946614/S03_4946651_01_roi.jpg|S03/support/4946614/S03_4946651_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "62c0f67e1d1bcdcccce28726ae76a4690c780277ace1feb75515894d0e96889f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946614/S03_4946651_07_roi.jpg|S03/support/4946614/S03_4946651_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "bcd9111360a91d5f9d44c95c31abf5296b5fb78252cb9e0803eb0df4dbdd1729"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946614/S03_4946651_08_roi.jpg|S03/support/4946614/S03_4946651_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "75dbfe700c043d6f9313793d15f1eba36b6d8aba4f262db8f58a16e75902141a"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946616/S03_4946616_02_roi.jpg|S03/support/4946616/S03_4946616_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6707003b4bbbaa1ed02b5ad1af56307d5dc5066f4cce4901dada7461541216fb"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946616/S03_4946616_03_roi.jpg|S03/support/4946616/S03_4946616_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d066b3a189fade1bf487a9ecc78ad94c2166496a5e4c4a226108614e42bf1ce9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946624/S03_4946624_10_roi.jpg|S03/support/4946624/S03_4946624_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "49e642011dd93e4ce0dd39fd26b5557f3cb8eb3d1140c7de8d4dbd60a9b85c50"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946631/S03_4946631_01_roi.jpg|S03/support/4946631/S03_4946631_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c830bb0eb46cd4345b5b96449fcfc5ceda341332cf3c21fc848b2a1f65fce442"
+    },
+    {
+      "n_files": 3,
+      "paths": "S03/pool/4946637/S03_4946622_05_roi.jpg|S03/pool/4946637/S03_4946622_07_roi.jpg|S03/pool/4946637/S03_4946622_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c0da082e2364195dc55eb49a2f186812c983511789dcf0368490772327c41b44"
+    },
+    {
+      "n_files": 3,
+      "paths": "S03/pool/4946637/S03_4946622_06_roi.jpg|S03/support/4946637/S03_4946622_04_roi.jpg|S03/support/4946637/S03_4946622_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "2f7c84608944ad431297afc9b00832b9861582421bb3198d7ee19ae4fc119964"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946650/S03_4946650_08_roi.jpg|S03/pool/4946650/S03_4946650_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9ebacaef0b694ff4eba42ba9b308a2d0b8f3aa5a715aa417112876068445a7f4"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946661/S03_4946661_02_roi.jpg|S03/support/4946661/S03_4946661_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "981c8bbffea495c4eeebc22c84a1529978f367a2c735fbef38e830e712e4f3ca"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946662/S03_4946672_01_roi.jpg|S03/support/4946662/S03_4946672_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "096bbf21bfa604a87cfdcabd77dfb9930f450daeb228cab4fe86237ce14cda93"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946662/S03_4946672_09_roi.jpg|S03/support/4946662/S03_4946672_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d7c4f7297222ab2e1ab53d59c85b06646416a8d5a2a3f6d62ccc2e0621916101"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946669/S03_4946669_04_roi.jpg|S03/support/4946669/S03_4946669_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "de993d94216d7221af1ff821222287ba0b977ef4e4f725b942780c70209f8233"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946697/S03_4946697_07_roi.jpg|S03/support/4946697/S03_4946697_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7919b501048046345353e9cd69a514fcab80b8a8c0da95495c862b7d5a4b3533"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946698/S03_4946698_02_roi.jpg|S03/support/4946698/S03_4946698_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c073d849634a307f6f4879a0c0c917a6aca95692638ab97e9d9cd20d70d766eb"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946807/S03_4946807_06_roi.jpg|S03/support/4946807/S03_4946807_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ebca72bbf1766c38229a088c6cf8befbd9c571c4c83b046b7e1a942b80a0a6ae"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946807/S03_4946807_07_roi.jpg|S03/support/4946807/S03_4946807_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "f819ce1f02eb39c6342658e7249c22f325b589dafa9c3e7053fad20d47e5405e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946812/S03_4946812_03_roi.jpg|S03/pool/4946812/S03_4946812_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "f33c103f8809460044b913d46e405265098200b1d4722f1e232aa9a2517a8b13"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946827/S03_4946827_04_roi.jpg|S03/support/4946827/S03_4946827_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a35f59a448b85a580967f4c0341615c2811eb11b7e9cd21aa5ff925697f478b3"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946833/S03_4946833_07_roi.jpg|S03/support/4946833/S03_4946833_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "28a04c16ad4d8265f2caa696941270595d9876bb02302482fd1f62542cefed64"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946850/S03_4946850_02_roi.jpg|S03/support/4946850/S03_4946850_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "232b67de1f903f1bf44b13643b1d3f04181b5ae97f9b5ba8c75fb763d3df30be"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946850/S03_4946850_05_roi.jpg|S03/pool/4946850/S03_4946850_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a65ea3840e1632b2c6e0c8e4ad07b017f073d62023c28295df3cf55222d14df1"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946871/S03_4946871_09_roi.jpg|S03/support/4946871/S03_4946871_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "bc0203ee85d91c66275a0f39bc7f5c6fb1ce81bf4daf5d98fc60ac311c3ba38f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946873/S03_4946873_03_roi.jpg|S03/pool/4946873/S03_4946873_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8bff5d7c3fd68d9cfa68ffddd2c4c5a9c97d5653acac48668c167dbca61ecb20"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946873/S03_4946873_04_roi.jpg|S03/support/4946873/S03_4946873_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7d7896df88c894a8eeed724905a27969b2a45f575226876da82537536861c40e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946875/S03_4946875_01_roi.jpg|S03/support/4946875/S03_4946875_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c92c4cc8d963c8829caa309edf27968b4f77cb5fe0f5773a44e03e1c73b03c66"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946875/S03_4946875_02_roi.jpg|S03/pool/4946875/S03_4946875_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "358b19be3c111b491f12d8d311dd2804eafa865e24ef99652b9be08b92ce1076"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946882/S03_4946882_05_roi.jpg|S03/support/4946882/S03_4946882_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "01093b0bea465bae4dbc849e7af67a665ec28bc99126d1105d2229fd423ca402"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946887/S03_2410930_07_roi.jpg|S03/support/4946887/S03_2410930_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "09169c0ac0861c72707420991c857385c5eb7803fcdd6a761f7105ec491af0bf"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946887/S03_2410930_10_roi.jpg|S03/support/4946887/S03_2410930_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d1c00e81012c21dabe6f0bacdf34d5633ca856cac1d13d94a47f4dc8fc22d00d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946891/S03_4946891_04_roi.jpg|S03/support/4946891/S03_4946891_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e719ac7fdb65e17329b69afe96eca21b95512f021239f0587c6ef8f7750f2529"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/pool/4946895/S03_4946895_03_roi.jpg|S03/support/4946895/S03_4946895_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "89e02e47117d246c3d91e6287fc96e7ab39e3bf0d84a7969c447e1c312b9fde3"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2410695/S03_2410695_03_roi.jpg|S03/support/2410695/S03_2410695_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "2f5d2fd9fff37e79e2d4a7e639f3afe2d90914c4545321d2f914f5b53397ebf7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2410738/S03_2410738_05_roi.jpg|S03/support/2410738/S03_2410738_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e11a75127fb197f48ad8befe4fddf4632dd76f1ea7798f66e4eb7bfb9a409708"
+    },
+    {
+      "n_files": 3,
+      "paths": "S03/support/2410921/S03_2410921_01_roi.jpg|S03/support/2410921/S03_2410921_02_roi.jpg|S03/support/2410921/S03_2410921_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "443ccc10f222e74249b84ea76529a9587aea3f5111758b83ff21fa22d81cf855"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2410938/S03_2410938_03_roi.jpg|S03/support/2410938/S03_2410938_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7c49d808bf3c36f7877bb338123a1ac16788168d6d3ab39c9c4b3d34e7f391ea"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2410962/S03_2410962_03_roi.jpg|S03/support/2410962/S03_2410962_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "855675beb308c05ba7111a6e30af1f66744321a4b7acf2d87ad836129a403926"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2410991/S03_2410991_04_roi.jpg|S03/support/2410991/S03_2410991_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0d9337a1288818c89ca987bdf8aa0ac042dd340d1f723f732646ecfe4ad24563"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411225/S03_2411225_04_roi.jpg|S03/support/2411225/S03_2411225_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6da7748440823d866d555a8b7e6dc65c186ce39ec7eb9258f4665154c1348bdf"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411452/S03_2411452_02_roi.jpg|S03/support/2411452/S03_2411452_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "aab1ebc975b6c2f98664a3df444786b3dd5d09e360703a336666803213103e1f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411504/S03_2411504_01_roi.jpg|S03/support/2411504/S03_2411504_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6cd592484296729bd8d17bb3bfbe78a1f18a42141344149bcd34fd1d483e5bed"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411504/S03_2411504_03_roi.jpg|S03/support/2411504/S03_2411504_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "fce1195578451fc1833f8700f5a07067db793c6017e06e977f2fd6da777ebb79"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411805/S03_2411805_02_roi.jpg|S03/support/2411805/S03_2411805_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6cece09c04db127976525a88c0fb5bd0776a3c35614f58f384196bc144386c1c"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2411879/S03_2411879_06_roi.jpg|S03/support/2411879/S03_2411879_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "04c46e1ca14e756f4d028cbf0ff4ea9117812088cd2ab43c517fad16bb409d5f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643107/S03_2643107_09_roi.jpg|S03/support/2643107/S03_2643107_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "42a0c45de63058098a993fae3891c62ccb895f1b5ca16bda1102d21c1ba40ac6"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643110/S03_2643120_05_roi.jpg|S03/support/2643110/S03_2643120_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7ee2f760eebdfa31c99ee15aab5abf8fc2bab73803c6afca73d132923ec2ece9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643118/S03_2643118_01_roi.jpg|S03/support/2643118/S03_2643118_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9563d7fe0a91379ada494449ca859baaf2c555f9d8c3b6518e50fdcc6d0391de"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643166/S03_2643166_04_roi.jpg|S03/support/2643166/S03_2643166_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "295258d910f707833d3593798489cbb9c5b9fcd30d23874f9316529be777118e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643175/S03_2643175_05_roi.jpg|S03/support/2643175/S03_2643175_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "caf8bfed7a63d7485164c07b2d7ceccc5465b888924c57cbfebd7ef0ccb7d002"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643190/S03_2643190_05_roi.jpg|S03/support/2643190/S03_2643190_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "929dda75dbde89f3a342c44ca8a6b614c5c08adfc23649b62f7792b00615f52e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643195/S03_2643195_01_roi.jpg|S03/support/2643195/S03_2643195_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "633f5f9e41df95fd74b34ccf3fa754fc7659e6083b6b93534b8ae8b9f3a8e848"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/2643449/S03_2643449_02_roi.jpg|S03/support/2643449/S03_2643449_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "b116adbb3f3883a7b2ccadf4a2ed13ac24f7991381e2c55bfc301552a75ebf25"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946621/S03_4946621_04_roi.jpg|S03/support/4946621/S03_4946621_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "55b30033756973a7633558414beebc328952b2cebfb281bcb25252bb3c3c7ff9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946624/S03_4946624_01_roi.jpg|S03/support/4946624/S03_4946624_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "2ba2bbea1ef4aa1378883b059b7f28c9014cc580b394d0a1833564a8b9134e09"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946629/S03_4946629_03_roi.jpg|S03/support/4946629/S03_4946629_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "556d14097870b9dd2259cf6666b39cbf3e334e0d02cc8079362a068cb01ac219"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946662/S03_4946672_04_roi.jpg|S03/support/4946662/S03_4946672_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "88528970dd0dcf406cd6dacbab8136ded421e19bf7f039ac41e927037553952c"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946698/S03_4946698_04_roi.jpg|S03/support/4946698/S03_4946698_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ab98ee9cc30b4d09054cf61d367de5d09cff461fed3bd3afcbc7ac717ec40f82"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946834/S03_4946834_03_roi.jpg|S03/support/4946834/S03_4946834_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1c1e6278ebfd15f15e1a49649ffceba694b7e356333e69c12744148b9b5154f7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946873/S03_4946873_07_roi.jpg|S03/support/4946873/S03_4946873_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "21727de0228658aa56002f24ca957a6341f163bd29f40fc40e20dfed9d6b4e8d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S03/support/4946887/S03_2410930_01_roi.jpg|S03/support/4946887/S03_2410930_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "aeb2ab46c16938faf0369cb69de2c8cca6395a51700827dade955a2e83626c3d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410664/S04_2410664_02_roi.jpg|S04/pool/2410664/S04_2410664_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5a7287b14c637a0dc7c11326d416da179ebb20849c1dabc73241255e72df2d6e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410927/S04_2410927_04_roi.jpg|S04/pool/2410927/S04_2410927_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "77c8ed9e0f4b6c52cecf63ab4425a0709af02ac8bcdb0106577ef13ab75e3c98"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410927/S04_2410927_06_roi.jpg|S04/support/2410927/S04_2410927_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5952590e4df0e3c0f2ddee032b973212f722a9a82a827cf8f2f61c7e4d3522d9"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410949/S04_2410949_01_roi.jpg|S04/pool/2410949/S04_2410949_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1e1f785ddecb590c091783f6014f35a74ae4e3bd796e5501f5181bb7e1455b6f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410954/S04_2410954_01_roi.jpg|S04/pool/2410954/S04_2410954_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8f7dccd8d5a0d8aa19e10f2e85ec38cbe6b94c734232183a2e8a70a402119dbd"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410961/S04_2410961_05_roi.jpg|S04/support/2410961/S04_2410961_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "082e170df436ad2e4cfa68b22fcd673ff9e46bc6fd6ff5eedbcfd8bccc262dad"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410980/S04_2410980_03_roi.jpg|S04/pool/2410980/S04_2410980_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "bb2e7000c5ee1a669d7f51629292396dafedf26dec165a10ad60844d93a42d67"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2410984/S04_2410984_03_roi.jpg|S04/support/2410984/S04_2410984_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "88fc28d8f584246295547a52cae026bf6bb82845079da82bce3116a2816837e0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2411833/S04_2411833_03_roi.jpg|S04/support/2411833/S04_2411833_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d8add25c4eb5737471521776a7fbf49a07d0880ba51ca84350f37b2dd3f598f0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2411896/S04_2411896_08_roi.jpg|S04/pool/2411896/S04_2411896_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "22b8c15a6f1385314a304716b840791020ad245da4be49c7ce46c6af61112014"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/2643190/S04_2643190_09_roi.jpg|S04/support/2643190/S04_2643190_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1b8fb4ae6d559b5576c9c4efe7a7a39f08c1e7de4016cc8145b61014af1fa8df"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/4946611/S04_4946611_04_roi.jpg|S04/support/4946611/S04_4946611_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8369edfc7aaf800fbf834200b66c0d62b41ac29469e8907218974b6d00957a3d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/4946616/S04_4946616_02_roi.jpg|S04/support/4946616/S04_4946616_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6c591b66946cbbd21dd025daafc8b8738969d420a55953df7a94a5893d031cf7"
+    },
+    {
+      "n_files": 3,
+      "paths": "S04/pool/4946617/S04_4946617_01_roi.jpg|S04/pool/4946617/S04_4946617_10_roi.jpg|S04/support/4946617/S04_4946617_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "aad74d7020dbf4ac8105aef7920be193581dc082bfb0ccfc0e30e07bac09a5af"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/4946617/S04_4946617_04_roi.jpg|S04/support/4946617/S04_4946617_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9bd42ccc9f8dada7bc83bcf163b57c164b9cd691b2829d7078eff4a4fdfb6b4c"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/pool/4946827/S04_4946827_01_roi.jpg|S04/support/4946827/S04_4946827_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "34f392221c83a0a1758a86212ec675d8f58ddd1c8cb37cffd214be5a80ae2dcc"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/2410922/S04_2410922_05_roi.jpg|S04/support/2410922/S04_2410922_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0ee4a523e4c3512abdab15601bd3477bad94480e4fc053466594ed74caaa98d1"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/2410949/S04_2410949_07_roi.jpg|S04/support/2410949/S04_2410949_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "84b8a4634a73f5fe0ea9e012fe18ddd62a52783927108dbac9656f0c3d09c757"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/2410954/S04_2410954_03_roi.jpg|S04/support/2410954/S04_2410954_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c28292593d566bf1f5b66579c1e0249fcd25c7d0d2e53c3930960bf18ddacca4"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/2643491/S04_2643491_04_roi.jpg|S04/support/2643491/S04_2643491_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "b2600ae241af4859265bc827102341d6e502e48f731d0ae1ec1567177018bda0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/4946611/S04_4946611_07_roi.jpg|S04/support/4946611/S04_4946611_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "67e12d4daca805e08f46d9c5b6954fe013ee2505d935172f168643cb90440beb"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/4946616/S04_4946616_01_roi.jpg|S04/support/4946616/S04_4946616_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "556d2662690463faf1318af3ca8e9fa1c17c1d216bb9c201157d571cdb820249"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/4946617/S04_4946617_05_roi.jpg|S04/support/4946617/S04_4946617_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4f9b9a75fff0a7e3603482257236e73eaad65ea53bb6da124c5ee544af248aad"
+    },
+    {
+      "n_files": 2,
+      "paths": "S04/support/4946698/S04_4946698_02_roi.jpg|S04/support/4946698/S04_4946698_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "fd2514bf42b9a1d5f2c69b2335f9a9dcc6fc248c51e64adf174820e0ec474784"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2410522/S05_2410522_04_roi.jpg|S05/support/2410522/S05_2410522_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6e078898302558eac115c8aa3e6d40ae4c84847c8eb5741db6aebd645046d71a"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2410522/S05_2410522_07_roi.jpg|S05/support/2410522/S05_2410522_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7e279cc10906baa7240e39e942c38b2fe2baa3ab1653a6f3e605e994b5dc1e40"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2410522/S05_2410522_09_roi.jpg|S05/support/2410522/S05_2410522_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "fc462324bb4dc0147389443a21f13fe5bcb4da674647dba037963f5fcd9e655a"
+    },
+    {
+      "n_files": 5,
+      "paths": "S05/pool/2410776/S05_2410776_03_roi.jpg|S05/pool/2410776/S05_2410776_04_roi.jpg|S05/pool/2410776/S05_2410776_06_roi.jpg|S05/support/2410776/S05_2410776_02_roi.jpg|S05/support/2410776/S05_2410776_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "fa8f1c955d05239f54d7ce259814fc0a6db4ac518113d8b8eb86735d5a242c4f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2410912/S05_2410912_04_roi.jpg|S05/support/2410912/S05_2410912_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4ca7ffc221a2a04f5c0e6859c425f4eb52071c370c22f9d1fdf710fc96426435"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2410977/S05_2410977_03_roi.jpg|S05/support/2410977/S05_2410977_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4d3873f53afaf2c517b9969f227619120ac44140695217d112c5dd8a874f70e4"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2410977/S05_2410977_06_roi.jpg|S05/pool/2410977/S05_2410977_07_roi.jpg|S05/pool/2410977/S05_2410977_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9fbfe364df51d91bf82a1db6eac8e5546e127169abff0d36a0dda2b8fd8594d8"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2411184/S05_2411184_07_roi.jpg|S05/pool/2411184/S05_2411184_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1adb596def2936d4f4b08a80ac4e6e7494c96e181a2a5239f361c6949cb3baca"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2411410/S05_2411410_03_roi.jpg|S05/support/2411410/S05_2411410_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "10f7c10525641fbfc969000f0112e9e1ef3a77c790c15127cfa5451382a84697"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2411598/S05_2411598_08_roi.jpg|S05/support/2411598/S05_2411598_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "cf4491388045ba83a738ce2ec9ab0736704853636d9c3cc8150c4805f2886787"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2411772/S05_2411772_04_roi.jpg|S05/pool/2411772/S05_2411772_05_roi.jpg|S05/support/2411772/S05_2411772_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "3604af8e0091ce443164e8fb8b0249920dc1b859531dcfbe937bef022638996a"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2411802/S05_2411802_01_roi.jpg|S05/pool/2411802/S05_2411802_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ed049f6f0e85111a5fc1d6ad985b83fb42313fe58cc9088792c2e038e7165042"
+    },
+    {
+      "n_files": 6,
+      "paths": "S05/pool/2411805/S05_2411805_02_roi.jpg|S05/pool/2411805/S05_2411805_05_roi.jpg|S05/pool/2411805/S05_2411805_09_roi.jpg|S05/support/2411805/S05_2411805_01_roi.jpg|S05/support/2411805/S05_2411805_04_roi.jpg|S05/support/2411805/S05_2411805_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "38ccfac4d48b47c61e498854726e781325c8ba97c08d8a02a5fa8c195b8e487f"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2411805/S05_2411805_07_roi.jpg|S05/pool/2411805/S05_2411805_10_roi.jpg|S05/support/2411805/S05_2411805_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8535a1e69bc5c12c94198abb0d2ccc71859a535c148d65c8ef3af1eea678456b"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2411836/S05_2411836_03_roi.jpg|S05/support/2411836/S05_2411836_04_roi.jpg|S05/support/2411836/S05_2411836_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e4b5ee050b0a0a1685a99d5880e5a452ee52d2da7f9eba925f16ff831eb08b95"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2411836/S05_2411836_05_roi.jpg|S05/support/2411836/S05_2411836_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d199cfef48cbd14ca86b47d35e6780ebf1bd8437b58410d7d372386e87542fcb"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2411836/S05_2411836_07_roi.jpg|S05/pool/2411836/S05_2411836_09_roi.jpg|S05/support/2411836/S05_2411836_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5ce77f0564c17561df9af29aec79c46346b87b3a13d6c4c8d379164a2442ecc8"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/2411842/S05_2411842_01_roi.jpg|S05/pool/2411842/S05_2411842_04_roi.jpg|S05/pool/2411842/S05_2411842_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "fcef07c9c8fa144b32085b71984fb427ac3cb8d3ae1d721a9bb67a5a66fdec6d"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2643134/S05_2643134_04_roi.jpg|S05/support/2643134/S05_2643134_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "dcefa0abd72a6cad8c210c587f60f6c4919c5c5c871d3af5d48e443f62e35c7b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2643134/S05_2643134_06_roi.jpg|S05/pool/2643134/S05_2643134_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "362af93afde57339dbde6b660fe2dc36f5555df61c3bd3ec5eddcbba45d4ba0d"
+    },
+    {
+      "n_files": 6,
+      "paths": "S05/pool/2643150/S05_2643150_04_roi.jpg|S05/pool/2643150/S05_2643150_07_roi.jpg|S05/pool/2643150/S05_2643150_10_roi.jpg|S05/support/2643150/S05_2643150_01_roi.jpg|S05/support/2643150/S05_2643150_03_roi.jpg|S05/support/2643150/S05_2643150_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "594427222775a10150f525655b5a773efb8428b3779cdb26da85cb712a175db7"
+    },
+    {
+      "n_files": 4,
+      "paths": "S05/pool/2643155/S05_2643155_04_roi.jpg|S05/pool/2643155/S05_2643155_08_roi.jpg|S05/support/2643155/S05_2643155_01_roi.jpg|S05/support/2643155/S05_2643155_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "61d581ee456be48d30fcd07498e0636fd4d48aeed7e3a491950e64e3e8660dd2"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/2643445/S05_2643445_05_roi.jpg|S05/support/2643445/S05_2643445_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c536df0deb8da22b3f44fda6429d6ca4cbdfac6623563a887e75c091b957440c"
+    },
+    {
+      "n_files": 5,
+      "paths": "S05/pool/2643460/S05_2643460_03_roi.jpg|S05/pool/2643460/S05_2643460_06_roi.jpg|S05/pool/2643460/S05_2643460_09_roi.jpg|S05/support/2643460/S05_2643460_05_roi.jpg|S05/support/2643460/S05_2643460_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "584d07538de8a4bd5ebf0604ff3bfd23df761a2affc3b89e548bb05317ae0c46"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/4946601/S05_4946601_01_roi.jpg|S05/support/4946601/S05_4946601_03_roi.jpg|S05/support/4946601/S05_4946601_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "b983bf67f00a4408ca9c02a5253d3d4b75bf432efc44a24f8aa4285b91976a38"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946601/S05_4946601_08_roi.jpg|S05/support/4946601/S05_4946601_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "d42a6de353882d0c012195c92a05c5a67c7bcf3a0bcc61abeb61652df460523f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946654/S05_4946654_03_roi.jpg|S05/support/4946654/S05_4946654_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1369f07ebe57951d64ef1a75287790bf6a2b44e1c5dad2f66e8d4c93f02c41fd"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946698/S05_4946698_02_roi.jpg|S05/support/4946698/S05_4946698_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "570cb94a39d8eec26b0b0a8d2a8bbd4494ea2175bc9b19bfe9e252a2c19a1651"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946698/S05_4946698_05_roi.jpg|S05/support/4946698/S05_4946698_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5f112ef0ac0270e058847ab4b0833c6ed2478a5667eeabc66eddc466977c3248"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946826/S05_4946826_10_roi.jpg|S05/support/4946826/S05_4946826_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a87a698de257c4c8bba81200e281797272221b1b371c1d720ae351fe206825cc"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946864/S05_4946864_07_roi.jpg|S05/support/4946864/S05_4946864_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1e738c739d1d8bb29f7ed81f7e53ff66e2d799ef4a1889fe7147c0de263b5155"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946873/S05_4946873_06_roi.jpg|S05/support/4946873/S05_4946873_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "13374ced1fd6c4dc7b25742efe4ac99e7484379eaf7b2c7c74a53ae3540dbd87"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946873/S05_4946873_09_roi.jpg|S05/support/4946873/S05_4946873_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "98433f599dc08be697a0c823cbd37dc51c43b6fe879973c65caebdf85e2b5ded"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946873/S05_4946873_10_roi.jpg|S05/support/4946873/S05_4946873_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6bb97c98d032911164549aca103bcb8d03279e5f9b23782f7d839c06f816621e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946889/S05_4946889_01_roi.jpg|S05/support/4946889/S05_4946889_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1470f8a059779190b233275e3af482c23af2c58b954a34f396e6811a281035b8"
+    },
+    {
+      "n_files": 3,
+      "paths": "S05/pool/4946889/S05_4946889_06_roi.jpg|S05/pool/4946889/S05_4946889_10_roi.jpg|S05/support/4946889/S05_4946889_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1d9fa53d7ff0c243980181f3e2ef1d3f8e1a7caad661a45b52c59dba246f90e5"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946889/S05_4946889_07_roi.jpg|S05/support/4946889/S05_4946889_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "677f97eb0254a5ef1c7eef6d4733e4423ea568071dcb5465c83b4f154bfce709"
+    },
+    {
+      "n_files": 4,
+      "paths": "S05/pool/4946895/S05_4946895_01_roi.jpg|S05/pool/4946895/S05_4946895_03_roi.jpg|S05/support/4946895/S05_4946895_02_roi.jpg|S05/support/4946895/S05_4946895_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "90933b1b0a5f871516034897a63b20a4b4c5096a60d1cdc8f9b422728a8440b1"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946898/S05_4946898_03_roi.jpg|S05/support/4946898/S05_4946898_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "cba1db4c75aa85cfaa0d4d6582ef89ead718410cc38dd410280b8cf30021215b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946898/S05_4946898_06_roi.jpg|S05/support/4946898/S05_4946898_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "eea8a66cccaf5336c473b1557818f68782bc0e577298a27e59b0c193df7262fe"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/4946898/S05_4946898_08_roi.jpg|S05/support/4946898/S05_4946898_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5656822b3568817ba2b15d8f1b5bc9cb17170a8cc9bddb0decb441dd9293a494"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/5076007/S05_2643143_06_roi.jpg|S05/pool/5076007/S05_2643143_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ede9f17b4587fb8537e26800cc73ca0937425ae58619105e5b935d53b33853c7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/pool/5076007/S05_2643143_09_roi.jpg|S05/support/5076007/S05_2643143_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7ddec50998cf0e022279fe15a05ff02a9f874f3ff62ab6ba7f1fe296707951f4"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/support/2410959/S05_2410959_02_roi.jpg|S05/support/2410959/S05_2410959_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "63413bd18d0e979d1ef8917c2acadb59fc77255de53add212ac4587b3edb8217"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/support/2410986/S05_2410986_02_roi.jpg|S05/support/2410986/S05_2410986_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "c191294ca8a289571cdbfcd3bb410777fd14df38d9d20d9256bb9392d85f6c18"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/support/2643134/S05_2643134_05_roi.jpg|S05/support/2643134/S05_2643134_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4fccace926884fbd632893c11615444252b24898fe2eece5c3b382634cdbc299"
+    },
+    {
+      "n_files": 2,
+      "paths": "S05/support/4946641/S05_4946641_04_roi.jpg|S05/support/4946641/S05_4946641_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0efe627f8e27fa2c0e4b91614158203d26082f36e7f5e44b5ecdda0ef8629565"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2410933/S06_2410933_01_roi.jpg|S06/pool/2410933/S06_2410933_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "78aea8a1d3bba5127582d6103b67c911bf180eddba7825fd823fffe2660f3374"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2410940/S06_2410940_09_roi.jpg|S06/support/2410940/S06_2410940_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6fd5b55b4b63de580a6bc72d6fbbc3ffa516fd79d2d2d8ea5784c8e66098b096"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2410974/S06_2410974_02_roi.jpg|S06/support/2410974/S06_2410974_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "cc350001d752ed8294a18e7d20de25fe03e0e808315c8b2dc302966539130520"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2411000/S06_2411567_01_roi.jpg|S06/support/2411000/S06_2411567_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "9cb7229ffccc31648093ec4e983d05b1af8964bb97cd6f0910cce9b2556dee9f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2411225/S06_2411225_10_roi.jpg|S06/support/2411225/S06_2411225_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "878760c48de969f095e946e0eb037c885d3b38437640b114afa49081d2f767ad"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2411277/S06_2411277_06_roi.jpg|S06/pool/2411277/S06_2411277_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "29d1b4ef9b8c066a1d9efbc79c239f3e75389e101c3e35ee81f0f827dba7855f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2411531/S06_2411531_05_roi.jpg|S06/support/2411531/S06_2411531_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "74ee7b6f7ff88678a97dffc6cd398aa1f0570e97f4020d6483f953e34be9d811"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2643167/S06_2643167_02_roi.jpg|S06/support/2643167/S06_2643167_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "16df8f9df3e69e52e0e4c2fef4ad91819a4937cc8c1ef50955ba91b46ca7aba5"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/2643406/S06_2643406_05_roi.jpg|S06/support/2643406/S06_2643406_01_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "f9b71ae6e9b7d3ba86328ec86c6866ecbb28a4b3b809777764d8ffa157e9ba11"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/4946606/S06_4946606_04_roi.jpg|S06/support/4946606/S06_4946606_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "8ae33e0fa838791b54b3f9e7d23a4ff2fa781a88d662094dc28d7e29b6438063"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/4946643/S06_4946643_02_roi.jpg|S06/support/4946643/S06_4946643_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5669629dc86443e3e4ed34430a911c934fae16e12225859650e3d8e5dc1b9e7f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/pool/4946643/S06_4946643_04_roi.jpg|S06/pool/4946643/S06_4946643_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7a04f2f1e8c701dd14ab6e3abba18201b47bae1c00eeddcbb74299a16e739fd1"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/support/2410603/S06_2410603_01_roi.jpg|S06/support/2410603/S06_2410603_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "ac74bd48c27bf3bb794caf5d7a1b3ddc7f2ce23fb8a14aa32481a0a842c8a16e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/support/2410914/S06_2410914_03_roi.jpg|S06/support/2410914/S06_2410914_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "950d1666d223e81a8f8073c0dc5a9a59748cd9f0de1c9964531a6a55542a9abc"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/support/2411256/S06_2411256_08_roi.jpg|S06/support/2411256/S06_2411256_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "6894d95dd65cec1d59a94d4e0309bf63b8ccec693f2bd656a4ca162dbbc4636b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/support/4946882/S06_4946882_04_roi.jpg|S06/support/4946882/S06_4946882_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "03d329781baaa03e6a48c1a173170d9cdfb09d38a0002ff22361fe6c41469e86"
+    },
+    {
+      "n_files": 2,
+      "paths": "S06/support/4946892/S06_4946892_04_roi.jpg|S06/support/4946892/S06_4946892_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "70c7492d75fc9274a6463687149b4274d3d19937f0f2a672bcabd015eb4183f0"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2410592/S07_2410592_03_roi.jpg|S07/support/2410592/S07_2410592_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e1c22a9ead23ff9295a574944eac8a05aa92e0355c9615d25e6f65aa3c44354f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2410648/S07_2410648_02_roi.jpg|S07/pool/2410648/S07_2410648_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a7df9d0cf2b485d5070bd162a4f38453cdbc0b97f42f997feaeb0074a4445a0b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2410684/S07_2410684_10_roi.jpg|S07/support/2410684/S07_2410684_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "f0b8989faff26ccb268c53443430ea488c80bdb68c60c31d0120ac73ccfa4953"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2410986/S07_2410986_02_roi.jpg|S07/support/2410986/S07_2410986_05_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "bc100f9c8b0c914e3ba22112826b9de67763c87f1c34813abfce8793de9beb5d"
+    },
+    {
+      "n_files": 3,
+      "paths": "S07/pool/2410994/S07_2410994_01_roi.jpg|S07/pool/2410994/S07_2410994_02_roi.jpg|S07/support/2410994/S07_2410994_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "2983df445a61866dfdd587f4b3b90a5fd3953fa4dce5782906500d5c8a7eeef7"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2643113/S07_2643113_01_roi.jpg|S07/pool/2643113/S07_2643113_04_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "5785ca338ee050b1f3c79278847454bd65f7aa677f48e9f77d4d1cd4165b0a31"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2643162/S07_2643162_05_roi.jpg|S07/pool/2643162/S07_2643162_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "7aa901fe8cdb441e3dd2917912d67bb591970f91b19cf9448944da277d8da464"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/2643440/S07_2643440_04_roi.jpg|S07/pool/2643440/S07_2643440_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "822a363954b1d33ce910bbedf00067310374409e407c2c22dbc1093721dbafc3"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946606/S07_4946606_04_roi.jpg|S07/support/4946606/S07_4946606_08_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "a2f71b3a0d12f2494712427356760969374b459bb775bae12c62a9d10f89c6ba"
+    },
+    {
+      "n_files": 3,
+      "paths": "S07/pool/4946606/S07_4946606_07_roi.jpg|S07/support/4946606/S07_4946606_03_roi.jpg|S07/support/4946606/S07_4946606_09_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "91d9c18478077cc9eeecbe66ee6961a83da5e49168f64d76793c3a952a594013"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946606/S07_4946606_10_roi.jpg|S07/support/4946606/S07_4946606_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "286fbf98977bfb9f71dbac1a5f14272fd669d543aed789b530327ef311a5bf2b"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946640/S07_4946640_04_roi.jpg|S07/support/4946640/S07_4946640_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "2c38e753f75f73d90d35047c37f802d2d718dafe654ce122888790e6af005d2e"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946648/S07_4946648_04_roi.jpg|S07/support/4946648/S07_4946648_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "67c65194fb5c60761d7e366f811464998996c35a48c48a6cfb95e36906ae118f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946816/S07_4946816_09_roi.jpg|S07/support/4946816/S07_4946816_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "0078f9c13b367d90cabadabef3b79f9f00d99abbf4915e6755dc0d239cbeca40"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946833/S07_4946833_04_roi.jpg|S07/support/4946833/S07_4946833_02_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4c4b0cda7e9a4e4d687ca64a5c07edeb17bbd1edfd1b27b74617254e9723499f"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946833/S07_4946833_05_roi.jpg|S07/support/4946833/S07_4946833_06_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "1dcdf6fed43456707f55b6a7d3d0509d64e4ccf1b0671568fb27d69290eb7aa8"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946834/S07_4946834_07_roi.jpg|S07/support/4946834/S07_4946834_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "054d7b3b2f22888b539a5cc75b948592ac1cc2277bf14fad49e594f78bb9aece"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/pool/4946898/S07_4946898_10_roi.jpg|S07/support/4946898/S07_4946898_03_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "92d133ceec689d968a48ecbfef9cc350672117e23a5c1f3f598b4a5a146b7023"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/support/2410910/S07_2410910_06_roi.jpg|S07/support/2410910/S07_2410910_07_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "4efcac9be2ce11050ea352fe77bf52ace7a4fc1864c46aaa43ea5bd586b7d510"
+    },
+    {
+      "n_files": 2,
+      "paths": "S07/support/2411123/S07_2411123_06_roi.jpg|S07/support/2411123/S07_2411123_10_roi.jpg",
+      "same_identity_session": true,
+      "sha256": "e0131fa083d6094e637aec8d4a8a4a66704b53bd6f454e8759bbf6dc2cd5169e"
+    }
+  ],
+  "handling": "Dataset unchanged for matched comparisons; same-session overlap may affect checkpoint and diagnostic scores.",
+  "n_duplicate_hash_groups": 225
+}

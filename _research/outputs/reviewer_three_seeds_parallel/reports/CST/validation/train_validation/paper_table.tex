@@ -1,0 +1,10 @@
+\begin{tabular}{lcccrrr}
+\toprule
+Configuration & Sequential init. & Replay & Emb. distill. & Image Rank-1 (\%) & mAP@5 (\%) & Mean-score Rank-1 (\%) \\
+\midrule
+Fresh + replay & No & Yes & No & $\mathbf{95.06 \pm 1.30}$ & $\mathbf{92.07 \pm 1.69}$ & $\mathbf{96.30 \pm 1.10}$ \\
+Fresh + replay + distillation & No & Yes & Yes & $94.67 \pm 1.49$ & $91.44 \pm 2.08$ & $95.71 \pm 1.42$ \\
+Fresh current-session pool only & No & No & No & $91.35 \pm 1.68$ & $85.90 \pm 2.16$ & $93.38 \pm 1.63$ \\
+Fresh joint all labelled images & No & All labelled & No & $94.78 \pm 1.28$ & $91.36 \pm 1.53$ & $96.07 \pm 1.11$ \\
+\bottomrule
+\end{tabular}

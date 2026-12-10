@@ -1,0 +1,62 @@
+{
+  "adopted_cst": "kd06_replay_mean_decay50",
+  "atlas": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/PROVISIONAL_REVIEW_REQUIRED/retrieval_atlas/PST_CST_retrieval_atlas.pdf",
+  "atlas_sha256": "ed962463babfc226bb18369ed7fe80036cf313f081a1f563bbc4c908ebbae36a",
+  "case_index_sha256": "13abbbcee71d3f9a81beacd99c912e6f03b7f83da1eac12eacaac69db670fbc9",
+  "failure_case_manifest": {
+    "display_seed": 42,
+    "distinct_fish": true,
+    "error_level": "individual image Rank-1",
+    "figure_height_mm_max": 170,
+    "figure_width_mm": 183,
+    "files": {
+      "FigS_failure_cases_93d.pdf": "b533e90a2f2df0ebc9c43ca619e418b5f27433abcdfe345cad4d2b596b77a295",
+      "FigS_failure_cases_93d.png": "94f58ba3a13657868ac6a62b8a86d0459af2b4c96c1fc2074ece7be40e2938e6",
+      "FigS_failure_cases_index.csv": "fca7dd97df6691d7f08a7957ffbf9d25844343551b3b0710e538a3d8f12e3d3e",
+      "Reviewer_failure_cases_93d.pdf": "06542da6667807d4c3303d152449265567d8d0388e11e2a77272d230045226c9",
+      "failure_category_counts.csv": "36b2ebc967fccae0f8bb900553a2fae2ed98fc4f2494cf59c2ddd483f0460be2",
+      "failure_examples_caption.tex": "70f59161be34df93a5e7529ceacb574b3bb5714265508a62545dcde106696408",
+      "selected_failure_cases_93d.csv": "9eb4d17ca691dd4281c814a11f5985741cbc874da3cc7d5f7759a4599aae203f"
+    },
+    "frame_geometry": {
+      "aspect_override": null,
+      "canvas_aspect": 2.7522935779816513,
+      "canvas_height_px": 327,
+      "canvas_width_px": 900,
+      "fit": "proportional contain with centered neutral padding; no crop or stretch; display only",
+      "maximum_original_aspect": 4.428571428571429,
+      "mean_original_aspect": 2.7552220519885022,
+      "median_original_aspect": 2.7532467532467533,
+      "minimum_original_aspect": 0.8079470198675497,
+      "n_roi_paths": 15550,
+      "padding_rgb": [
+        244,
+        246,
+        247
+      ],
+      "page_height_inches": 8.27,
+      "page_width_inches": 11.69,
+      "population": "all archived pool/support ROI path entries; each path counted once",
+      "requested_aspect": 2.7552220519885022
+    },
+    "gap_days": 93,
+    "main_cases": 4,
+    "main_near_zero_cases": 4,
+    "near_zero_threshold": 0.02,
+    "query_session": "S07",
+    "report_cases": 36,
+    "report_pages": 9,
+    "review_required": true,
+    "selection_margin": "cosine(normalized query centroid, correct normalized gallery centroid) minus maximum cosine to incorrect gallery centroid",
+    "source_session": "S04",
+    "status": "REVIEW_REQUIRED",
+    "synthetic": false
+  },
+  "figure": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/PROVISIONAL_REVIEW_REQUIRED/Fig6_matched_stepwise_identity_margins.pdf",
+  "figure_margin": "cosine(normalized query centroid, correct normalized gallery centroid) minus maximum cosine to incorrect gallery centroid",
+  "figure_sha256": "6a54de575f7edb7111c83cfa707a35d2e1d66542be44c4eb9a8b924fa4636a9a",
+  "native_retrieval_margin": "mean of five query-to-correct-gallery-centroid cosine scores minus maximum mean score to incorrect gallery centroid",
+  "note": "Retrospective diagnostic of the adopted configuration. The historical Study 8 locked primary was kd06_decay30, not the adopted recipe. Previously observed test data and archived pool/support content overlap limit independence. No selection is performed here.",
+  "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+  "status": "REVIEW_REQUIRED"
+}

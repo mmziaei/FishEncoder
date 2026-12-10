@@ -1,0 +1,129 @@
+{
+  "files": {
+    "test_raw.csv": "36f9e683841018c5ad6451ebf1c3e42e9e03da45c889b376baddfa0882990c32",
+    "validation_raw.csv": "26901ce6994ae818b1eb64c4b9c2600db9ee33b2ee6a246538b3beb5bd380657"
+  },
+  "provenance": {
+    "design_hash": "0cc6eea1be5a288b9f715361fded13c9c7bcae7af4338824adfd3c4dafd9b731",
+    "previous_out": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/distillation_five_studies_v2",
+    "report_hashes": {
+      "reports/test/full_test/raw.csv": "36f9e683841018c5ad6451ebf1c3e42e9e03da45c889b376baddfa0882990c32",
+      "reports/validation/train_validation/raw.csv": "2e9beb22f4bec8ef36210ab86a087fd0fc43d76857e611163a1412c6c126b1c1",
+      "reports/validation/validation/raw.csv": "e2a3dc123dfb2616901506fb50e3ca3524dda2fafacb94d681137e1411da1782"
+    },
+    "reused_unique_trainings": 210,
+    "selection": {
+      "any": {
+        "1": {
+          "scores": {
+            "fresh_replay": 94.3293906742954,
+            "kd_age_reliable_decay": 94.53757466375828,
+            "kd_decay": 94.00890082916692,
+            "kd_original": 93.82538828130906,
+            "kd_reliable_decay": 94.37359617442213
+          },
+          "validation_map5_percent": 94.53757466375828,
+          "winner": "kd_age_reliable_decay"
+        },
+        "2": {
+          "scores": {
+            "fresh_replay": 94.96636796889553,
+            "kd_age_reliable_decay": 94.07550775379904,
+            "kd_decay": 94.2856630804184,
+            "kd_original": 94.07974909662559,
+            "kd_reliable_decay": 94.0443846976992
+          },
+          "validation_map5_percent": 94.96636796889553,
+          "winner": "fresh_replay"
+        },
+        "3": {
+          "scores": {
+            "fresh_replay": 94.11051373611001,
+            "kd_age_reliable_decay": 93.00561528746373,
+            "kd_decay": 94.2239545938362,
+            "kd_original": 93.85358422129384,
+            "kd_reliable_decay": 93.11893667355447
+          },
+          "validation_map5_percent": 94.2239545938362,
+          "winner": "kd_decay"
+        },
+        "4": {
+          "scores": {
+            "fresh_replay": 92.89091994210169,
+            "kd_age_reliable_decay": 93.14545996919755,
+            "kd_decay": 92.7130226896121,
+            "kd_original": 92.31415769217476,
+            "kd_reliable_decay": 93.11206689690603
+          },
+          "validation_map5_percent": 93.14545996919755,
+          "winner": "kd_age_reliable_decay"
+        },
+        "5": {
+          "scores": {
+            "fresh_replay": 96.32069370402861,
+            "kd_age_reliable_decay": 97.16719576364262,
+            "kd_decay": 96.56078776538477,
+            "kd_original": 96.63486183982678,
+            "kd_reliable_decay": 97.06831275444392
+          },
+          "validation_map5_percent": 97.16719576364262,
+          "winner": "kd_age_reliable_decay"
+        }
+      },
+      "kd": {
+        "1": {
+          "scores": {
+            "kd_age_reliable_decay": 94.53757466375828,
+            "kd_decay": 94.00890082916692,
+            "kd_original": 93.82538828130906,
+            "kd_reliable_decay": 94.37359617442213
+          },
+          "validation_map5_percent": 94.53757466375828,
+          "winner": "kd_age_reliable_decay"
+        },
+        "2": {
+          "scores": {
+            "kd_age_reliable_decay": 94.07550775379904,
+            "kd_decay": 94.2856630804184,
+            "kd_original": 94.07974909662559,
+            "kd_reliable_decay": 94.0443846976992
+          },
+          "validation_map5_percent": 94.2856630804184,
+          "winner": "kd_decay"
+        },
+        "3": {
+          "scores": {
+            "kd_age_reliable_decay": 93.00561528746373,
+            "kd_decay": 94.2239545938362,
+            "kd_original": 93.85358422129384,
+            "kd_reliable_decay": 93.11893667355447
+          },
+          "validation_map5_percent": 94.2239545938362,
+          "winner": "kd_decay"
+        },
+        "4": {
+          "scores": {
+            "kd_age_reliable_decay": 93.14545996919755,
+            "kd_decay": 92.7130226896121,
+            "kd_original": 92.31415769217476,
+            "kd_reliable_decay": 93.11206689690603
+          },
+          "validation_map5_percent": 93.14545996919755,
+          "winner": "kd_age_reliable_decay"
+        },
+        "5": {
+          "scores": {
+            "kd_age_reliable_decay": 97.16719576364262,
+            "kd_decay": 96.56078776538477,
+            "kd_original": 96.63486183982678,
+            "kd_reliable_decay": 97.06831275444392
+          },
+          "validation_map5_percent": 97.16719576364262,
+          "winner": "kd_age_reliable_decay"
+        }
+      }
+    },
+    "selection_lock_sha256": "91b98d73685a917608ddcb50fa062a4fc879c8c61dc9d2a571cfdd0ca96b9ff5",
+    "test_complete_sha256": "4eefccd8a11139deae7c2098247661f025ee08a3d91cc9b7bc1f8b54702bb350"
+  }
+}

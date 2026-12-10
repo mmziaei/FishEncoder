@@ -1,0 +1,53 @@
+{
+  "design_hash": "d09a2de96bb9dc7ffbddcfd6bf3b7f735faf50fca95637f69f1b13e7bd8dbb5d",
+  "native_loader_and_loss": {
+    "limitation": "One real data batch and tensor loss/gradient checks, not a repeated full training run",
+    "native_loader_first_batch_exact": true,
+    "native_loader_first_labels_exact": true,
+    "native_loader_rng_after_first_batch_exact": true,
+    "status": "PASS",
+    "tensor_checks": {
+      "checks": [
+        {
+          "amp": false,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        },
+        {
+          "amp": true,
+          "native_cosine_exact": true,
+          "s04_loss_gradient_exact": true,
+          "s04_recency_identity": true
+        }
+      ],
+      "reuse_scope": "S04, identical seed/fold/teacher/data/native training protocol",
+      "status": "PASS"
+    }
+  },
+  "no_training_or_test_inference_performed": true,
+  "old_stride8_audit_reused": true,
+  "status": "PASS",
+  "study8_scoped_loss": {
+    "checks": [
+      {
+        "amp": false,
+        "empty_replay_zero": true,
+        "native_all_image_loss_gradient_exact": true,
+        "no_current_embedding_kd_gradient": true,
+        "replay_mean_correct": true,
+        "teacher_detached": true
+      },
+      {
+        "amp": true,
+        "empty_replay_zero": true,
+        "native_all_image_loss_gradient_exact": true,
+        "no_current_embedding_kd_gradient": true,
+        "replay_mean_correct": true,
+        "teacher_detached": true
+      }
+    ],
+    "gradient_scope": "KD partial derivative at student embeddings; shared weights/BN still couple samples",
+    "status": "PASS"
+  }
+}

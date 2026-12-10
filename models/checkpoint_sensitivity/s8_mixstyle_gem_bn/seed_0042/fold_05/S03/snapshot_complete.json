@@ -1,0 +1,311 @@
+{
+  "candidates": {
+    "choices": {
+      "early_plateau": 30,
+      "hierarchical": 81,
+      "late_plateau": 131,
+      "middle_plateau": 70,
+      "primary_only": 81
+    },
+    "high_plateau_epochs": [
+      30,
+      32,
+      35,
+      40,
+      41,
+      45,
+      46,
+      50,
+      55,
+      58,
+      60,
+      65,
+      67,
+      68,
+      70,
+      75,
+      76,
+      80,
+      81,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      131
+    ],
+    "max_primary": 0.998095238095238,
+    "n_eligible": 102,
+    "n_eligible_ge99": 102,
+    "plateau_basis": "validation_map5_ge_0.99",
+    "stop_epoch": 131,
+    "tie_band_epochs": [
+      81
+    ]
+  },
+  "checkpoint": {
+    "checkpoint_sha256": "3d3b9cbb411e6c19b65c434b99f4bd652c59c5f3e34ba3671b116ea02d8a49c6",
+    "config_hash": "7b58937ca769a77a2555cde455f05389619b428ff93a1ff2402459531c5b225a",
+    "selected_epoch": 81
+  },
+  "design_sha256": "1350ffd5956b61e87fd0472ff2009355cc8b8493abbc074524760e8065c97fa9",
+  "history_sha256": "794752ffb2505b05d0b61c42624dd5d6ed3748c78709c61271d4ca09cbf49c0b",
+  "job": {
+    "fold": 5,
+    "folder": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/r5_m2_plateau_sensitivity_s03/models/seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+    "origin": "new_training",
+    "relative_dir": "seed_0042/pst/train_S03_val_S03/s8_mixstyle_gem_bn/fold_05",
+    "seed": 42,
+    "source_session": "S03",
+    "variant": "s8_mixstyle_gem_bn"
+  },
+  "official_state_bitwise_equal": true,
+  "snapshots": [
+    {
+      "bytes": 136816510,
+      "epoch": 30,
+      "file": "epoch_0030.pt",
+      "kind": "anchor",
+      "n_tensors": 317,
+      "sha256": "c7131b1712952bc67f77ac1b3e82ba8ec57c40dbb1e07ee77c3436864b7d9b94"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 32,
+      "file": "epoch_0032.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "b3d80505c69bcebb8d4c093eebd35f9f1a87da327a587f3dd50180f86ea09d8e"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 35,
+      "file": "epoch_0035.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "f9d0d8a7980f19aa3d4abbf0ed59451c2a95658a4598dc9ec107a9fb84ac0b11"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 40,
+      "file": "epoch_0040.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "eab650ed5d68c6317c004a13a6df70034fdf5f92f81c21b8cf81729aba2f2de4"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 41,
+      "file": "epoch_0041.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "56e9cd6ac370fb8bbc1cfc60d0bb656aa82155f688ed8cc611949ae57a877f65"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 45,
+      "file": "epoch_0045.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "8d3a4d32adbec8d291ce62e245644da191b5324bf6d3dff3acf12833d83f56ab"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 46,
+      "file": "epoch_0046.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "21af76318c67a84094257c926b54ce7c266d871bd659e11f5446b8f705ab5e49"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 50,
+      "file": "epoch_0050.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "749c42666da74c7b16e4c9f0affa158a22de487f00ff3f0d00379a0290608369"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 55,
+      "file": "epoch_0055.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "e2b93c8e7284a3c6427d252b04fa3fbbc501ac6b5a66427c0574b38c564deb71"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 58,
+      "file": "epoch_0058.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "96cf76b00dfa822247d5095499cef02a04f575ee43c37c3cc2808089cc33b8ea"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 60,
+      "file": "epoch_0060.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "6d84d5cec9c36cc6f3b771f1ccc504cb2f7bf558ab782ec32ed69d4a8810c12f"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 65,
+      "file": "epoch_0065.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "ed67da8957825c237e6f94de7420c1770c4699c87214aab377dd665e581fd7f9"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 67,
+      "file": "epoch_0067.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "1ab63f2abf72cb35b2f3669f115356c976cfbf585a8e6d12e11fdcd4c81a0675"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 68,
+      "file": "epoch_0068.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "35b8073c958c9e2eaa318cb00e65e67d6b7b3c3397ff6bbcf6ae36978694eff0"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 70,
+      "file": "epoch_0070.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "b450628ba902065d40bb9c3233432a245b81f7bf35d64f983e0a0393a5d7f655"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 75,
+      "file": "epoch_0075.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "bf8ce39efe68c4050c0f8c80a2c6e09e257d551a5a69b9f0c60aee303862410a"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 76,
+      "file": "epoch_0076.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "ba25c5278b508df193d024efda72d60a2bc2090491f46f64b1f8486a9a237551"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 80,
+      "file": "epoch_0080.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "aa2c1d6c4e094bd5ca151292c3f38961102daa3efe8f8d62127cbfdfbb51061b"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 81,
+      "file": "epoch_0081.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "3cf22a5f8f8b3cc79f3b1a2e39bc2acc53ddccb1114690d9875e47a5224ca784"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 85,
+      "file": "epoch_0085.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "4bf3047568f1f13f69066cd74498c8f1c2e9db7ef5632a96e06d1f9c66023cc7"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 90,
+      "file": "epoch_0090.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "575bef54135b112798600129fa1f796db68992e7d5e0cf6afad6e8d142b54c74"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 95,
+      "file": "epoch_0095.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "0028801edead29ef7d30791a28fc0f3f163a9bbac59bfb8d8f0269efc759275f"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 100,
+      "file": "epoch_0100.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "a6c76f03658cb7381b8348e0296ecc3eba8baed73873069332b18269081401f6"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 105,
+      "file": "epoch_0105.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "38b14eb065f1cd04f97f0e4595f06c76bc5bfff8db816e80140a05f11e0d192c"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 110,
+      "file": "epoch_0110.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "72331ecaf36a2836a310b5bf9cf3dcdc524cc35bae616fd7d4668a7b71c8c75b"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 115,
+      "file": "epoch_0115.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "cfda9ab547837b81862011219ffd099887c53c5ba3d68a86de8abf28391e88a7"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 120,
+      "file": "epoch_0120.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "713dab5d1cf45d6428a9802e7c807d88052d7e72dfad9d57daccbb7f292018d4"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 125,
+      "file": "epoch_0125.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "d7f2ceb0414440aafb4951cfd9b8ba3cf6c74a20c05378317b435739327c2288"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 130,
+      "file": "epoch_0130.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "61f8672514fc3a20543925942246db1be0af5bfa24c138737fa040d878dd3334"
+    },
+    {
+      "bytes": 5746880,
+      "epoch": 131,
+      "file": "epoch_0131.pt",
+      "kind": "delta",
+      "n_tensors": 70,
+      "sha256": "e0d88c557fed87776aa46e559ca3710ed63c817f5bd0c6c76ef3a5cae78ad34a"
+    }
+  ],
+  "temporal_queries_accessed_during_training": false
+}

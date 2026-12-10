@@ -1,0 +1,1762 @@
+% \documentclass[review,12pt,authoryear]{elsarticle}
+\documentclass[final,3p,times,authoryear]{elsarticle}
+
+
+\usepackage{lineno}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage[section]{placeins}
+\usepackage{float}
+\usepackage{flafter}
+\usepackage{xurl}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+
+\graphicspath{{figures/}}
+\Urlmuskip=0mu plus 1mu
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+\setcounter{topnumber}{5}
+\setcounter{bottomnumber}{5}
+\setcounter{totalnumber}{10}
+
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.90}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.65}
+
+\journal{Computers and Electronics in Agriculture}
+
+\begin{document}
+\linenumbers
+
+\begin{frontmatter}
+
+\title{Longitudinal rainbow trout re-identification over growth periods: learning adaptable visual representations}
+
+\author[aff1,aff2]{Mohammad Mehdi Ziaei\corref{cor1}}
+\ead{ziaei@frov.jcu.cz}
+\cortext[cor1]{Corresponding author}
+
+\author[aff1]{Vlastimil Stejskal}
+\author[aff1]{Petr Cisar}
+
+\affiliation[aff1]{
+    organization={IAPW, Faculty of Fisheries and Protection of Waters, CENAKVA, University of South Bohemia},
+    city={Ceske Budejovice},
+    country={Czech Republic}
+}
+
+\affiliation[aff2]{
+    organization={Faculty of Science, University of South Bohemia},
+    city={Ceske Budejovice},
+    postcode={37005},
+    country={Czech Republic}
+}
+
+\begin{abstract}
+As aquaculture research and production become increasingly data-driven, individual fish monitoring is emerging as a key priority. However, non-invasive identification tools remain underdeveloped. Computer vision offers a scalable alternative, but reliable identification remains challenging for two main reasons. Reference images per fish are limited, and individual appearance changes across growth stages and recording conditions. To investigate these challenges, we collected and publicly released a longitudinal image dataset of 311 PIT-tagged rainbow trout recorded across five sessions over 122 days. We propose a deep metric learning framework for re-identification over extended temporal gaps. Baseline models were trained and validated within individual sessions. Using three random seeds, evaluation employed five disjoint identity folds and the full gallery, excluding future-session observations from encoder training and checkpoint selection. On held-out individuals, baseline mAP@5 declined from
+96.67\% over one-session intervals to 42.72\% over 122 days, indicating limited temporal generalization. To mitigate temporal degradation, we combine new PIT-verified observations with cumulative replay and teacher-guided distillation of replay embeddings. At the longest forward interval of 93 days, adaptation increased mAP@5 from 65.00\% to 74.74\%, compared with
+73.94\% for cumulative replay alone, suggesting a potential complementary benefit of embedding distillation. Across all three temporal horizons, fusing scores
+from five selected query frames from one video clip improved the Rank-1 accuracy by 0.40--3.09 percentage points, with
+gallery identity centroids held fixed. These findings suggest that cross-session adaptation can mitigate temporal degradation and improve generalization across growth stages as new observations become available.
+
+\end{abstract}
+
+
+\begin{highlights}
+\item Image Rank-1 declines from 98.76\% at $\sim$30 days to 52.07\% at 122 days.
+\item Adaptation with new labelled data across growth stages reduces temporal degradation.
+\item Adaptation improves temporal generalization, gaining 9.74 pp in mAP@5 after 93 days.
+\item Five-frame score fusion using fixed gallery centroids raises mean Rank-1 by 1.78 pp.
+\end{highlights}
+
+\begin{keyword}
+individual fish re-identification \sep metric learning \sep cross-session adaptation \sep precision aquaculture \sep biometrics
+\end{keyword}
+
+\end{frontmatter}
+
+
+\section{Introduction}
+
+Precision aquaculture is undergoing a transition from population-level monitoring toward individual-level assessment \citep{fore2018precision,cisar2021computer}. This transition is motivated by the essential need to identify and track the same individuals over time for applications such as selective breeding and growth monitoring. Moreover, welfare assessment can benefit from such individual-level records, which provide detailed information on health and behavior \citep{noble2026welfare}. Despite these benefits, tracking of the same fish in long-term experiments still often relies on physical marking or tagging \citep{ziaei2025imagebased}. The invasive nature of such procedures raises ethical and welfare concerns because they often require capture or anesthesia and may cause stress, physical injury, behavioral changes, or growth-related bias \citep{macaulay2021tag}. Beyond these welfare concerns, tag-based identification methods are labor intensive and prone to human error in tag reading and data entry. These constraints limit the scalability of tag-based identification in production settings and increase the need for practical, non-invasive alternatives. Visual identification offers a promising approach for recognizing individual fish from distinctive phenotypic features.
+
+Despite recent methodological advances, three major barriers continue to limit the practical deployment of image-based fish re-identification in intensive aquaculture. First, relatively few aquaculture datasets follow the same individuals across multiple growth stages and sampling sessions, particularly at larger population scales, limiting the evaluation of long-term identity preservation \citep{ziaei2025imagebased}. Second, practical deployment at production scale requires identification systems that remain effective without repeated anesthesia or tightly controlled image-acquisition conditions. Such systems must operate using a small number of labeled reference images collected during routine sampling while accommodating subsequent changes in body size, shape, pigmentation, pose, and imaging conditions. This creates a sparse-reference longitudinal setting in which each individual is represented by a sparse visual trajectory rather than a dense and carefully curated image set. Third, many existing fish re-identification models are trained as static recognition systems and are not designed to incorporate observations from newly available sampling sessions while preserving previously learned identity representations. Therefore, a practical longitudinal re-identification system requires models that can learn discriminative identity representations from limited reference data, adapt to growth-related appearance changes, and retain identity-relevant information from previously observed sessions while incorporating new observations. In the proposed framework, supervised adaptation requires PIT-verified identity labels at each new sampling session, whereas visual re-identification does not require PIT-tag reading at inference time. 
+
+Rainbow trout provides a particularly relevant case study for longitudinal re-identification because it is a widely farmed salmonid with distinctive flank pigmentation, especially dark spots distributed across the head and body \citep{fao_rainbowtrout,colihueque2025trout}. These melanophore-based markings provide promising biometric cues. Rainbow trout pigmentation can change during development and through light-responsive melanophore activity \citep{chen2014melanophore}. In addition, the observed appearance of the same flank pattern can vary with body pose and curvature, illumination, scale reflections, and imaging geometry. Therefore, rainbow trout represents a biologically and operationally relevant model for evaluating whether visual identity representations remain reliable across growth stages and repeated sampling sessions. Figure~\ref{fig:intro_reid_overview} provides a schematic
+overview of non-invasive camera-based fish identification,
+the challenges posed by appearance variability, and how
+retrieval-based representation learning and the proposed
+cross-session adaptation strategy support re-identification
+across growth stages.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=0.82\textheight,
+        keepaspectratio
+    ]{graphic_ab.png}
+    \caption{Schematic overview of longitudinal fish re-identification. (a) Conventional tag-based and camera-based approaches for individual fish identification. (b) Challenges to visual fish re-identification arising from growth-related appearance changes and variations in pose, illumination, and water turbidity. (c) Fixed-identity classification based on identity-specific learning compared with retrieval-based re-identification using generalizable visual representations. (d) Proposed approach for adapting the identification model to growth-related changes.}
+    \label{fig:intro_reid_overview}
+\end{figure}
+
+This study investigates whether image-based biometric representations can support reliable rainbow trout re-identification across growth stages and repeated sampling sessions. To address this question, we introduce TroutReID-MorphoTrack, a longitudinal re-identification dataset containing 311 rainbow trout observed during five sampling sessions conducted over 122 days. Images were collected at approximately monthly intervals, beginning from the early fingerling stage to the late juvenile stage. The dataset captures changes in fish appearance across growth stages and sampling sessions using images of the same lateral side of each fish. We treat longitudinal rainbow trout re-identification as a large-scale retrieval problem with only five reference images per enrolled identity. In this setting, the goal is to learn an encoder that maps fish images into a discriminative embedding space for identity matching.
+
+The main contributions of this study are: (i) TroutReID-MorphoTrack, a
+longitudinal dataset of 311 rainbow trout observed across five sampling
+sessions, enabling the evaluation of visual identity preservation during growth at the population scale; (ii) a fine-grained identity encoder designed to preserve localized
+pigmentation cues and complementary identity-relevant visual information
+within the learned embedding; (iii) a cross-session adaptation strategy that
+incorporates previous observations through cumulative replay and
+replay-restricted embedding distillation with a fresh student; and (iv) a
+longitudinal evaluation comparing single-session training with cross-session
+adaptation to quantify long-term recognition performance and the benefits of
+periodic model updating.
+
+Accordingly, this study examines two hypotheses: (i) re-identification accuracy decreases with increasing time intervals between observations of the same closed set of individuals, alongside growth-related and recording-session variations in appearance; and (ii) updating the model with newly acquired, identity-labelled images from subsequent sessions mitigates this degradation.
+
+\section{Related Work}
+\label{sec:related_work}
+
+Visual re-identification (ReID) aims to recognize the same individual across different observations despite variations in appearance and imaging conditions. To address this task, deep learning approaches learn discriminative visual representations for identity matching in an embedding space. These methods have been widely used for person and animal re-identification \citep{luo2020bnneck,ziaei2025imagebased}. Recent studies have explored complementary shape and appearance representations to improve robustness to modality variations \citep{li2025shapecentered}, and semantic alignment of local features to accommodate viewpoint changes \citep{zhang2026viewaware}. Video-based approaches have also investigated spatial--temporal feature learning to preserve fine-grained identity information across video sequences \citep{tao2026highfrequency}.
+
+In fish re-identification, natural visual markers such as spots, stripes, pigmentation patterns, lateral line patterns, and fin contours have been exploited as biometric cues for individual identification \citep{ziaei2025imagebased,bekkozhayeva2022image}. Although these methods demonstrated the feasibility of appearance-based identification, their reliability depends on the stability and visibility of the selected markings and may deteriorate under pose variation, occlusion, illumination changes, poor image quality, and temporal changes in appearance. Subsequent studies have combined handcrafted descriptors with conventional machine-learning methods to automate individual matching. Identity information has been extracted from dorsal-fin contours,
+keypoint descriptors, localized skin patterns, stripes, scales,
+opercular regions, and lateral-line features \citep{dalaCorte2016photo, cisar2021computer, bekkozhayeva2021automatic, bekkozhayeva2022image}. Although these approaches can perform well on small datasets acquired under controlled conditions, their dependence on manually selected features can reduce robustness when identity-relevant markings are obscured, deformed, or inconsistently visible. 
+
+To address these limitations, recent studies have increasingly adopted deep learning for individual re-identification, allowing models to learn identity-relevant visual features directly from images instead of relying on handcrafted descriptors. These approaches commonly employ biometric-recognition pipelines in which fish regions of interest are detected and encoded using convolutional neural networks or Transformer-based networks trained with classification or metric-learning objectives \citep{firn2022,lifrnet2022,fsnet2024}. Vision Transformer architectures have also been evaluated for individual fish classification \citep{puchalla2025zebrafish}. In related work, \citet{quan2026clipafir} introduced CLIP-AFIR for fine-grained fish re-identification, with additional evaluation of non-continuous recognition on 30 groupers observed at different stages. A recent study introduced FishFaceID as a deep-learning framework and multi-species benchmark for non-invasive individual identification in precision aquaculture \citep{zhang2025fishfaceid}. Other approaches combine global representations with fine-grained
+cues extracted from the head, body, tail, fins, or keypoint-defined
+anatomical regions \citep{coarsefine2023,zhao2025finegrained}. More recently, \citet{liang2026occlusion} integrated detection,
+tracking, and local--global feature fusion for occlusion-robust
+video-based fish identification. Combining these complementary cues can improve robustness to pose variation, occlusion, deformation, and changes in appearance.
+
+Although many existing studies have focused on short-term identification \citep{ziaei2025imagebased}, recent work has begun to address temporal robustness in fish re-identification. Aging Contrast (AgCo) used contrastive learning to learn seasonally invariant representations for masu salmon re-identification over seasons and years \citep{shi2024aging}. Focusing on long-term stability, FishMAE used masked-autoencoder pretraining for long-term fish re-identification and evaluated 30 pearl gentian groupers over nine acquisition sessions spanning more than five months \citep{wang2026fishmae}. \citet{sordalen2026melops} introduced Melops, a large-scale longitudinal dataset for wild fish re-identification spanning seven years.
+
+In longitudinal animal re-identification, \citet{bernotas2026longterm} investigated the use of historical identity representations to mitigate embedding drift in pigs. Rehearsal and knowledge distillation have also been investigated in lifelong person re-identification \citep{yu2023lifelong}. These developments motivate further investigation into learning identity representations that remain discriminative over extended temporal intervals and can be adapted as new observations become available. The present study explores these aspects in the context of longitudinal rainbow trout re-identification with limited reference images.
+
+
+\section{Materials and Methods}
+We formulate individual rainbow trout re-identification as a longitudinal \(1\!:\!N\) retrieval problem based on fine-grained flank pigmentation patterns. First, we propose FishEncoder to extract visual representations. For identity matching, each query embedding extracted by this encoder is compared to the embeddings obtained from earlier observations. We propose two strategies for training the encoder: per-session training (PST) and cross-session transfer (CST). In PST, FishEncoder is trained independently using data from  a single source session.  In contrast, CST incorporates newly labeled observations
+from subsequent sessions to adapt the model to growth-related
+changes in fish appearance. 
+
+\subsection{TroutReID-MorphoTrack dataset}
+\label{sec:dataset}
+
+\subsubsection{Dataset overview and longitudinal sampling}
+\label{sec:dataset_overview}
+
+The TroutReID-MorphoTrack dataset was established to investigate longitudinal rainbow trout re-identification across growth stages, alongside naturally occurring variations in recording conditions between sessions. The study population comprised 311 individual rainbow trout (\textit{Oncorhynchus mykiss}) monitored from the early fingerling stage to the late juvenile stage. During the experiment, the sex of the fish was not determined and was not included as an experimental factor. All individuals were recorded in each
+of the five sessions. Ten selected ROI image files were retained
+per individual per session, resulting in 3,110 files per
+session and 15,550 ROI file entries in total. Data acquisition was conducted in five sampling sessions over a
+period of 122 days. The sessions were conducted on days 139, 168, 198, 240, and 261 after fertilization, corresponding to inter-session intervals of 29, 30, 42, and 21 days, respectively. The experiment was designed to collect a dataset that incorporates selected sources of visual variability relevant to practical underwater monitoring while maintaining control over the ground-truth identity of each target fish. Short free-swimming video sequences were used rather than static or manually posed images, thereby capturing natural variation in swimming orientation, motion, illumination, skin reflections, and image quality.
+
+A key characteristic of TroutReID-MorphoTrack is the repeated observation of the same individuals across multiple developmental stages. Therefore, it enables the evaluation of models under progressive temporal gaps, including scenarios in which reference images collected during an earlier sampling session are used to identify the same fish after several weeks or months of growth. The longitudinal sampling captured substantial biological changes as the fish developed. The mean body weight of the sampled fish increased from
+\(16.01 \pm 4.00\)~g to \(173.71 \pm 50.33\)~g over the
+study period, as summarized in Table~\ref{tab:trout_weight_profiles}. This increase was accompanied by changes in body size and shape, pigmentation contrast of spot patterns, and the visibility of juvenile parr marks. In addition to these biological changes, differences in
+illumination, reflections, suspended particles, color balance,
+swimming pose, and motion blur contributed to session-dependent
+variation in image appearance. Descriptive statistics of
+brightness, contrast, color saturation, Laplacian variance,
+and stored ROI dimensions across recording sessions are
+provided in Supplementary Section~S13. Consequently, TroutReID-MorphoTrack provides a challenging dataset for evaluating whether an identification model can maintain identity discrimination under natural within-session variation and substantial longitudinal changes in appearance. The longitudinal appearance changes of a representative individual across the five sampling sessions are illustrated in Figure~\ref{fig:trout_longitudinal_domain_shift}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Chronological body-weight profiles associated with
+the five recording sessions of the TroutReID-MorphoTrack dataset.
+Body-weight measurements were obtained from subsamples of the
+study population, averaging approximately 13 fish per measurement
+occasion. Measurements associated with Sessions 3 and 4 were
+obtained 2 and 14 days before the corresponding video recordings,
+respectively.}
+\label{tab:trout_weight_profiles}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}X
+ccccc
+@{}
+}
+\toprule
+\textbf{Metric} &
+\textbf{Session 1} &
+\textbf{Session 2} &
+\textbf{Session 3} &
+\textbf{Session 4} &
+\textbf{Session 5} \\
+\midrule
+Timeline &
+Day 139 & Day 168 & Day 198 & Day 240 & Day 261 \\
+Mean weight (g) &
+$16.01$ & $76.87$ & $82.49$ & $105.72$ & $173.71$ \\
+Standard deviation (g) &
+$4.00$ & $17.60$ & $19.18$ & $32.42$ & $50.33$ \\
+\bottomrule
+\end{tabularx}
+
+\end{table}
+
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=0.48\textheight,
+        keepaspectratio
+    ]{fig_identity.png}
+\caption{
+Appearance variation of a sample
+\textit{Oncorhynchus mykiss} individual over five sampling sessions
+spanning 122 days: (a) Day 139, (b) Day 168, (c) Day 198,
+(d) Day 240, and (e) Day 261 post-fertilization. The images illustrate
+longitudinal variation associated with biological growth and
+session-dependent acquisition conditions.
+}
+    \label{fig:trout_longitudinal_domain_shift}
+\end{figure}
+
+\subsubsection{Video acquisition setup}
+\label{sec:video_acquisition}
+The raw data recordings were acquired in a transparent aquarium with dimensions of $60 \times 30 \times 30$~cm (length, width, and height, respectively). The aquarium was divided into front and rear compartments by a transparent divider. This divider was positioned approximately 20~cm from the wall facing the camera, forming a front compartment for the recording of the target fish. Before each recording, the identity of the target fish was verified using its assigned passive integrated transponder (PIT) tag and a tag reader. The tag information was used solely to establish the ground-truth identity and evaluate the vision-based identification model. This setup ensured that the identity of the recorded fish could be confirmed using its PIT tag. Other fish remained visible in the rear compartment but were physically separated from the target fish by the transparent partition, providing realistic background variation. Videos were recorded using an externally positioned See3CAM\_CU27 RGB camera
+(e-con Systems; \citealp{econsystemssee3camcu27}) equipped with a Sony STARVIS IMX462 CMOS image sensor. The camera provided nominal horizontal, vertical, and diagonal fields of view of $102.69^\circ$, $51.9^\circ$, and $121.35^\circ$, respectively. The camera was mounted on a tripod, with the center of the camera lens positioned at an approximate height of 20~cm above the aquarium base. The optical axis of the camera was oriented approximately perpendicular to the front aquarium wall, providing a lateral view of the target fish. When the fish occupied the main recording region, the lateral position was approximately 15~cm from the camera. The videos were recorded at a spatial resolution of $1280 \times 720$ pixels and a frame rate of 80 frames per second. The lens focus was manually adjusted to the midpoint of the front recording compartment and was kept fixed during video recordings. The aquarium was illuminated by a 20-W LED light with a color temperature of approximately 5500 K.  The recordings were not performed under strictly controlled conditions, allowing natural variations in reflections, illumination, and image sharpness that may occur in practical aquaculture settings. Each recording contained between 20 and 120 seconds of a free-swimming sequence of the target fish. Recording at 80 frames per second provided dense temporal sampling and increased the likelihood of obtaining frames with limited motion blur. Because the pigmentation patterns visible on the opposite sides of the same fish are not identical, identification was restricted to the left lateral side.  This restriction reduced viewpoint ambiguity and ensured that anatomically corresponding pigmentation regions were compared between sessions.
+
+
+\subsubsection{Frame selection, region-of-interest extraction, and dataset organization}
+
+The raw videos were processed using a multi-stage pipeline for frame selection, region of interest (ROI) localization, quality control, and dataset organization. During dataset construction, candidate frames were manually
+selected at different positions along the swimming trajectory
+where the pigmentation pattern of the target fish's left
+lateral side was clearly visible. Frame selection was guided
+by visibility rather than fixed temporal intervals.
+For recordings with limited visibility of the selected
+lateral side, some visual similarity between the selected
+frames was unavoidable. The target fish in the front
+compartment was manually cropped from each selected frame
+before ROI localization.
+
+To facilitate dataset preparation, 500 manually cropped
+fish images were obtained from a separate group of rainbow
+trout recorded under the same acquisition conditions.
+None of these individuals were included in the
+re-identification dataset. The images were annotated
+with oriented bounding boxes to train a YOLOv8s-OBB
+detector \citep{jocher2023yolov8} for anatomical ROI
+localization without individual identity-label supervision.
+The annotated dataset was randomly partitioned at the
+fish identity level into training (85\%) and validation
+(15\%) subsets.
+
+The trained detector achieved a validation precision
+of 99.9\%, recall of 100.0\%, and
+$\mathrm{mAP}@50$ and $\mathrm{mAP}@50$--$95$ values
+of 99.5\% and 97.6\%, respectively.
+
+The detector was applied to the manually cropped
+target-fish images, as illustrated in
+Figure~\ref{fig:roi_extraction_pipeline}.
+Predictions were accepted only when exactly one ROI
+was detected using a confidence threshold of 0.85.
+Of the 15,550 processed images, 71 (0.46\%) did not
+satisfy these criteria and required manual ROI extraction.
+Both automatically and manually extracted ROIs were
+included in the final re-identification dataset.
+Additional detector specifications are provided in
+Supplementary Section~S13. The extracted ROIs were screened for image sharpness, visibility of the selected lateral side, and the absence of severe occlusion. Ten representative ROIs were retained for each fish represented in each sampling session.  The ten retained ROIs were randomly allocated to
+the pool and support subsets, with five images in each subset. The first subset was used for model training or construction of the reference representation, whereas the second was used for validation, support, or query evaluation, depending on the experimental protocol. The use of these subsets in the per-session training and cross-session transfer protocols is described in Section~\ref{sec:evaluation_protocol}. 
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=0.58\linewidth,
+        height=0.62\textheight,
+        keepaspectratio
+    ]{figure_roi_figure_vertical.png}
+    \caption{
+    Example of dorsal ROI extraction using the YOLOv8 oriented bounding box (OBB) detector. (a) Original frame showing the detected post-cephalic dorsal
+    pigmentation region, and (b) the corresponding cropped ROI used as input to
+    FishEncoder for individual re-identification. 
+    }
+    \label{fig:roi_extraction_pipeline}
+\end{figure}
+
+
+\subsection{FishEncoder for fine-grained rainbow trout re-identification}
+\label{sec:fishencoder}
+
+Dark flank spot patterns provide identity-discriminative visual information for salmonids and have been used for individual image-based re-identification studies \citep{cisar2021computer,colihueque2025trout}. To exploit this visual information, FishEncoder is designed to extract identity-discriminative features from the predefined ROI and encode them into a  retrieval descriptor.  The proposed encoder uses ConvNeXt-Small as its convolutional backbone because its hierarchical, multi-stage architecture enables feature extraction at progressively lower spatial resolutions with increasing channel widths {\mbox{\citep{liu2022convnet}}}.  To balance computational cost with the preservation of
+fine-grained visual patterns in the flank region, the
+stride-8 (S8) feature map is selected for retrieval
+descriptor extraction, retaining 192 channels at a
+spatial resolution of $16\times16$ for
+$128\times128$ input images. The resulting S8 representation is projected from 192 to 512 channels using
+a bias-free $1\times1$ convolution, followed by trainable
+GeM pooling \mbox{\citep{radenovic2019gem}}
+to aggregate spatial features into a 512-dimensional vector.
+Unlike standard GeM pooling, the adopted implementation uses
+channel-wise learnable exponents with an initial warm-up schedule described in
+Section\mbox{~\ref{sec:evaluation_protocol}}. Finally, the pooled representation is passed through
+a batch normalization neck (BNNeck)
+\mbox{\citep{luo2020bnneck}}, followed by $\ell_2$
+normalization to obtain the final retrieval descriptor, where $\mathbf{f}$ denotes the GeM-pooled feature vector. Equation ~\ref{eq:fishencoder_embedding} defines the embedding descriptor.
+
+\begin{equation}
+\mathbf{z}
+=
+\frac{\operatorname{BN}(\mathbf{f})}
+{\lVert\operatorname{BN}(\mathbf{f})\rVert_2},
+\qquad \mathbf{z}\in\mathbb{R}^{512},
+\label{eq:fishencoder_embedding}
+\end{equation}
+
+This normalized embedding is used for gallery--query
+matching and for teacher–student embedding distillation during cross-session transfer (CST), as detailed in Section~\ref{sec:cst}. To reduce sensitivity to session-dependent variations in illumination and color characteristics, a MixStyle regularization layer \mbox{\citep{zhou2024mixstyle}} is added to the S8 feature map during training. Mixing feature statistics between samples encourages the model to be less sensitive to variations in the apparent color and contrast of skin pigmentation patterns. The proposed FishEncoder architecture is illustrated in Figure~\ref{fig:fishencoder_architecture}. 
+The detailed FishEncoder configuration is provided in Supplementary Section~S1.1 (Table~S1). The contribution of architectural components was assessed
+through matched comparisons under forward temporal validation,
+with detailed results in Supplementary Section~S1.2 (Table~S2).
+The common encoder was selected by mean validation $\mathrm{mAP}@5$
+over the ten forward session pairs, separately from
+within-session checkpoint selection. Qualitative feature-attribution visualizations using guided backpropagation and Grad-CAM are provided in Supplementary Section~S1.3 (Figure~S1).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[
+    width=\linewidth,
+    keepaspectratio
+]{encoder.png}
+\caption{Overview of the proposed FishEncoder architecture
+for individual rainbow trout re-identification.}
+\label{fig:fishencoder_architecture}
+\end{figure}
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+\subsection{Training and evaluation protocol}
+\label{sec:evaluation_protocol}
+
+In this work, FishEncoder was trained and evaluated using two different strategies: per-session training (PST) and cross-session transfer (CST). In PST, a separate model was initialized with ImageNet pretrained weights and trained independently on each source session to evaluate temporal generalization. In contrast, CST incorporated newly available sessions through cumulative replay and teacher-guided embedding distillation to improve the model's generalization over longer gaps. For each identity, ten images from each sampling session were randomly divided into two five-image subsets referred to as the \emph{pool} and \emph{support} sets. Fivefold cross-validation was performed at the identity level, with three folds assigned to training, one to validation, and one to testing. All observations of each fish remained within the same identity fold across sessions. Fold assignments were fixed across PST and CST, while fold roles were rotated across the five cross-validation runs. For training, PST used both pool and support images from the source session, but CST used current-session pool images in addition to replay exemplars from previous sessions. This protocol prevents overlap between FishEncoder training and final evaluation query identities, and chronological session ordering prevents temporal leakage during model updates and checkpoint selection. Specifically, future-session observations were not used
+for FishEncoder training, early stopping, or checkpoint
+selection. These restrictions apply to the re-identification
+models. Anatomical ROI localization was performed
+using a fixed detector trained and validated on a
+separate group of fish, with no identity overlap
+with the re-identification dataset.
+
+To encourage FishEncoder to learn identity-discriminative visual features, we used a prototypical triplet loss \citep{doras2020prototypical}. For each mini-batch, let \(z_j\)
+denote the normalized embedding of image \(j\), with identity
+label \(y_j\). For each identity \(k\), the set
+\(\mathcal{I}_k=\{j\mid y_j=k\}\) contains the indices of its
+samples in the mini-batch. The corresponding identity prototype
+\(c_k\) is computed as the mean of these embeddings, formulated
+in Eq.~\eqref{eq:prototype_construction}.
+
+\begin{equation}
+c_k =
+\frac{1}{|\mathcal{I}_k|}
+\sum_{j\in\mathcal{I}_k} z_j,
+\label{eq:prototype_construction}
+\end{equation}
+
+For each anchor, its own identity prototype (including
+the anchor itself) serves as the
+positive reference, while the nearest prototype of another
+identity is selected as the negative. The loss is then computed using Euclidean distance between
+normalized embeddings and normalized prototypes, with
+margin \(m\), as defined in
+Eq.~\eqref{eq:prototypical_triplet}.
+
+\begin{equation}
+\mathcal{L}_{\mathrm{PT}}
+=
+\frac{1}{B}
+\sum_{i=1}^{B}
+\left[
+d\left(z_i,c_{y_i}\right)
+-
+\min_{k\neq y_i} d\left(z_i,c_k\right)
++
+m
+\right]_{+},
+\label{eq:prototypical_triplet}
+\end{equation}
+
+In this equation, \(B\) is the number of anchors,
+\(d(z,c)\) denotes the Euclidean distance between
+the normalized embedding \(z\) and the
+$\ell_2$-normalized prototype \(c\),
+and \([a]_{+}\) retains positive values of \(a\)
+and sets negative values to zero. The margin was set to \(m=1\).
+As a result, this objective function promotes compact
+clusters of identities and clear separation between them.
+
+The model was optimized using AdamW with cosine learning-rate annealing and
+a linear warm-up phase. The effective GeM exponent was linearly increased from 1 to 4 over the first
+50 epochs. Mini-batches were constructed using class-balanced
+\(P\times K\) sampling, with \(P=32\) identities and \(K=2\) images per
+identity.
+
+Model validation assessed within-session retrieval
+performance using mean average precision ($\mathrm{mAP}@R$)
+as the primary criterion for checkpoint selection. Since each query has five relevant gallery images, $R=5$, and $\mathrm{mAP}@R$ is equivalent to $\mathrm{mAP}@5$ in the present evaluation.
+When retrieval scores were within the specified tolerance,
+a lower alignment--uniformity score
+\citep{wang2020alignment} was preferred, with RankMe
+\citep{garrido2023rankme} considered as a further tie-breaker.
+The detailed training and validation specifications are
+provided in Supplementary Section~S7 (Table~S7). In addition,
+checkpoint-selection statistics and sensitivity analyses
+are reported in Supplementary Sections~S2 and S11.
+
+Configuration assessment for FishEncoder and CST was
+conducted separately from checkpoint selection using
+cross-session observations of validation identities.
+The encoder was selected based on mean temporal validation
+$\mathrm{mAP}@5$ (Supplementary Section~S1.2), while the
+adopted CST formulation was supported by its temporal
+validation performance and methodological design
+(Supplementary Section~S8).
+
+The selected models were subsequently
+used for temporal performance evaluations reported
+in Section~\ref{sec:results}. For forward evaluation, images from held-out
+test identities in subsequent sessions were matched
+against the full 311-identity gallery from the latest
+labeled source or adaptation session, including training
+and validation identities as additional distractors.
+Image Rank-1 measures single-image identification accuracy
+by matching individual query images against individual
+gallery images. The $\mathrm{mAP}@5$ metric assesses the
+ranking quality of the five relevant gallery images within
+the top five retrieval results. Score-fused Rank-1
+(five frames) combines five manually selected, temporally
+separated query frames from the same video clip by averaging
+their cosine-similarity scores against normalized gallery
+identity centroids \citep{bestrowden2013videotoface}.
+Detailed formulations and comparisons separating query
+fusion from gallery aggregation are provided in
+Supplementary Sections~S7 and S10, respectively.
+
+The main comparisons were repeated using three training
+seeds (42, 123, and 2026). For each metric, seed results
+were first averaged within each fold and session pair,
+followed by averaging the pairs within each temporal
+horizon. The secondary horizon-balanced summary gives
+equal weight to each horizon within a fold.
+The reported mean and sample standard deviation were
+calculated across the five fold-level values.
+Nominal paired 95\% confidence intervals were calculated
+from fold-level differences using Student's $t$ distribution
+with four degrees of freedom. Given the overlapping training
+folds and shared recording sessions, these intervals were
+interpreted descriptively.
+
+\subsection{Per-Session Training (PST)}
+
+Per-Session Training was established as a static baseline to assess how a model trained on a single sampling session generalizes to later sessions. For each sampling session \(S_t\), FishEncoder was initialized from the same ImageNet pretrained weights and independently trained using images of the training folds. After training, the best checkpoint was used to assess re-identification performance over increasing temporal gaps associated with growth-related appearance drift, providing a reference for evaluating the benefits of cross-session adaptation. The longitudinal PST results, including the
+statistical association between retrieval performance and temporal gap duration, are presented in Section~\ref{sec:pst_res}. In addition, representative PST learning curves are provided in Supplementary Section~S2 (Figure~S2).
+
+\subsection{Cross-Session Transfer (CST)}
+\label{sec:cst}
+Models trained on a single sampling session may become less
+reliable over time due to growth-related changes in individual
+appearance and variations in recording conditions between
+sessions. To address this limitation, Cross-Session Transfer
+(CST) was proposed to improve temporal generalization by
+leveraging new labelled observations from subsequent
+sessions and previously learned identity-discriminative
+representations. To achieve this, CST used a teacher--student
+adaptation framework with cumulative replay memory,
+as illustrated in Figure~\ref{fig:cst_workflow}.
+At each transition \(S_t \rightarrow S_{t+1}\), a new student
+was initialized from the same ImageNet-pretrained ConvNeXt
+backbone, while the previously selected model served as a
+frozen teacher. For the first transition, the teacher was
+the selected PST checkpoint trained using both pool and
+support images of the training identities from \(S_1\);
+for subsequent transitions, it was the selected CST
+checkpoint from the preceding adaptation step.
+
+The student was trained using five pool images per training
+identity from the newly available session \(S_{t+1}\),
+together with cumulative replay exemplars from earlier
+sessions. Replay memory was initially seeded with four pool
+images per training identity from \(S_1\). After each
+adaptation step, four pool images per training identity
+from \(S_{t+1}\) were added to the memory for subsequent
+transitions. Replay exemplars were selected deterministically
+according to their sorted file paths and retained their
+original PIT-verified identity labels. Retaining four of
+the five pool images preserves most historical pool
+observations while limiting replay memory size.
+Consequently, the number of training images per identity
+increased from 9 to 13 and 17 across the three adaptation
+steps. Thus, information from previous sessions was
+transferred through cumulative replay and teacher-guided
+embedding distillation rather than direct inheritance
+of the preceding model's parameters.
+
+\begin{figure*}[!htbp]
+\centering
+\includegraphics[
+    width=\textwidth,
+    keepaspectratio
+]{CST_flow.png}
+\caption{Overview of the proposed cross-session transfer
+(CST) strategy for adapting FishEncoder to growth- and
+session-related changes in fish appearance.
+The initial teacher was trained using both pool and support
+images of the training identities from $S_1$.
+Embedding distillation is restricted to historical replay
+images, whereas the task loss uses both current-session
+and replay images.}
+\label{fig:cst_workflow}
+\end{figure*}
+
+The frozen teacher guided the student through embedding
+distillation, constraining changes in the learned retrieval
+representation during adaptation. Both encoders processed
+the same augmented adaptation minibatch \(\mathcal{B}_t\),
+but the distillation loss was applied only to its historical
+replay subset \(\mathcal{R}_t\subseteq\mathcal{B}_t\).
+For each replay image \(x\in\mathcal{R}_t\), the teacher and
+student produced \(\ell_2\)-normalized embeddings
+\(z_{\mathrm{old}}(x)\) and \(z_{\mathrm{new}}(x)\),
+respectively. For minibatches containing replay images, the embedding
+distillation loss was defined in
+Equation~\ref{eq:cst_embedding_distillation}. When the minibatch contains no replay images,
+$\mathcal{L}_{\mathrm{emb}}^{(t)}$ is set to zero.
+
+\begin{equation}
+\label{eq:cst_embedding_distillation}
+\mathcal{L}_{\mathrm{emb}}^{(t)}
+=
+1-
+\frac{1}{|\mathcal{R}_t|}
+\sum_{x\in\mathcal{R}_t}
+\cos
+\left(
+z_{\mathrm{old}}(x),
+z_{\mathrm{new}}(x)
+\right).
+\end{equation}
+
+When the minibatch contains no replay images,
+$\mathcal{L}_{\mathrm{emb}}^{(t)}$ is set to zero.
+
+Accordingly, the student model was optimized using a
+combined prototypical triplet and embedding distillation
+loss, as formulated in Equation~\ref{eq:cst_objective}.
+
+\begin{equation}
+\label{eq:cst_objective}
+\mathcal{L}^{(t)}(e) =
+\mathcal{L}_{\mathrm{PT}}^{(t)}
++
+\lambda_{\mathrm{emb}}(e)
+\mathcal{L}_{\mathrm{emb}}^{(t)},
+\end{equation}
+
+The prototypical triplet term
+$\mathcal{L}_{\mathrm{PT}}^{(t)}$ promotes identity
+discrimination by pulling samples toward their corresponding
+prototypes and separating them from other identities,
+whereas the embedding distillation term
+$\mathcal{L}_{\mathrm{emb}}^{(t)}$ limits deviations between
+teacher and student embeddings. The prototypical triplet
+loss was applied to the complete adaptation minibatch,
+while training images from the current session did not directly contribute 
+to the embedding distillation term.
+
+For all adaptation steps, the prototypical triplet loss
+weight was fixed at 1, while the embedding distillation
+weight $\lambda_{\mathrm{emb}}$ was set to 0.06 for the
+first ten epochs and then linearly decreased to zero
+at epoch 50, remaining zero thereafter. This schedule was designed to facilitate the transfer of previously learned representations during early adaptation
+while allowing greater flexibility in learning from
+current and replayed observations.
+
+To assess the contribution of the main CST mechanisms
+to forward generalization, an initial exploratory
+six-configuration ablation study was conducted to compare
+student initialization strategies and the effects of
+cumulative replay and teacher-guided embedding
+distillation. Detailed results are reported in
+Supplementary Section~S3 (Table~S3).
+Based on further temporal validation and the aim of
+restricting direct teacher guidance to historical
+observations, replay-restricted distillation was adopted
+as the CST formulation reported in this study
+(Supplementary Section~S8, Table~S8).
+
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Evaluation overview}
+
+To evaluate longitudinal fish re-identification performance
+across growth stages, we quantified temporal degradation
+under PST and evaluated forward generalization under CST,
+following the identity-disjoint five-fold protocol described
+in Section~\ref{sec:evaluation_protocol}, with queries from
+held-out test identities compared against the reference
+gallery of all 311 individuals, including identities from
+the training and validation folds as additional distractors.
+Performance was evaluated using Image Rank-1 accuracy,
+score-fused Rank-1 accuracy, and mean average precision
+at rank five ($\mathrm{mAP}@5$).
+For comparison with an established re-identification
+approach, we also evaluated the ResNet-50 baseline of
+\citet{luo2020bnneck} and three controlled variants
+under the same evaluation protocol.
+
+\subsection{Temporal degradation under per-session training (PST)}
+\label{sec:pst_res}
+
+To assess temporal generalization in fish re-identification,
+we evaluated FishEncoder models trained independently on
+each source session by matching individuals at increasing
+temporal gaps. The encoder configuration used in these
+evaluations was selected based on temporal validation
+performance (Supplementary Section~S1.2, Table~S2).
+Among the evaluated architectural modifications, replacing GAP
+with GeM increased mean $\mathrm{mAP}@5$ from 52.10\%
+to 82.12\%, with the final configuration achieving 86.08\%. Table~\ref{tab:cross_session_full_gallery} reports the
+performance of the baseline models across the ten forward
+source--test pairs.
+
+\begin{table}[!htbp]
+\centering
+\caption{Cross-session re-identification performance under
+PST. Each evaluation uses the full gallery of 311 identities
+(1,555 reference images), with 63 test fish in fold 1 and
+62 in each of folds 2--5. Each fish contributes five query
+images. Results are reported as mean $\pm$ standard deviation
+across five fold-level means, obtained by averaging the three
+random seeds within each fold.}
+\label{tab:cross_session_full_gallery}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}p{1.65cm}
+>{\centering\arraybackslash}p{1.70cm}
+>{\centering\arraybackslash}p{1.20cm}
+>{\centering\arraybackslash}X
+>{\centering\arraybackslash}X
+>{\centering\arraybackslash}X
+@{}
+}
+\toprule
+
+\shortstack{\textbf{Temporal}\\\textbf{gap}} &
+\shortstack{\textbf{Train--test}\\\textbf{pair}} &
+\shortstack{\textbf{Interval}\\\textbf{(days)}} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{\(\mathrm{mAP}@5\)}\\\textbf{(\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+
+\midrule
+
+\multirow{4}{*}{\textbf{1 session}}
+& S1 $\rightarrow$ S2 & 29
+& $97.66 \pm 1.05$
+& $94.59 \pm 0.86$
+& $98.92 \pm 1.01$ \\
+
+& S2 $\rightarrow$ S3 & 30
+& $99.33 \pm 0.56$
+& $97.20 \pm 1.27$
+& $99.68 \pm 0.48$ \\
+
+& S3 $\rightarrow$ S4 & 42
+& $98.39 \pm 0.62$
+& $95.71 \pm 1.06$
+& $99.36 \pm 0.23$ \\
+
+& S4 $\rightarrow$ S5 & 21
+& $99.66 \pm 0.38$
+& $99.18 \pm 0.39$
+& $99.89 \pm 0.24$ \\
+
+\midrule
+
+\multirow{3}{*}{\textbf{2 sessions}}
+& S1 $\rightarrow$ S3 & 59
+& $96.21 \pm 1.02$
+& $91.75 \pm 1.29$
+& $97.75 \pm 1.96$ \\
+
+& S2 $\rightarrow$ S4 & 72
+& $87.04 \pm 3.32$
+& $79.46 \pm 4.27$
+& $89.80 \pm 3.47$ \\
+
+& S3 $\rightarrow$ S5 & 63
+& $92.95 \pm 1.32$
+& $87.43 \pm 2.07$
+& $95.40 \pm 1.48$ \\
+
+\midrule
+
+\multirow{2}{*}{\textbf{3 sessions}}
+& S1 $\rightarrow$ S4 & 101
+& $66.40 \pm 3.64$
+& $56.64 \pm 2.70$
+& $71.35 \pm 6.11$ \\
+
+& S2 $\rightarrow$ S5 & 93
+& $74.32 \pm 5.02$
+& $65.00 \pm 6.03$
+& $77.15 \pm 5.39$ \\
+
+\midrule
+
+\textbf{4 sessions}
+& S1 $\rightarrow$ S5 & 122
+& $52.07 \pm 3.45$
+& $42.72 \pm 2.77$
+& $55.83 \pm 3.48$ \\
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The results showed that performance remained high over
+a one-session temporal gap, with an average interval
+of 30.5 days (range: 21--42 days). Across the four
+consecutive-session comparisons, FishEncoder achieved
+a mean Image Rank-1 accuracy of $98.76\%$,
+$\mathrm{mAP}@5$ of $96.67\%$, and score-fused Rank-1
+accuracy of $99.46\%$. As the temporal gap increased,
+mean $\mathrm{mAP}@5$ declined to $86.22\%$, $60.82\%$,
+and $42.72\%$ at gaps of two, three, and four sessions,
+respectively. A similar pattern was observed for Image
+Rank-1 and score-fused Rank-1, which decreased to
+$52.07\%$ and $55.83\%$, respectively, at the longest
+interval of 122 days.
+
+Detailed statistical results are provided in Supplementary
+Section~S4 (Table~S4). The analysis showed a strong negative
+association between elapsed time and all three evaluation
+metrics (Spearman $\rho=-0.964$).
+The steepest decline was observed for $\mathrm{mAP}@5$,
+with a Theil--Sen slope of $-16.73$ percentage points
+per 30 days.
+Because multiple source--test comparisons shared sampling
+sessions, these associations were interpreted as descriptive
+temporal patterns rather than independent-sample inferential
+evidence.
+These findings indicate that representations learned from a
+single sampling session become progressively less reliable
+for identity matching over longer temporal intervals,
+during which both fish appearance and recording-session
+conditions change.
+
+
+\subsection{Cross-session transfer improves forward generalization}
+\label{sec:cst_forward}
+
+The results of PST showed that re-identification performance
+became less reliable as the interval between reference
+and query observations increased.
+To evaluate forward generalization under CST, we assessed
+the retrieval performance of models adapted using freshly
+initialized students, cumulative replay, and replay-restricted
+embedding distillation. Table~\ref{tab:cst_forward} summarizes the results across
+six forward evaluations, with temporal intervals measured
+from the latest labelled session, which also provided
+the reference gallery.
+
+\begin{table}[!htbp]
+\centering
+\caption{Forward re-identification performance of the proposed
+CST configuration. Each adaptation step incorporates cumulative
+replay from earlier sessions beginning at $S_1$. All evaluations
+use the full gallery of 311 identities, with 63 test fish in
+fold 1 and 62 in folds 2--5, and five query images per fish.
+Results are mean $\pm$ standard deviation across the five
+fold-level means after averaging three random seeds. The
+horizon-specific comparison and horizon-balanced summary
+are reported in Table~\ref{tab:pst_vs_cst_pairmatched}.}
+\label{tab:cst_forward}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\centering\arraybackslash}p{2.5cm}
+>{\centering\arraybackslash}p{1.3cm}
+>{\centering\arraybackslash}X
+>{\centering\arraybackslash}X
+>{\centering\arraybackslash}X
+@{}
+}
+\toprule
+
+\shortstack{\textbf{Latest labelled}\\
+\textbf{-- test session}} &
+\shortstack{\textbf{Interval}\\\textbf{(days)}} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{\(\mathrm{mAP}@5\)}\\\textbf{(\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+
+\midrule
+
+$S_2 \rightarrow S_3$ & 30
+& $99.81 \pm 0.09$
+& $98.58 \pm 0.80$
+& $100.00 \pm 0.00$ \\
+
+$S_3 \rightarrow S_4$ & 42
+& $98.99 \pm 0.31$
+& $97.97 \pm 0.62$
+& $99.78 \pm 0.29$ \\
+
+$S_4 \rightarrow S_5$ & 21
+& $99.74 \pm 0.31$
+& $99.59 \pm 0.54$
+& $99.89 \pm 0.24$ \\
+
+\midrule
+
+$S_2 \rightarrow S_4$ & 72
+& $92.76 \pm 2.54$
+& $87.06 \pm 3.10$
+& $95.06 \pm 2.39$ \\
+
+$S_3 \rightarrow S_5$ & 63
+& $95.47 \pm 1.27$
+& $93.10 \pm 1.03$
+& $97.00 \pm 1.35$ \\
+
+\midrule
+
+$S_2 \rightarrow S_5$ & 93
+& $83.24 \pm 3.21$
+& $74.74 \pm 3.89$
+& $86.59 \pm 3.65$ \\
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Despite cross-session adaptation, retrieval performance
+still declined as the temporal gap between the latest
+labelled session and future evaluation increased.
+Mean $\mathrm{mAP}@5$ decreased from 98.71\% for
+one-session gaps to 90.08\% for two-session gaps and
+74.74\% for the three-session gap.
+Image Rank-1 accuracy decreased from 99.74\% at
+21 days to 83.24\% at 93 days, with score-fused
+Rank-1 accuracy reaching 86.59\% at the latter interval.
+These results suggest that incorporating newly labelled
+observations through CST helps mitigate temporal
+degradation but does not fully prevent the decline in
+re-identification performance over longer intervals.
+
+
+
+\subsection{Pair-matched comparison between PST and CST}
+\label{sec:pst_cst_pairmatched}
+
+To evaluate the benefit of cross-session adaptation, PST
+and CST were compared across six pair-matched forward
+evaluations. In each comparison, the PST model was trained
+using ten pool and support images per training identity
+from the latest labelled session, while the CST model
+was adapted to the same session using five current-session
+pool images and four labelled replay images per training
+identity from each earlier session.
+Both models were evaluated using the same reference
+gallery and future test observations.
+
+To distinguish the contribution of the adaptation strategy
+from that of historical training data, we additionally
+evaluated fresh training using only the current-session
+pool images, joint training using all pool and support
+images from sessions available up to each adaptation step,
+and cumulative replay without embedding distillation.
+These controls followed the CST optimization schedule
+(Supplementary Table~S7), with the replay-only control
+and CST differing only in the use of embedding
+distillation.
+
+\begin{table}[!htbp]
+\centering
+\caption{Pair-matched comparison of PST, additional training
+controls, and the proposed CST configuration. Panel A reports
+mean $\pm$ standard deviation across the five fold-level means,
+after averaging three seeds and pairs within each horizon and
+then giving the three horizons equal weight. Panel B reports horizon-specific performance
+and paired differences between PST and CST. All comparisons use
+the 311-identity gallery and 63 or 62 test fish per fold, with
+five query images per fish. Confidence intervals are nominal
+fold-paired 95\% intervals. Detailed fold-level results and paired
+comparisons are provided in Supplementary Section~S9.}
+\label{tab:pst_vs_cst_pairmatched}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+
+\noindent\textbf{A. Horizon-balanced matched performance}
+
+\smallskip
+
+\begin{tabularx}{\linewidth}{
+@{}
+>{\raggedright\arraybackslash}X
+ccc
+@{}
+}
+\toprule
+
+\textbf{Configuration} &
+\shortstack{\textbf{Image}\\\textbf{Rank-1 (\%)}} &
+\shortstack{\textbf{\(\mathrm{mAP}@5\)}\\\textbf{(\%)}} &
+\shortstack{\textbf{Score-fused}\\\textbf{Rank-1 (\%)}} \\
+
+\midrule
+
+PST
+& $87.81 \pm 2.37$
+& $81.94 \pm 2.81$
+& $89.80 \pm 2.37$ \\
+
+Fresh new-session-only
+& $86.69 \pm 3.30$
+& $79.69 \pm 3.16$
+& $89.55 \pm 2.72$ \\
+
+Joint training
+& $91.05 \pm 3.08$
+& $86.08 \pm 3.72$
+& $93.11 \pm 2.63$ \\
+
+Fresh + replay
+& $91.90 \pm 1.85$
+& $87.54 \pm 2.38$
+& $93.82 \pm 1.48$ \\
+
+Proposed CST
+& $92.29 \pm 1.51$
+& $87.84 \pm 1.91$
+& $94.17 \pm 1.65$ \\
+
+\bottomrule
+\end{tabularx}
+
+\medskip
+
+\noindent\textbf{B. Horizon-specific $\mathrm{mAP}@5$
+performance and gains over PST}
+
+\smallskip
+
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+
+\begin{tabularx}{\linewidth}{
+@{}
+l
+ccc
+>{\centering\arraybackslash}X
+r
+@{}
+}
+\toprule
+
+\shortstack{\textbf{Horizon}\\\textbf{(days)}} &
+\textbf{PST (\%)} &
+\textbf{Replay (\%)} &
+\textbf{CST (\%)} &
+\shortstack{\textbf{$\Delta$ (pp)}\\\textbf{[95\% CI]}} &
+\shortstack{\textbf{Deficit}\\\textbf{reduction (\%)}} \\
+
+\midrule
+
+1 (21--42)
+& $97.36 \pm 0.68$
+& $98.77 \pm 0.54$
+& $98.71 \pm 0.43$
+& $+1.35$ [0.61, 2.09]
+& 51.22 \\
+
+2 (63--72)
+& $83.45 \pm 1.97$
+& $89.91 \pm 2.25$
+& $90.08 \pm 1.79$
+& $+6.63$ [4.89, 8.37]
+& 40.05 \\
+
+3 (93)
+& $65.00 \pm 6.03$
+& $73.94 \pm 5.01$
+& $74.74 \pm 3.89$
+& $+9.74$ [5.00, 14.48]
+& 27.83 \\
+
+\bottomrule
+\end{tabularx}
+
+\vspace{1mm}
+
+\begin{minipage}{\linewidth}
+\footnotesize
+\textit{Notes.}
+The one-, two-, and three-session horizons comprise three,
+two, and one matched forward session pairs, respectively.
+Relative deficit reduction expresses the CST gain as a
+percentage of the remaining PST deficit from 100\%
+$\mathrm{mAP}@5$.
+Equal-pair summaries are provided in Supplementary
+Section~S9.
+\end{minipage}
+\end{table}
+
+As shown in Table~\ref{tab:pst_vs_cst_pairmatched},
+CST achieved higher mean $\mathrm{mAP}@5$ than PST
+in all six matched forward evaluations. Larger absolute retrieval gains were observed at longer
+reference--query intervals. The mean $\mathrm{mAP}@5$ gains for one-, two-, and
+three-session gaps were $1.35\pm0.60$, $6.63\pm1.40$,
+and $9.74\pm3.82$ percentage points, respectively,
+with all five folds favouring CST at each horizon.
+However, the corresponding relative reductions in the
+remaining retrieval deficit decreased from 51.22\% to
+40.05\% and 27.83\%.
+This pattern does not establish that adaptation becomes
+intrinsically more effective over longer intervals.
+
+The horizon-balanced $\mathrm{mAP}@5$ increased from
+81.94\% under PST to 87.84\% under CST, corresponding
+to a paired gain of $5.91\pm1.78$ percentage points
+(nominal 95\% CI: [3.70, 8.12]; 5/5 folds).
+Fresh new-session-only training, joint training, and
+cumulative replay achieved corresponding values of
+79.69\%, 86.08\%, and 87.54\%, respectively.
+Cumulative replay alone reproduced most of the observed
+improvement over PST, although the two approaches used
+different optimization schedules.
+
+Under matched training conditions, adding replay-restricted
+embedding distillation to cumulative replay yielded a
+horizon-balanced $\mathrm{mAP}@5$ gain of $0.30\pm1.12$
+percentage points (nominal 95\% CI: [$-1.09$, 1.70];
+3/5 folds).
+At the 93-day interval, the corresponding improvements
+in $\mathrm{mAP}@5$, Image Rank-1, and score-fused Rank-1
+were 0.80, 1.26, and 0.96 percentage points, respectively.
+The paired confidence intervals included zero for all
+three metrics (Supplementary Section~S9), leaving the
+incremental benefit of distillation inconclusive.
+
+The initial exploratory ablation suggested an advantage
+of fresh over sequential initialization, with a
+$\mathrm{mAP}@5$ improvement of 2.22 percentage points
+(nominal paired 95\% CI: [0.80, 3.64]; Supplementary
+Section~S3). Fresh initialization allows representations
+to be relearned while retaining historical observations
+and teacher guidance. However, this comparison was
+conducted using a single seed and constant-weight
+distillation, and the initialization effect was not
+reassessed under the adopted CST formulation.
+
+To further examine the effect of cross-session adaptation,
+we compared identity separation margins for PST and CST
+using matched reference and query observations at each
+adaptation stage (Fig.~\ref{fig:stepwise_identity_margin}).
+The median paired margin differences were 0.057, 0.048,
+and 0.047 for the $S_2\rightarrow S_3$,
+$S_3\rightarrow S_4$, and $S_4\rightarrow S_5$
+evaluations, respectively, indicating improved identity
+separation under CST within the matched comparisons.
+Differences between successive stages remain descriptive
+because the recording sessions and temporal intervals
+differ.
+Selected retrieval examples, including incorrect matches
+and near-boundary cases, are provided in Supplementary
+Fig.~S5.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        keepaspectratio
+    ]{Fig6_matched_stepwise_identity_margins.png}
+    \caption{Identity separation margins for PST and CST across
+    successive adaptation stages, with matched reference and
+    query images within each stage. The first stage represents
+    the common baseline. The margin is the cosine similarity
+    between the normalized query and correct gallery centroids
+    minus the highest similarity to an incorrect gallery
+    centroid. Each box represents $n=311$ fish across five
+    folds, with margins averaged over three seeds.
+    $\widetilde{\Delta}$ denotes the median paired margin
+    difference (CST minus PST). The dashed line marks zero.}
+    \label{fig:stepwise_identity_margin}
+\end{figure}
+
+Figure~\ref{fig:temporal_performance_pst_cst} summarizes
+the temporal performance of PST and CST as a function
+of elapsed time.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[
+        width=\linewidth,
+        height=0.82\textheight,
+        keepaspectratio
+    ]{Fig_temporal_performance_PST_CST_v3.png}
+    \caption{Temporal re-identification performance
+    under PST and CST as a function of elapsed time
+    from the latest labelled session to the test session.
+    PST comprises ten forward evaluations, while CST
+    comprises six forward evaluations following three
+    adaptation steps. Markers and error bars represent
+    means and sample standard deviations across five
+    fold-level means after averaging three random seeds.
+    All evaluations use the full 311-identity gallery,
+    with 63 test fish in fold 1 and 62 in folds 2--5.}
+    \label{fig:temporal_performance_pst_cst}
+\end{figure}
+
+Of the 1,397 Image Rank-1 errors observed for CST across
+the repeated fold--seed--pair evaluations, 1,017 (72.80\%)
+were assigned to training or validation identities
+(626 and 391 errors, respectively), and 380 to other
+test identities.
+These pooled counts are descriptive and do not represent
+independent fish-level observations or gallery-size-controlled
+error rates.
+
+\subsection{Comparison with external ReID baselines}
+\label{sec:external_baselines}
+
+To assess the performance of FishEncoder against an
+established re-identification approach, we compared
+the models under PST and fresh training with cumulative
+replay (Table~\ref{tab:external_baseline_summary}).
+FishEncoder achieved higher mean $\mathrm{mAP}@5$
+than all four evaluated ResNet configurations across
+the corresponding temporal horizons.
+At 93 days, under matched cumulative replay,
+FishEncoder achieved 73.94\%, compared with 34.85\%
+for the published ResNet-50 baseline and 43.05\%
+for the stride-8 ResNet with a matched embedding head.
+The performance advantage was thus already observed
+without embedding distillation.
+Detailed results are provided in Supplementary
+Section~S12 (Table~S16).
+
+\begin{table}[!htbp]
+\centering
+\caption{Temporal re-identification performance of FishEncoder
+and two ResNet-50 configurations based on the implementation
+of \citet{luo2020bnneck}: the protocol-adapted Bag of Tricks
+(BoT) baseline and a stride-8 (S8) variant incorporating
+the FishEncoder embedding head and training objective.
+Values represent $\mathrm{mAP}@5$ (\%) as mean $\pm$ standard
+deviation across five fold-level means after averaging three
+random seeds and session pairs within each horizon.
+H1--H4 denote temporal gaps of one to four sessions.
+Complete comparisons are provided in Supplementary Table~S16.}
+\label{tab:external_baseline_summary}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+\textbf{Configuration} &
+\textbf{H1} &
+\textbf{H2} &
+\textbf{H3} &
+\textbf{H4} \\
+
+\midrule
+\multicolumn{5}{@{}l}{\textbf{A. Per-session training}} \\
+
+ResNet-50 (BoT)
+& $58.67\pm2.14$
+& $36.88\pm2.19$
+& $19.01\pm2.82$
+& $10.01\pm1.03$ \\
+
+ResNet-50 S8 + FishEncoder head
+& $82.36\pm1.41$
+& $59.51\pm1.57$
+& $33.53\pm2.14$
+& $21.67\pm1.91$ \\
+
+\textbf{FishEncoder}
+& $96.65\pm0.61$
+& $86.20\pm1.53$
+& $60.86\pm3.65$
+& $42.78\pm2.77$ \\
+
+\midrule
+\multicolumn{5}{@{}l}{
+\textbf{B. Fresh training with cumulative replay}} \\
+
+ResNet-50 (BoT)
+& $85.67\pm2.60$
+& $57.02\pm4.32$
+& $34.85\pm4.97$
+& -- \\
+
+ResNet-50 S8 + FishEncoder head
+& $87.84\pm1.39$
+& $60.96\pm2.37$
+& $43.05\pm3.12$
+& -- \\
+
+\textbf{FishEncoder}
+& $98.77\pm0.54$
+& $89.91\pm2.25$
+& $73.94\pm5.01$
+& -- \\
+
+\bottomrule
+\end{tabularx}
+
+\smallskip
+
+\begin{minipage}{\linewidth}
+\footnotesize
+\textit{Note.} FishEncoder PST results are from the
+locked encoder reevaluation described in Supplementary
+Section~S1.2. All models in Panel B use cumulative replay
+without embedding distillation.
+\end{minipage}
+
+\end{table}
+
+\subsection{Effect of query fusion and gallery aggregation}
+\label{sec:query_gallery_fusion}
+
+To distinguish the contribution of combining multiple
+query observations from the effect of gallery aggregation,
+Table~\ref{tab:query_gallery_fusion} compares four retrieval
+configurations using the same CST checkpoints, reference
+observations, and query images.
+
+\begin{table}[!htbp]
+\centering
+
+\caption{Separate effects of query-score fusion and gallery
+aggregation on Rank-1 accuracy for the proposed CST
+configuration. Values are means $\pm$ standard deviations
+across five fold-level means, after averaging three seeds and
+pairs within each horizon and giving the three horizons equal
+weight. Single-query evaluations use 315 or 310 query images
+per fold, whereas five-query evaluations use 63 or 62
+identity-level decisions.}
+
+\label{tab:query_gallery_fusion}
+
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+
+\begin{tabularx}{\linewidth}{@{}Xcc@{}}
+\toprule
+
+\textbf{Query configuration} &
+\shortstack{\textbf{Individual gallery}\\
+\textbf{images (\%)}} &
+\shortstack{\textbf{Gallery identity}\\
+\textbf{centroids (\%)}} \\
+
+\midrule
+
+Single query image
+& $92.29 \pm 1.51$
+& $92.38 \pm 1.34$ \\
+
+Five-query score fusion
+& $93.97 \pm 1.46$
+& $94.17 \pm 1.65$ \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table}
+
+With individual gallery images held fixed, five-query
+fusion increased horizon-balanced Rank-1 from 92.29\%
+to 93.97\% (+1.68 percentage points; nominal paired
+95\% CI: [0.34, 3.03]). With gallery centroids held fixed,
+it increased Rank-1 from 92.38\% to 94.17\% (+1.78 points;
+nominal paired 95\% CI: [0.91, 2.66]). Both comparisons
+favoured score fusion in all five folds. For the latter,
+the gains by horizon were 0.40, 1.87, and 3.09 points.
+
+Changing only the gallery representation yielded small
+observed differences (0.09 and 0.19 percentage points for
+single- and five-query evaluation, respectively); the
+corresponding nominal paired intervals included zero.
+These results suggest that query fusion contributed most
+of the observed improvement in identification accuracy.
+However, the five query images were manually selected
+from the same video clip and represent correlated
+observations, potentially yielding optimistic performance
+estimates relative to automatic frame selection.
+Detailed results are provided in Supplementary
+Section~S10.
+
+\subsection{Computational efficiency and model-update cost}
+For a $128\times128$ ROI, the optimized stride-8 retrieval
+path uses 1.335 million executed parameters and an estimated
+1.047 GFLOPs (convolutions and linear operations); mean encoder
+latency was $1.556\pm0.022$ ms at batch size 1 in FP32 on an
+NVIDIA A100 GPU. PST and CST share the inference architecture;
+detailed model-update timing, ROI detection, gallery-search
+latency and computational specifications are provided in
+Supplementary Section~S5 (Table~S5).
+
+\section{Discussion}
+ Most recent advances in fish re-identification have focused on using accurate deep learning architectures, often assuming the availability of carefully curated datasets with sufficient annotated images and relatively stable imaging conditions. Although these studies have substantially advanced this field, commercial aquaculture presents fundamentally different constraints. Large annotated datasets are difficult to obtain, and labelled
+observations may be collected during routine sampling events. More importantly, the appearance of the fish continuously changes due to growth and underwater imaging conditions. These variations are not exceptional cases, but intrinsic properties of production aquaculture. Rather than designing a new identification algorithm for an idealized benchmark, our objective was to develop a framework that reflects these operational realities. Consequently, the established longitudinal dataset, the few-shot retrieval strategy, and the cross-session adaptation were all motivated by the practical constraints of commercial fish production. In addition, instead of assuming abundant annotated data, the framework is designed around sparse supervision and periodic model updates that naturally coincide with routine production sampling. This perspective may help translate recent advances in computer vision into practical identification systems for precision aquaculture.
+
+\subsection{Longitudinal trout identification as a temporally adaptive biometric problem}
+
+The results demonstrated that individual rainbow trout
+can be identified with high accuracy from sparse visual
+observations when identity representations are learned
+from fine-grained flank pigmentation patterns. When
+observations were separated by approximately one month
+(mean interval of 30.5 days), FishEncoder achieved
+a mean $\mathrm{mAP}@5$ of $96.67\%$ under PST.
+Our findings indicate that flank pigmentation patterns
+provide distinctive phenotypic signatures for individual
+fish, supporting their use as visual biometric cues for
+longitudinal monitoring in aquaculture. However, the
+baseline evaluation showed that the model struggled to
+maintain reliable re-identification performance over
+longer temporal gaps, with $\mathrm{mAP}@5$ decreasing
+to $42.72\%$ at the longest interval of 122 days.
+
+All three evaluation metrics showed a strong negative
+association with elapsed time (Spearman $\rho=-0.964$).
+For $\mathrm{mAP}@5$, the Theil--Sen slope indicated an
+estimated decline of 16.73 percentage points per 30 days.
+These statistics describe the observed temporal degradation,
+although the decline was not uniform across temporal
+horizons and the evaluated session pairs were not independent.
+
+Although the decline coincided with fish development,
+image appearance also varied between recording sessions.
+Brightness and color saturation exhibited non-monotonic
+variations, while median per-fish contrast increased from
+22.1 to 36.8 and Laplacian variance from 163.1 to 578.1
+between the first and final sessions
+(Supplementary Section~S13).
+The 21-day comparison between $S_4$ and $S_5$ achieved
+$99.18\%$ $\mathrm{mAP}@5$, compared with $95.71\%$
+for the 42-day comparison between $S_3$ and $S_4$,
+despite a larger difference between the corresponding
+subsample mean body weights (Table~\ref{tab:trout_weight_profiles}).
+The observed degradation therefore reflects the combined
+appearance variations associated with elapsed time,
+biological growth, and recording-session conditions,
+whose individual contributions cannot be separated
+under the present experimental design.
+
+This finding is important for practical aquaculture
+deployment scenarios. In many applications, individual
+fish are monitored over weeks or months. During this
+period, body size, pigmentation density, and general
+appearance can change. As a result, a model trained on
+only one sampling session may become less reliable for
+re-identification in subsequent observations.
+This limitation highlights the longitudinal nature of
+fish re-identification and the need for models that can
+preserve identity-discriminative information across
+biological changes over time and variations in imaging
+conditions.
+
+\subsection{Effect of cross-session transfer on temporal generalization}
+
+Cross-session transfer (CST) reduced temporal degradation
+when newly labelled observations became available.
+At the longest evaluated forward interval of 93 days,
+$\mathrm{mAP}@5$ increased from $65.00\%$ under PST
+to $74.74\%$ under CST, while cumulative replay alone
+achieved $73.94\%$. The additional training controls
+indicate the importance of incorporating labelled
+observations from earlier sessions. In particular,
+retaining identity labels in the replay observations
+allows the encoder to learn from positive identity
+examples spanning multiple growth stages. However,
+differences in the PST and CST optimization schedules
+prevent the overall improvement from being attributed
+solely to the adaptation objective.
+
+The matched identity separation analysis
+(Fig.~\ref{fig:stepwise_identity_margin}) further showed
+positive median paired margin differences between CST
+and PST across the three adaptation--test comparisons.
+These results support improved identity separation
+within the matched comparisons. Nevertheless, the
+incremental benefit of replay-restricted embedding
+distillation over cumulative replay alone remains
+inconclusive under the evaluated conditions.
+
+Larger absolute retrieval gains were observed at longer
+temporal horizons, while the relative reductions in the
+remaining $\mathrm{mAP}@5$ deficit decreased.
+This pattern should be interpreted in the context of
+different baseline performance levels and the limited
+number of matched comparisons at each horizon.
+Although incorporating visual information from successive
+growth stages mitigated temporal degradation, Image Rank-1
+accuracy remained at $83.24\%$ at the 93-day interval.
+These findings indicate that periodic adaptation can
+improve longitudinal re-identification, but does not
+fully prevent the loss of retrieval performance over
+longer temporal intervals.
+
+\subsection{Comparison with prior image-based fish re-identification methods}
+
+Recent re-identification studies have investigated robust
+visual representations and spatial--temporal feature
+learning \citep{li2025shapecentered,tao2026highfrequency}.
+In the present study, complementary observations within
+a video are combined through score-level fusion, while
+cross-session adaptation addresses appearance variations
+over longer temporal intervals.
+
+Previous studies have addressed long-term fish
+re-identification through temporally robust representation
+learning. Aging Contrast (AgCo) employed contrastive
+learning to improve identification across seasons and
+years \citep{shi2024aging}, while FishMAE investigated
+masked-autoencoder pretraining for long-term fish
+re-identification \citep{wang2026fishmae}.
+Related approaches have also incorporated historical
+identity representations to mitigate embedding drift
+in longitudinal pig identification
+\citep{bernotas2026longterm}.
+Furthermore, rehearsal and knowledge distillation have
+been investigated in lifelong person re-identification
+\citep{yu2023lifelong}, providing methodological
+precedents for the adaptation mechanisms used in CST.
+
+The contribution of the present study lies in the
+longitudinal evaluation of 311 PIT-verified rainbow
+trout across five sampling sessions spanning 122 days,
+using video recordings of freely swimming fish.
+This design allowed us to quantify temporal degradation
+and evaluate supervised cross-session adaptation through
+matched forward comparisons.
+In contrast to an earlier re-identification study using
+a subset of Melops with random image-level splitting
+\citep{sordalen2026melops}, the present study uses fixed
+identity-disjoint folds across sessions and methods,
+while retaining all 311 identities in the retrieval
+gallery.
+
+The controlled comparison with the published ResNet-50
+baseline and its modified variants
+(Table~\ref{tab:external_baseline_summary}) supports the
+effectiveness of FishEncoder within the evaluated setting.
+However, direct comparisons with other published fish
+re-identification methods should be made with caution
+because species, imaging conditions, metrics, gallery
+configurations, and evaluation protocols differ.
+Supplementary Section~S6 (Table~S6) summarizes these
+differences and reports the present findings in the
+context of previous studies.
+
+\subsection{Practical implications for aquaculture monitoring}
+
+From an application perspective, the proposed framework
+provides an image-based approach to individual-level fish
+monitoring in precision aquaculture.
+The five-image reference-gallery protocol is particularly
+relevant because only five enrolment observations per
+fish are used for identity retrieval.
+The controlled comparison in
+Table~\ref{tab:query_gallery_fusion} showed that aggregating
+matching scores from five query observations improved
+identification accuracy under both gallery representations.
+The comparatively small differences associated with
+gallery aggregation indicate that the observed improvement
+primarily arises from combining multiple query observations.
+
+This multi-observation strategy is potentially relevant to
+video-based monitoring, where several frames of the same
+fish may be available before identity assignment.
+However, the evaluated query images were manually selected
+from the same short video clip and constitute correlated
+observations. The reported identification accuracies may
+therefore represent optimistic estimates relative to fully
+automated video-based monitoring.
+
+The computational cost results also indicate that the
+encoder can operate efficiently on small cropped ROIs.
+This is important because a practical monitoring pipeline
+requires both detection/localization and identity matching.
+Although the measured encoder latency suggests potential
+for efficient offline analysis, inference was evaluated
+on an NVIDIA A100 GPU using FP32 precision and batch
+size 1. Gallery-search latency was measured separately,
+and end-to-end video-processing latency was not evaluated
+(Supplementary Section~S5).
+Further optimization and evaluation on deployment hardware
+are needed to assess near-real-time monitoring performance.
+
+The proposed framework may support several aquaculture
+applications, including individual growth tracking,
+welfare assessment, behavioral monitoring, breeding
+selection, and health-related longitudinal studies.
+Once individuals are enrolled in a reference gallery,
+visual re-identification can be performed without physical
+tag reading for individual queries.
+However, the evaluated cross-session adaptation requires
+PIT-verified identity labels for newly acquired training
+observations and updated reference galleries.
+The present results therefore do not establish reliable
+long-term identification using only the initial enrolment
+session.
+
+\subsection{Limitations and future work}
+
+Several limitations should be considered. First, this study
+evaluates a closed-set identification scenario. Although
+test identities were excluded from gradient-based encoder
+training and checkpoint selection, prior images of all
+test identities were available in the source-session gallery.
+The full gallery also included 248--249 identities from
+the training and validation folds, while evaluation queries
+originated exclusively from the held-out test identities.
+Therefore, the task was to re-identify individuals already
+enrolled in the system and did not evaluate whether the
+model could reject a new individual who was not present
+in the gallery.
+In practical farms, missed detections, mortality,
+unregistered individuals, or fish movement between tanks
+may require open-set recognition and uncertainty-aware
+rejection. Future work should incorporate confidence
+calibration, unknown-identity detection, and explicit
+open-set evaluation.
+
+Second, in the proposed method, identification was
+restricted to one lateral flank region to reduce viewpoint
+ambiguity and focus the task on pigmentation identity cues.
+Although this design improves experimental control, real
+farm deployment needs robust matching across both lateral
+sides, curved postures, and occlusion scenarios.
+Future studies should consider multi-view or side-aware
+identification.
+
+Third, the proposed system depends on representative
+frame selection and reliable ROI extraction.
+Candidate frames were manually selected, making the
+evaluated pipeline semi-automatic.
+Furthermore, the five query images used for score fusion
+were temporally separated frames from the same short
+video clip and cannot be considered independent
+observations.
+Consequently, the reported identification accuracies
+may be optimistic relative to fully automated monitoring.
+Although only 0.46\% of the manually selected and
+cropped target-fish images required manual ROI
+extraction, the detector error rate on unselected
+video frames remains unknown. Errors in frame
+selection, detection, orientation estimation, or
+crop alignment may propagate to the identity encoder.
+Future work should investigate automatic frame-quality
+assessment and query grouping directly from continuous
+swimming videos, integrating individual tracking,
+frame selection, ROI extraction, and identity retrieval.
+
+Fourth, the study was conducted within a single acquisition
+domain and involved one cohort of rainbow trout.
+This limits conclusions about how well the learned identity
+representations generalize to different farms, tanks,
+lighting conditions, water turbidity levels, camera
+configurations, strains, and age classes.
+The experimental design also does not separate biological
+growth from session-dependent acquisition effects.
+Same-day repeated recordings under varying acquisition
+conditions could help distinguish these contributions.
+In addition, the sex of the fish was not determined,
+and the influence of sexual maturation on pigmentation
+and re-identification performance was not evaluated.
+Future studies should evaluate the method across multiple
+acquisition domains and species spanning full production
+cycles.
+
+Fifth, although configuration comparisons were conducted
+using validation identities, these investigations followed
+earlier examination of test results from the same
+longitudinal dataset.
+The adoption of the final CST formulation and the
+horizon-balanced reporting strategy were retrospective.
+Consequently, the reported results do not constitute
+an independent prospective evaluation or a nested
+cross-validation estimate.
+
+The main experimental comparisons were repeated using
+three random seeds, although overlapping training folds
+and shared recording sessions limit the interpretation
+of the nominal paired confidence intervals.
+The historical single-seed ablation remains exploratory.
+The retrospective checkpoint-sensitivity analysis also
+showed that near-saturated same-session validation
+performance did not guarantee equivalent temporal
+generalization (Supplementary Section~S11).
+Among sampled checkpoints with validation
+$\mathrm{mAP}@5\geq99\%$, the mean within-run temporal
+performance range increased from 7.90 percentage points
+at 29 days to 13.66 percentage points at 122 days.
+Hierarchical checkpoint selection did not consistently
+outperform primary-metric-only selection.
+No test-based checkpoint reselection was performed.
+
+Finally, the proposed cross-session adaptation strategy
+relies on PIT-verified identity labels for all individuals
+included in each new training session and requires
+offline model updates.
+These requirements limit its applicability to fully
+automated monitoring.
+Future research could investigate semi-supervised
+adaptation using partially labelled observations and
+pseudo-labelling, together with incremental or online
+learning strategies, to reduce dependence on repeated
+identity verification and offline retraining.
+Further investigation is also needed to determine
+whether embedding distillation provides benefits
+beyond cumulative replay under longer temporal intervals,
+smaller replay budgets, or different acquisition conditions.
+
+\section{Conclusion}
+
+We presented an image-based framework for longitudinal
+rainbow trout re-identification based on the proposed
+FishEncoder, designed to learn identity-discriminative
+visual features for this task. The main motivation for
+this study was the need to develop a re-identification
+model capable of handling changes in individual appearance
+over growth stages and recording conditions. We
+investigated this challenge using TroutReID-MorphoTrack,
+comprising 311 PIT-tagged fish recorded over five sessions
+spanning 122 days. First, we established a baseline
+encoder trained on data from a single sampling session,
+corresponding to a particular stage of fish growth.
+Temporal performance analysis showed that mean
+$\mathrm{mAP}@5$ decreased from 96.67\% over approximately
+one-month intervals to 42.72\% at 122 days, indicating
+reduced reliability of the learned representations over
+time. Cross-session transfer was introduced to mitigate
+this degradation by incorporating newly acquired
+PIT-verified observations at each adaptation step,
+cumulative replay, and teacher-guided embedding
+distillation. At the maximum evaluated adaptation gap of 93 days,
+$\mathrm{mAP}@5$ increased from 65.00\% under PST to
+74.74\% under CST, compared with 72.16\% for joint
+training and 73.94\% for cumulative replay alone.
+Across all three temporal horizons, CST achieved higher
+mean $\mathrm{mAP}@5$ than joint training while using
+fewer training images per identity, highlighting its
+potential for cross-session adaptation with limited
+historical data retention. However, addressing temporal changes
+in fish appearance represents only one of the challenges
+toward practical application in aquaculture settings.
+Therefore, future work should focus on improving the
+framework's generalization across different acquisition
+conditions, assessing its scalability to larger fish
+populations, and exploring open-set and multi-view
+identification. Overall, these results provide
+quantitative evidence of temporal degradation in
+image-based fish re-identification and show that periodic
+adaptation using verified observations can improve
+longitudinal identity matching within the evaluated
+acquisition setting.
+
+\section*{CRediT authorship contribution statement}
+
+Mohammad Mehdi Ziaei: Conceptualization, Methodology, Software, Formal analysis,
+Investigation, Data curation, Visualization, Writing---original draft.
+Petr Cisar: Conceptualization, Supervision, Validation, Resources,
+Writing---review \& editing.
+Vlastimil Stejskal: Methodology, Investigation, Resources, Writing---review \& editing.
+
+\section*{Funding}
+
+This work was supported by the VVI CENAKVA Research Infrastructure [ID 90238, MEYS CR, 2023–2026] supported by the Ministry of Education, Youth and Sports of the Czech Republic; the CENAKVA Centre Development [No. CZ.1.05/2.1.00/19.0380]; and the Grant Agency of the University of South Bohemia (GAJU) [013/2019/Z].
+
+\section*{Declaration of Competing Interest}
+
+The authors declare that they have no known competing financial interests
+or personal relationships that could have appeared to influence the work
+reported in this paper.
+
+\section*{Ethics statement}
+
+All procedures involving rainbow trout were conducted in accordance with
+the guidelines of the European Communities Directive (No. 2010/63/EU) on the 
+protection of animals used for scientific purposes. The study protocol, 
+including fish handling and PIT tag verification, was approved by the Czech 
+Ministry of Health under approval number MSMT 6744/2018–2. All procedures 
+were performed by trained personnel and designed to minimize handling time 
+and stress.
+
+\section*{Data and code availability}
+
+The data, source code, identity-fold assignments, experiment configurations,
+and evaluation scripts supporting the findings of this study are available
+through a \href{https://zenodo.org/records/22095233?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjYxNDA1NDc5LTVmMGItNGRiZi05ZjJkLWJmN2I1OGFlZGQ0YyIsImRhdGEiOnt9LCJyYW5kb20iOiI4OGE2ZmUxZDVlNzExZGE1MWJhZTM0YmJiNzYzNWQzNiJ9.aHISutGqMHPdgMWQKGDaNcCqkWedvzHpEFqrGllIN0WogKzQkF4Kizw22IvJ8-jner526Uz_QCvBTvGUhzzM6w}{Zenodo repository for peer review}.
+
+\url{https://zenodo.org/records/22095233?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjYxNDA1NDc5LTVmMGItNGRiZi05ZjJkLWJmN2I1OGFlZGQ0YyIsImRhdGEiOnt9LCJyYW5kb20iOiI4OGE2ZmUxZDVlNzExZGE1MWJhZTM0YmJiNzYzNWQzNiJ9.aHISutGqMHPdgMWQKGDaNcCqkWedvzHpEFqrGllIN0WogKzQkF4Kizw22IvJ8-jner526Uz_QCvBTvGUhzzM6w}
+
+
+Following completion of the peer-review process, the code repository and
+dataset will be made publicly available.
+
+\section*{Declaration of generative AI and AI-assisted
+technologies in the manuscript preparation process}
+
+During the preparation of this work, the authors used
+ChatGPT (OpenAI) to assist with the clarity
+and readability of the manuscript. The authors reviewed
+and edited the suggested content as needed and take
+full responsibility for the content of the published article.
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{cas-refs}
+
+
+\end{document}

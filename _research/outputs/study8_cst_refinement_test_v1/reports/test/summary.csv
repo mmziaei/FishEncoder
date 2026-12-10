@@ -1,0 +1,6 @@
+variant,label,status,scope,group,n_pairs,n_seeds,n_folds,image_mapr_mean_percent,image_mapr_fold_sd_pp,image_rank1_mean_percent,image_rank1_fold_sd_pp,mean_score_rank1_mean_percent,mean_score_rank1_fold_sd_pp,descriptive_map_rank
+kd06_replay_mean_decay50,"Study 8: replay-restricted KD 0.06, decay 50",exploratory_new_candidate,overall,all_six,6,3,5,91.83939901541262,1.304363261276316,95.00335665927064,0.9821749603667828,96.38618649371338,1.0809924110390285,1
+kd_low_strength_decay,Study 7,archived_reference,overall,all_six,6,3,5,91.69303444741922,1.9701707042691206,95.03123399897594,1.2553909043297968,96.3142174432497,1.2108015780450485,2
+fresh_replay,Replay without KD,archived_reference,overall,all_six,6,3,5,91.68002293993332,1.6321242564783245,94.8542413381123,1.153109722386675,96.20811287477954,0.9555441908360528,3
+kd04_decay50,"Study 8: KD 0.04, decay 50",exploratory_new_candidate,overall,all_six,6,3,5,91.66730006223294,1.541407879021769,95.03168913921603,1.148726409212167,96.13756613756614,0.8157971471885807,4
+kd06_decay30,"Study 8: KD 0.06, decay 30",primary_validation_selected,overall,all_six,6,3,5,91.52568393754676,1.9781360260861611,94.68339307048984,1.3998456577599163,96.13472151106559,1.2101840698359692,5

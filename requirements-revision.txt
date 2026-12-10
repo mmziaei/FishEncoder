@@ -1,0 +1,3 @@
+-r requirements.txt
+pandas>=1.5
+PyYAML>=6

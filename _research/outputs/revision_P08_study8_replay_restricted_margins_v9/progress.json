@@ -1,0 +1,6 @@
+{
+  "adopted_cst": "kd06_replay_mean_decay50",
+  "completed_checkpoints": 90,
+  "protocol": "P08_v6_native_score_fusion_and_august_normalized_centroid_margin",
+  "total_checkpoints": 90
+}

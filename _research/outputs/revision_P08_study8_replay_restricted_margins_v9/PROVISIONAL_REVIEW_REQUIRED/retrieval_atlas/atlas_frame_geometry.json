@@ -1,0 +1,21 @@
+{
+  "aspect_override": null,
+  "canvas_aspect": 2.7522935779816513,
+  "canvas_height_px": 327,
+  "canvas_width_px": 900,
+  "fit": "proportional contain with centered neutral padding; no crop or stretch; display only",
+  "maximum_original_aspect": 4.428571428571429,
+  "mean_original_aspect": 2.7552220519885022,
+  "median_original_aspect": 2.7532467532467533,
+  "minimum_original_aspect": 0.8079470198675497,
+  "n_roi_paths": 15550,
+  "padding_rgb": [
+    244,
+    246,
+    247
+  ],
+  "page_height_inches": 8.27,
+  "page_width_inches": 11.69,
+  "population": "all archived pool/support ROI path entries; each path counted once",
+  "requested_aspect": 2.7552220519885022
+}

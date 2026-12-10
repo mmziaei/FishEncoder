@@ -1,0 +1,27 @@
+{
+  "status": "PUBLICATION_CANDIDATE",
+  "no_training_performed": true,
+  "previous_release_files_byte_identical": 1351,
+  "protected_source_files": 80,
+  "collected_evidence_files": 1210,
+  "numerical_anchors": 36,
+  "native_and_prior_interface_unit_tests": 8,
+  "new_public_interface_unit_tests": 9,
+  "all_checkpoint_source_paths_inventory_matched": 2104,
+  "physical_files_by_profile": {
+    "main": 240,
+    "cst": 540,
+    "encoder": 660,
+    "external": 660,
+    "plateau": 724,
+    "all": 2104
+  },
+  "actual_checkpoint_bytes_verified_in_preparation_environment": false,
+  "actual_roi_bytes_verified_in_preparation_environment": false,
+  "real_gpu_inference_tested_in_preparation_environment": false,
+  "notes": [
+    "Unit tests exercise the public interface and synthetic copy/routing fixtures, not a trained checkpoint.",
+    "Original checkpoint bytes must be collected and checked on the author machine.",
+    "No upload has been made."
+  ]
+}

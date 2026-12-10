@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training outputs
+outputs/*
+!outputs/.gitkeep
+
+# Local dataset: keep documentation, not image data
+# Remove these rules if the dataset is intentionally versioned with Git.
+data/*
+!data/README.md
+
+# Model/checkpoint and temporary files
+*.pt
+*.pth
+*.ckpt
+*.tmp
+*.log

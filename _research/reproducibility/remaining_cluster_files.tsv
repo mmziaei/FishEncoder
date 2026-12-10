@@ -1,0 +1,10 @@
+priority	source_path	destination_path	sha256	action
+figure	outputs/r5_m2_plateau_sensitivity_s03/reports/temporal_map5_vs_epoch.png	outputs/r5_m2_plateau_sensitivity_s03/reports/temporal_map5_vs_epoch.png	3f5e67d09a831d318f9c2ac81908f2d62dd9aeb9ced96a4a406d66224eb98dce	Copy exact archived file; verify SHA-256
+figure	outputs/r5_m2_plateau_sensitivity_s03/reports/temporal_map5_vs_epoch.svg	outputs/r5_m2_plateau_sensitivity_s03/reports/temporal_map5_vs_epoch.svg	fe53dea06bc7b04de340b2dc60c3971201009ffcbfd2419350cb46a32905267a	Copy exact archived file; verify SHA-256
+full_model_rerun_only	external/pretrained/resnet50-19c8e357.pth	external/pretrained/resnet50-19c8e357.pth	19c8e3572231adff6824a2da93fd67b5986919a2e65f8b6007eab4edee220097	Keep separately or copy only if weights needed
+full_model_rerun_only	external/reid-strong-baseline/	external/reid-strong-baseline/ (real clean Git checkout, including .git; separate checkout recommended)		Use original checkout or clone exact commit; do not replace evidence snapshot until verified
+required	UNKNOWN: earlier six-way CST results	outputs/cst_sixway_ablation_embedding_distill_trainval_blind_v2_rerun/		Locate original historical archive; preserve actual directory names
+required	UNKNOWN: original detector project	detector/		Copy script/config/results/split/weight manifest
+required	UNKNOWN: final seven-row qualitative figure and selection	results/13_retrieval_examples/		Retrieve final figure and selected row identities/paths
+provenance	UNKNOWN: older run_reviewer_three_seeds.py	reproducibility/historical_source/run_reviewer_three_seeds.py	4dc6c784323bd04589d2e4575c1203dc03125da1ee4b78098af324c648e9797b	Copy only if SHA-256 matches; do not overwrite current runner
+figure	UNKNOWN: original learning curve and Grad-CAM scripts	reproducibility/historical_visualization_source/		Copy with original names and matching run references

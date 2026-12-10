@@ -1,0 +1,25 @@
+{
+  "limitation": "One real data batch and tensor loss/gradient checks, not a repeated full training run",
+  "native_loader_first_batch_exact": true,
+  "native_loader_first_labels_exact": true,
+  "native_loader_rng_after_first_batch_exact": true,
+  "status": "PASS",
+  "tensor_checks": {
+    "checks": [
+      {
+        "amp": false,
+        "native_cosine_exact": true,
+        "s04_loss_gradient_exact": true,
+        "s04_recency_identity": true
+      },
+      {
+        "amp": true,
+        "native_cosine_exact": true,
+        "s04_loss_gradient_exact": true,
+        "s04_recency_identity": true
+      }
+    ],
+    "reuse_scope": "S04, identical seed/fold/teacher/data/native training protocol",
+    "status": "PASS"
+  }
+}

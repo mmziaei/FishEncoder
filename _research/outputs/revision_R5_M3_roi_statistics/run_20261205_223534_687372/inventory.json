@@ -1,0 +1,76 @@
+{
+  "counts": [
+    {
+      "session": "S1",
+      "dataset_session": "S03",
+      "subset": "pool",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S1",
+      "dataset_session": "S03",
+      "subset": "support",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S2",
+      "dataset_session": "S04",
+      "subset": "pool",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S2",
+      "dataset_session": "S04",
+      "subset": "support",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S3",
+      "dataset_session": "S05",
+      "subset": "pool",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S3",
+      "dataset_session": "S05",
+      "subset": "support",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S4",
+      "dataset_session": "S06",
+      "subset": "pool",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S4",
+      "dataset_session": "S06",
+      "subset": "support",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S5",
+      "dataset_session": "S07",
+      "subset": "pool",
+      "identity_folders": 311,
+      "image_files": 1555
+    },
+    {
+      "session": "S5",
+      "dataset_session": "S07",
+      "subset": "support",
+      "identity_folders": 311,
+      "image_files": 1555
+    }
+  ],
+  "problems": [],
+  "file_entries": 15550
+}

@@ -1,0 +1,8 @@
+{
+  "completed_checkpoints": 225,
+  "completed_evaluations": 450,
+  "primary": "kd06_decay30",
+  "protocol": "v3_common_runtime_native_amp_benchmark_off",
+  "total_checkpoints": 225,
+  "total_evaluations": 450
+}

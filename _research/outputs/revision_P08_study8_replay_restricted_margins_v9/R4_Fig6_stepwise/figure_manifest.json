@@ -1,0 +1,587 @@
+{
+  "adopted_cst": "kd06_replay_mean_decay50",
+  "cache_provenance": [
+    {
+      "checkpoint_sha256": "af623e9699da3d455b5b9bb6a7496c3fd7480ede914856c66cf854cb045a069e",
+      "key": "PST/42/1/S03",
+      "marker_sha256": "2722d8a658fd83070d2f0dc507423d0f47ba53ae132950ef7170462f55d69aa1",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0042/fold_01/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "211920cd9862d9aed1f4ceb5d1d0457d83fe3e32cc3860a8be6efeec59a260d9",
+      "key": "PST/42/2/S03",
+      "marker_sha256": "1057fac5adacae375191197138bfd3d1439e8c49d1df37f0bcd5cd643b4a6b7a",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0042/fold_02/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "54e80ad760df7d0b62501fb72306c7f2a25d3bbcd821253e9863dcabb6298242",
+      "key": "PST/42/3/S03",
+      "marker_sha256": "25cce668c45e6c52b647a93901ea3cc5fcfc78921fa44a9a90d01b3d48663741",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0042/fold_03/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "e5d247010326619e65d86593cc667c656c831f1f5f47bef22131d7193b035f58",
+      "key": "PST/42/4/S03",
+      "marker_sha256": "10a518de40114aa9cfc25bf2e5b4a48fd83b85c07fcdfbfc00e51d303a6ef492",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0042/fold_04/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "6058d3a566bd9e3363665eedb9d5a3cda13086cc4672057b60102d593e8c97d5",
+      "key": "PST/42/5/S03",
+      "marker_sha256": "cab2de2bbcfa54f1f1b44bd50404f74ca4bbd2057e8b3fcac7a0e8fd741021cb",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0042/fold_05/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "1fcd1cecedc40d8142c780919bc8f4f04fc1679ea5278ba35e93d29e66d7f042",
+      "key": "PST/123/1/S03",
+      "marker_sha256": "52d9b30a37ce3d472596f2da7791a3af17647fe23d4dc4546d24da8511bbe054",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0123/fold_01/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "73ea531d8688606607ce6bf1bb3238fd937fb148f203e1497aa5f0de7c4e1da0",
+      "key": "PST/123/2/S03",
+      "marker_sha256": "90af781ae046e5e0ad73ab820bc447ffc51f17a307c3e42c3b45f96eadec9882",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0123/fold_02/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "fa7adecebaf29a97551b60b8fd5faa1ac40ce61550f78c30368ea13e9b57aec1",
+      "key": "PST/123/3/S03",
+      "marker_sha256": "9df0ae13302696c75d451c5478ab1ddc8183d0248f731f0d809d3b9fb9f07a02",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0123/fold_03/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "e991f33c2c56e37f7917ca4884f4c78c749872ae30be38da234e934b8de75a42",
+      "key": "PST/123/4/S03",
+      "marker_sha256": "f6156ca742492cd417b4eb7380cb5a1931f4f621258e27f2244f55b74455b157",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0123/fold_04/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "aee400b3ae439f7798aed930d36bee3c740b0cc85d89006482a889056c292226",
+      "key": "PST/123/5/S03",
+      "marker_sha256": "bc84860fe63150e563025820c92c332b666277e2d78e78f1dd5166636e0e6ac4",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_0123/fold_05/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "aafcb53f34a6adbddcb3c934c90b23ed0224e5f760917e2bc09bdff69aaf735d",
+      "key": "PST/2026/1/S03",
+      "marker_sha256": "b615ea399de534e561247e8a16f546b579553789dccd75976b14b6d81aef9421",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_2026/fold_01/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "126b116f5c808f2506e96280a4e23ae8c1cbc6331736682ba8ddbcf36e93e1b1",
+      "key": "PST/2026/2/S03",
+      "marker_sha256": "03b6cf11949df88a62690f0d8224d47dd0899b95e684fa292f16b2182abf826f",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_2026/fold_02/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "bb32152f4d3761b0a93ce27ea93b554010009c3bc1e41d1eebf46cff24ebab9d",
+      "key": "PST/2026/3/S03",
+      "marker_sha256": "35acf02a4c243574e1615bfcb3e5482da720730af0c057cdeb4be88ef71d374c",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_2026/fold_03/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "47e8392c2ff568e0ebc46cbb4d2b7d018d3aa04ebcbd10be846624362fa0fe48",
+      "key": "PST/2026/4/S03",
+      "marker_sha256": "e637f3de2649799cb188634ff98e28c0ae15bc7f6d71a552aa346a1024d798cb",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_2026/fold_04/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "4a0a32768cc861c1f7f55740d7fbd77b96da9bc5086ee919d325222262e84d21",
+      "key": "PST/2026/5/S03",
+      "marker_sha256": "a4054c094695279b7f3f098ae3b16d446caec5b14ed59581f84d65d49b4b4a7f",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/stepwise_inference_cache/per_checkpoint/PST/seed_2026/fold_05/S03",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 1,
+      "target": "S04"
+    },
+    {
+      "checkpoint_sha256": "4196258074335e81ee589f793a5349b3c2a52f4dd0cfb0c32afb56340e7eee3c",
+      "key": "CST/42/1/S04",
+      "marker_sha256": "9d244533946f08e7beeba56ead08b7f2680b3fc30297306699bfac85433bf008",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_01/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "b85bfe62021d6ae81cbceaed620cc9a93e8734787e6f738d85a238d644374b15",
+      "key": "CST/42/2/S04",
+      "marker_sha256": "3b2d9b234a84b27986092fa5ebde62dd8769ac22c9770287ae9c2f83239478e2",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_02/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "1e9a357a034f051ae8411c32d16ec4a0a8b2abd3162098ec19d658b4ed163144",
+      "key": "CST/42/3/S04",
+      "marker_sha256": "b766b680a49a645f892277f85c955b81766fc11a48298161f9989d7a031123c2",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_03/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "52b14bb3cebeb1710b158b6c3f5e0685e02d775c11472add6d6054dd34dbbeae",
+      "key": "CST/42/4/S04",
+      "marker_sha256": "d813e05679a9782de598895530138d65a953c4053f41cf39739a3eb1bbbf0f9c",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_04/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "e1caad05ca611e36856b2f6bb2e755629bbe822c3702bd81f66dac195ee3f4c3",
+      "key": "CST/42/5/S04",
+      "marker_sha256": "1ca0a2840120e1707bfc8b2a2fdff8f92faee0c454ccbb1b64d27933d1695c8b",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_05/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "47d4c3da61384bec6770c35ca4a47be15438f4a9be3bd125d7dd83607c81026c",
+      "key": "CST/123/1/S04",
+      "marker_sha256": "44fa42672d605727818efb8b9c1fda430a29cbc3ff5150bce538b650274f94ca",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_01/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "423a4c8a51fd4d747ca46ce454ccc2269d16260d5ca11251913ddacaf4bcb037",
+      "key": "CST/123/2/S04",
+      "marker_sha256": "88ad375686a746b08df6f5ea32787f4bb35af5d0d83ded44b62cc75119357ce0",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_02/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "12317427b5eed5ea9dd7ca1e8db0e094589713b8a0bf221f9388f7c96002e223",
+      "key": "CST/123/3/S04",
+      "marker_sha256": "886cedcab849b50ad0b20c97aa7c21ebea0ffe2a43c86ced174e84acd23790df",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_03/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "328e948a4d7663ac1a5383355dc06e5f29d55b15d63137dd022f437aa80e7cf3",
+      "key": "CST/123/4/S04",
+      "marker_sha256": "2be547f7c522a3f83f2cf40861ec4c113e4164f030bf7e448533c335c399a48d",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_04/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "c20df9190d8027b2b5a2865e8b11121a7ee55339e2cf6318c0af1c52d265dc22",
+      "key": "CST/123/5/S04",
+      "marker_sha256": "c4592cb08037bb413a6d7f5f22c54720b5c584b146bd6fb8fa28e95b825a54c3",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_05/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "7102887f5057033f8758f6af8bdb5a2a333e29c033b84d0d4d597b4c98394683",
+      "key": "CST/2026/1/S04",
+      "marker_sha256": "e9714e4b91c81af64466a134fd26d23f35467a2129c2e4ffd373ebb90827910d",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_01/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "b3eeec545c219fcfbb1592b021708ec0ff9c623258d131a22900d15d592c5f86",
+      "key": "CST/2026/2/S04",
+      "marker_sha256": "eb0e35f4f2020c26925193bf5aa0831d3a24651e2110d79605db082fd1ce0e96",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_02/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "48ae95fcec8a4405d9c1224c1e323717347b36e1f1b02c720006575cf925e464",
+      "key": "CST/2026/3/S04",
+      "marker_sha256": "16b312fd6c4006a6683fd119a0cca067c3a01d93cd0f3cbf111feeb2a7aa236b",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_03/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "a5dde36c2c2fc6f49fd308e30e77ac765fd3eaf5174ffe8987774a4c05e10923",
+      "key": "CST/2026/4/S04",
+      "marker_sha256": "5d32f96d69548a41da98b38c6c614859494faa0d4b9ce04db0368e89403ba67a",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_04/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "36068e549885bae08dc8f1718e36fe2c94c69890d46fb7e3cbad8851b256aa54",
+      "key": "CST/2026/5/S04",
+      "marker_sha256": "610fedce40d06fab36d2fc494aea7773432d713fa81ec055f137f8e04a25866d",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_05/S04",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 2,
+      "target": "S05"
+    },
+    {
+      "checkpoint_sha256": "ce0bb93d32cc76a6a2b7a5f5fe83b3843000dfa506f28bb1c443784c9cfcbec6",
+      "key": "CST/42/1/S05",
+      "marker_sha256": "6b0b59d5f2bb0eab3c31ce7334079ee8589ee5fff7cf8db6b8c542efd6c7831a",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_01/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "d209a1f0c81bb0f29329b77769c40efe6c0d4557c40af9b1d65b35cf8f2dea74",
+      "key": "CST/42/2/S05",
+      "marker_sha256": "59fb39f1df93d2bf58a1b2baca0fb7aa3ab6fd8510a1c988b278eab071dc5c54",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_02/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "a2e0ae9212de4d21bf823add614b34199610a3c2bfd40dcdc001586e7828dc71",
+      "key": "CST/42/3/S05",
+      "marker_sha256": "bca7ac6963d9d92d31e229f44d2153cdc449b9bfb0f2803d3254575da4a42ce2",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_03/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "75de0389936dcb925633824b2982aa8f64358b85060c39e149832ce929d7db9d",
+      "key": "CST/42/4/S05",
+      "marker_sha256": "fbf113b57c66f85c28263e3514105cefef91a0be0fdf397b7fc71a6e4bca0721",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_04/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "87067749c1fdd13b72260cb2e7e542d655e75d09e3c8ef88e8e7df89bd05b424",
+      "key": "CST/42/5/S05",
+      "marker_sha256": "a28cffd3247c75f9327deee3000bab64fdf8a580e1739aaf3649e288def8f839",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_05/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "492dee2a73e7559fa5cdd06e8e3b8ee48c22d5a1e269097087ed1dbe22261e2c",
+      "key": "CST/123/1/S05",
+      "marker_sha256": "96ccf9f984a44657a05ec68c6934fb9b1988b6f36f7534dbd15183181536d7da",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_01/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "3ebe3fc5dd3fbf9e5f3d54c046d062541492702692958afce814371b84a13420",
+      "key": "CST/123/2/S05",
+      "marker_sha256": "f17ba6dd78069d0cb02068eec04c03c8ef2d2d188c77e2ed2943e2cd9282d2d2",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_02/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "2695d2cd5d3f8261343dde78236490e794b3df084fd8603c7b4f3b786a23cb50",
+      "key": "CST/123/3/S05",
+      "marker_sha256": "043af9149b89b06a3205c4ad7080d53d87ed8035c6a6241136b5a92a29f2634e",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_03/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "8176e10db8fb2e82f75c8a5e842323baaa8a79604909da46d7cf927049e08478",
+      "key": "CST/123/4/S05",
+      "marker_sha256": "38e4dadf0b61de32ba6c06fdd9dff7f94eec3d245828d94bc115bcc0e97e247f",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_04/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "04b43c1989629c6cc1e35bf1c841836a28128e769b252daf4d420930bc9fcaf7",
+      "key": "CST/123/5/S05",
+      "marker_sha256": "d195d69dda5b2c89330776bb23edcdfd8c071267d15ea2ab35a5d4f734a129d0",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_05/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "c57b4e22319a531fab810fc044c48162be4ffd4debdc99d03ee259da3558c7aa",
+      "key": "CST/2026/1/S05",
+      "marker_sha256": "b50af0c31725d907473c2db1add82949eb38e532aca3326050624064ca1b6f26",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_01/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "b33f19fc0a586d6b9c768b6d9d6052d7e1291a668a980e159399b69868179d07",
+      "key": "CST/2026/2/S05",
+      "marker_sha256": "e297d9b8df2859ac3f333686cb902e71d2f390d76449c64b2e1ed4ed0dbc1779",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_02/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "b1570459a3b18ae1779018f46a983e9e73b3c8f7392190ab25180a03aae4dd58",
+      "key": "CST/2026/3/S05",
+      "marker_sha256": "5bdc2c6700f1a58edc3c31253a680b47acde4bfcf33946c6438cc8d7c18970d1",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_03/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "ef1eee30ff252525eb438631a0107c8b7afde25855ca0c49c5007fbe630288a8",
+      "key": "CST/2026/4/S05",
+      "marker_sha256": "e06ec4f23f1bf48a4af4271222a5e29c5d35c4c39a83e8c7729a4e7598a90e61",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_04/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "42ffebbc54219ed8028186ed920a72b014703e7c62557a1fa8e13d6c7db0031a",
+      "key": "CST/2026/5/S05",
+      "marker_sha256": "d9ac0cdbe5db71a2285edc0760ff44dacc48fc7a76d63cf940cff5b86ccdf149",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_05/S05",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 3,
+      "target": "S06"
+    },
+    {
+      "checkpoint_sha256": "522dc3c15ca0f095e84f222aa0c2b3c6dcca42fb86fbf85945269ba1afd853e7",
+      "key": "CST/42/1/S06",
+      "marker_sha256": "21b7906c3bbb1c3c86f8be72fe90f7f7d3fa855366f882a0c5a3e01ff8675b00",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_01/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "e019c255b539fa652e181e793d95bc580aa0b7633bca2daf1ae8cefcb7d1d035",
+      "key": "CST/42/2/S06",
+      "marker_sha256": "1d71e4d75a9f092201cfa92d42a7d369df9c784ebd1b51fb6de3d428860e5181",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_02/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "7b5f5b47cf2a9ebd67231bf9c95efe4f882f8d8513a21102f6a68991a9d1368e",
+      "key": "CST/42/3/S06",
+      "marker_sha256": "4a14946900a362339594d8e8c1f4928869977b3d6ab4d347a637ad61a96b7612",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_03/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "1cfc487239595f5c15cdf149035e5a93cf5067c7154ef0c075df608ba098f17e",
+      "key": "CST/42/4/S06",
+      "marker_sha256": "ba85597eb001cd9ba4ba54205f109c2853cbaf67e52327e6b6bdb0fbbbacd12b",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_04/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "bfceffacb1d1c99aa0dbc8b2f7993d1d6f227121502f71c42b3674d8cba3f07b",
+      "key": "CST/42/5/S06",
+      "marker_sha256": "53b378ecfcebff71bf32a5bb1a3c7565f87d76973d5f798fbacc646734a94ce0",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0042/fold_05/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "a9496738a2cc1330d13a4507a9b4bf1c0b29d3bf1ce4bb79c472f5f7a6dfba19",
+      "key": "CST/123/1/S06",
+      "marker_sha256": "bca96f883b39c461bdab8ac57a0c45da6192ba699e2b76773b84bdfe5686685c",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_01/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "f889a5a5bf8a5f5105ebfbd5b1817c8d71b9c66acf082f5ffb53d873973c30c2",
+      "key": "CST/123/2/S06",
+      "marker_sha256": "f8c162a63759a66cf2a30714c4da05512310e1d2122b8eb04736cc695e645df0",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_02/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "125ee5f79d4ce92ec4e1423b1d8b59c8519caa80b7087caaa15badc25c92a3aa",
+      "key": "CST/123/3/S06",
+      "marker_sha256": "6d35f329858f88f8571255f088a8d0e407e83e8a5486216f04873d8cb85caa2b",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_03/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "a45b4c130ac9c9db59caf0ae0e4d44dc9e57f36728e6e359dcdae8bed327fec5",
+      "key": "CST/123/4/S06",
+      "marker_sha256": "5abac3188c0757bd6802ac2858cf46b85827cfd40d71494fee72ec50fb8e51c6",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_04/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "3b57efa3e15bd217dc986b07eb57c03939e1b89e11fcd4e029703c52fabf3573",
+      "key": "CST/123/5/S06",
+      "marker_sha256": "093580cbbc537845141d7a14301df2cbce7b3fbde02ac459432723edca5f8900",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_0123/fold_05/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "7469d9adad08aed8594428e0a869ebc1bfd22fbe26a3cdf2a7ca172aaa18d848",
+      "key": "CST/2026/1/S06",
+      "marker_sha256": "af6f85ef111364d2b2ce4cb611e60695a830a5cc2a2a02dc1d67e50ab2ca5781",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_01/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "03c7619363bc8314e06703ea833641bbb17d161757195e794fba9bb929bc287a",
+      "key": "CST/2026/2/S06",
+      "marker_sha256": "e3b35201d40d5cf180d8f1f96e83246c7e09bc68c80d3d4264a973e49cc426f0",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_02/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "a0ea90e9b011b04e7e1234ec26d9b110b9018c8df996d7dfa82319d364324707",
+      "key": "CST/2026/3/S06",
+      "marker_sha256": "6e39f42d522d9b39fd834df791e142e6996b7bf85e6b0ee8ced3ca5867db2463",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_03/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "f33e0aa543021c812a3fc1b447d3c791e1547a7445bb3dfe5ae04f0d02343294",
+      "key": "CST/2026/4/S06",
+      "marker_sha256": "eb5139dfd2fe4ca053c241725d57f0df53b76ac7773df2a8f3d1ffacccbc80e3",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_04/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    },
+    {
+      "checkpoint_sha256": "b4ef9997f3e7d788372e1ead9e361b00e31afc6fd52643b923296c96f1a62bfa",
+      "key": "CST/2026/5/S06",
+      "marker_sha256": "713b84aa436504201b2726b792f41f4b6a9845daec252de1c8ba60c91fb7748f",
+      "path": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/per_checkpoint/CST/seed_2026/fold_05/S06",
+      "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+      "stage": 4,
+      "target": "S07"
+    }
+  ],
+  "caution": "Retrospective diagnostic of the adopted configuration. The historical Study 8 locked primary was kd06_decay30, not the adopted recipe. Previously observed test data and archived pool/support content overlap limit independence. No selection is performed here.",
+  "counts": [
+    311,
+    311,
+    311,
+    311
+  ],
+  "figure": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/revision_P08_study8_replay_restricted_margins_v9/R4_Fig6_stepwise/PROVISIONAL_REVIEW_REQUIRED/full_cst_stepwise_identity_margin.png",
+  "reference_id": "68edbce163db9d6f1b4fd680827c1fa876e4cccb2264d3f4f51dc26738227feb",
+  "review_required": true,
+  "runtime": {
+    "allow_bounded_reproduction": false,
+    "collect_archive_drift": true,
+    "cst_test_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/study8_cst_refinement_test_v1",
+    "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+    "device": "cuda:0",
+    "fast_s8": true,
+    "protocol": "P08_v6_native_score_fusion_and_august_normalized_centroid_margin",
+    "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7",
+    "settings": {
+      "benchmark": false,
+      "cuda": "12.1",
+      "cudnn": 90100,
+      "cudnn_deterministic": false,
+      "cudnn_tf32": true,
+      "deterministic_algorithms": false,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "matmul_precision": "highest",
+      "matmul_tf32": false,
+      "threads": 1,
+      "torch": "2.5.1+cu121"
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "opencv": "5.0.0",
+      "pillow": "11.1.0",
+      "timm": "1.0.15",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121"
+    }
+  },
+  "script_sha256": "3df8aa7efa1092db7710c96a97c75ddfac3b682a4029382651011dce211faff7"
+}

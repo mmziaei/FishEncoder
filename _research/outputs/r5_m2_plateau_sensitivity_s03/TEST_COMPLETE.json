@@ -1,0 +1,20 @@
+{
+  "lock_sha256": "1f521f37e0a6a86cce05ff1d222a419bca2d4a52185396844743df1418f25bb1",
+  "n_rows": 2836,
+  "n_runs": 15,
+  "reports": {
+    "SUMMARY.md": "3d1214585d6f1478ec9d7bd496da8d85f6e1e24701b29c74b35888400d4c0bf3",
+    "all_temporal_epochs.csv": "837138db9fad0c26855ae3ea7b6faa07b681d7fcf4335633a1fe0703ce343c75",
+    "checkpoint_type_by_seed_fold.csv": "6ee9cfddd398843df75f2a136e19f440c0666fbb6920aa88cfa83a7facf2aa0e",
+    "checkpoint_type_summary.csv": "e7c151afc43e11fc074c12920591f41caf922462a134e4f8df65802525751805",
+    "native_metric_parity.csv": "adc8055bdef92650d4938b5f90308b4293af804134f7cbec47f21a111a3f497b",
+    "paired_contrasts.csv": "e20a9d79e0b2de0f779759b07e7bec9ed1e6220c1e268a10f2e523f6ac7d0a81",
+    "per_fold.csv": "8d61dee4972b786ff2b09a0d50fce117f5c954f462c39e46e14e44c7200ae19b",
+    "plateau_spread_by_seed_fold.csv": "34b9ff7ab704c2b75d61fc9b8483f8fa74cca6e2d2a728ee59e0ff1b5561e902",
+    "plateau_spread_summary.csv": "c36aece004a018097c5de505559c8702cb187fb8cf49b809c7587c9f2da6d7f9",
+    "temporal_map5_vs_epoch.png": "3f5e67d09a831d318f9c2ac81908f2d62dd9aeb9ced96a4a406d66224eb98dce",
+    "temporal_map5_vs_epoch.svg": "fe53dea06bc7b04de340b2dc60c3971201009ffcbfd2419350cb46a32905267a"
+  },
+  "results_zip_sha256": "c9a5a8037b8282c8026315b6f4c7139ebbadce5d8b442b3a2e904cf253678834",
+  "test_used_for_selection": false
+}

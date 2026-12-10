@@ -1,0 +1,37 @@
+{
+  "1": {
+    "scores": {
+      "s8_mixstyle_gem_bn": 85.91197131808086
+    },
+    "validation_map5_percent": 85.91197131808086,
+    "winner": "s8_mixstyle_gem_bn"
+  },
+  "2": {
+    "scores": {
+      "s8_mixstyle_gem_bn": 85.03741934325106
+    },
+    "validation_map5_percent": 85.03741934325106,
+    "winner": "s8_mixstyle_gem_bn"
+  },
+  "3": {
+    "scores": {
+      "s8_mixstyle_gem_bn": 85.31215053069336
+    },
+    "validation_map5_percent": 85.31215053069336,
+    "winner": "s8_mixstyle_gem_bn"
+  },
+  "4": {
+    "scores": {
+      "s8_mixstyle_gem_bn": 85.3377060823543
+    },
+    "validation_map5_percent": 85.3377060823543,
+    "winner": "s8_mixstyle_gem_bn"
+  },
+  "5": {
+    "scores": {
+      "s8_mixstyle_gem_bn": 88.75742503082941
+    },
+    "validation_map5_percent": 88.75742503082941,
+    "winner": "s8_mixstyle_gem_bn"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "display_seed": 42,
+  "distinct_fish": true,
+  "error_level": "individual image Rank-1",
+  "figure_height_mm_max": 170,
+  "figure_width_mm": 183,
+  "files": {
+    "FigS_failure_cases_93d.pdf": "b533e90a2f2df0ebc9c43ca619e418b5f27433abcdfe345cad4d2b596b77a295",
+    "FigS_failure_cases_93d.png": "94f58ba3a13657868ac6a62b8a86d0459af2b4c96c1fc2074ece7be40e2938e6",
+    "FigS_failure_cases_index.csv": "fca7dd97df6691d7f08a7957ffbf9d25844343551b3b0710e538a3d8f12e3d3e",
+    "Reviewer_failure_cases_93d.pdf": "06542da6667807d4c3303d152449265567d8d0388e11e2a77272d230045226c9",
+    "failure_category_counts.csv": "36b2ebc967fccae0f8bb900553a2fae2ed98fc4f2494cf59c2ddd483f0460be2",
+    "failure_examples_caption.tex": "70f59161be34df93a5e7529ceacb574b3bb5714265508a62545dcde106696408",
+    "selected_failure_cases_93d.csv": "9eb4d17ca691dd4281c814a11f5985741cbc874da3cc7d5f7759a4599aae203f"
+  },
+  "frame_geometry": {
+    "aspect_override": null,
+    "canvas_aspect": 2.7522935779816513,
+    "canvas_height_px": 327,
+    "canvas_width_px": 900,
+    "fit": "proportional contain with centered neutral padding; no crop or stretch; display only",
+    "maximum_original_aspect": 4.428571428571429,
+    "mean_original_aspect": 2.7552220519885022,
+    "median_original_aspect": 2.7532467532467533,
+    "minimum_original_aspect": 0.8079470198675497,
+    "n_roi_paths": 15550,
+    "padding_rgb": [
+      244,
+      246,
+      247
+    ],
+    "page_height_inches": 8.27,
+    "page_width_inches": 11.69,
+    "population": "all archived pool/support ROI path entries; each path counted once",
+    "requested_aspect": 2.7552220519885022
+  },
+  "gap_days": 93,
+  "main_cases": 4,
+  "main_near_zero_cases": 4,
+  "near_zero_threshold": 0.02,
+  "query_session": "S07",
+  "report_cases": 36,
+  "report_pages": 9,
+  "review_required": true,
+  "selection_margin": "cosine(normalized query centroid, correct normalized gallery centroid) minus maximum cosine to incorrect gallery centroid",
+  "source_session": "S04",
+  "status": "REVIEW_REQUIRED",
+  "synthetic": false
+}

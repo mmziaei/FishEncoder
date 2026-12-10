@@ -1,0 +1,13 @@
+{
+  "jobs": 12,
+  "workers": 2,
+  "threads": 1,
+  "eval_workers": 0,
+  "cache_gib": 3.0,
+  "gpu_index": 0,
+  "device": "cuda:0",
+  "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+  "out": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/reviewer_three_seeds_parallel",
+  "runner_sha256": "5632a276675f4e92f0549b408f7726856eab69123a9b44b290f478f1caa94985",
+  "launcher_sha256": "521f6b27c33a3cda5d7249119d3828e55ab78ca8629121dd5671f86d00ceee70"
+}

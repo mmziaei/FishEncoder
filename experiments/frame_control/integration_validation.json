@@ -1,0 +1,33 @@
+{
+  "status": "OPTIONAL_CONTROL_INTEGRATED_REAL_INFERENCE_PENDING",
+  "base_archive_sha256": "4995ed426800e54c6b5b7da66761be3e900f6367f188148deee1b11e652bdcf4",
+  "supplied_control_zip_sha256": "41326a115ba742aa461bb06a4c48112d7b6d92a8363b60cec25f6f3c520d7d3a",
+  "base_files": 1379,
+  "base_files_byte_identical": 1377,
+  "modified_existing_files": [
+    "README.md",
+    "experiments/README.md"
+  ],
+  "supplied_original_files_byte_identical": {
+    "run_automatic_frame_control.py": "8c43d1eebc890f2f6218939484b4d01099bcc770d0e7c5f99ced48b1a4c8decb",
+    "FRAME_CONTROL_README.md": "854a6d49bb4170659d90c89b0ac558fad4c2621dea5c9281441dd4a2eebc81a7",
+    "test_frame_control_synthetic.py": "2a248e4b17ac2f9598b5181701e48a69dbb815ae649d610b0074d8a0f61fc1ab"
+  },
+  "protected_original_sources_verified": 80,
+  "archived_evidence_files_verified": 1210,
+  "numerical_anchors_matched": 36,
+  "regenerated_reports_byte_identical": 107,
+  "python_files_syntax_checked": 87,
+  "previous_public_unit_tests_passed": 9,
+  "previous_native_unit_tests_passed": 8,
+  "new_control_unit_tests_passed": 6,
+  "supplied_synthetic_video_test_passed": true,
+  "real_original_control_inference_tested": false,
+  "original_control_assets_and_scored_outputs_included": false,
+  "no_training_performed": true,
+  "notes": [
+    "Two existing documentation files updated in full archive only. All other previous files unchanged.",
+    "The integration test uses mock detector and embedding outputs; actual native checkpoint loading and real GPU inference require original assets and dependencies.",
+    "The control has its own output directory and is not included in the archived numerical reproduction engine."
+  ]
+}

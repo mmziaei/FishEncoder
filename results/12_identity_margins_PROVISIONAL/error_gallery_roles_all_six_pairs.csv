@@ -1,0 +1,5 @@
+level,method,n_decisions,n_errors,wrong_to_train,wrong_to_validation,wrong_to_test,wrong_to_train_validation,share_wrong_to_train_validation_percent,share_wrong_to_train_percent,share_wrong_to_validation_percent,share_wrong_to_test_percent
+image,CST,27990,1397,626,391,380,1017,72.79885469,44.8103078,27.98854689,27.20114531
+image,PST,27990,2252,961,681,610,1642,72.91296625,42.6731794,30.23978686,27.08703375
+score_fused,CST,5598,202,97,48,57,145,71.78217822,48.01980198,23.76237624,28.21782178
+score_fused,PST,5598,360,150,113,97,263,73.05555556,41.66666667,31.38888889,26.94444444

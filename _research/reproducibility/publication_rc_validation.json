@@ -1,0 +1,47 @@
+{
+  "status": "RELEASE_CANDIDATE_WITH_OPEN_ITEMS",
+  "unchanged_staging_files_verified": 1334,
+  "protected_original_sources": 80,
+  "python_files_syntax_checked": 67,
+  "offline_anchor_checks": 36,
+  "collected_evidence_files": 1210,
+  "cpu_tests_passed": 8,
+  "regenerated_report_byte_differences": [],
+  "tensor_smoke": {
+    "status": "PASS",
+    "scope": "Synthetic runtime smoke; not a training or metric reproduction",
+    "device": "cpu",
+    "torch": "2.10.0+cpu",
+    "cuda": null,
+    "original_sources_verified": 80,
+    "candidate": "kd06_replay_mean_decay50",
+    "optimizer_steps": 0,
+    "real_test_queries": 0,
+    "kd_schedule": "PASS",
+    "native_kd_tensor_audit": {
+      "status": "PASS",
+      "checks": [
+        {
+          "amp": false,
+          "native_all_image_loss_gradient_exact": true,
+          "replay_mean_correct": true,
+          "no_current_embedding_kd_gradient": true,
+          "teacher_detached": true,
+          "empty_replay_zero": true
+        }
+      ],
+      "gradient_scope": "KD partial derivative at student embeddings; shared weights/BN still couple samples"
+    },
+    "combined_original_losses": "PASS",
+    "model_forward": "NOT RUN (tensor-only)",
+    "checkpoint_load": "NOT RUN"
+  },
+  "full_model_smoke": "NOT RUN: sandbox lacks timm and CUDA",
+  "real_checkpoint_smoke": "NOT RUN: original checkpoints not present",
+  "actual_dataset_audit": "NOT RUN: data not present",
+  "native_training_commands": "CLI mapping and path isolation tested; full GPU reruns not executed",
+  "detector": "POSTPONED",
+  "historical_sixway_numerical_outputs": "INTENTIONALLY EXCLUDED",
+  "provisional_margin_diagnostic": "RETAINED",
+  "training_performed": false
+}

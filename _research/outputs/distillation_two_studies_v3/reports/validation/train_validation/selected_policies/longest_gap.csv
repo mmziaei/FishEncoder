@@ -1,0 +1,13 @@
+variant,metric,elapsed_days,mean_delta_pp,median_delta_pp,wins,ties,losses,n,interpretation
+selected_any,image_mapr,93,1.983086989926568,1.6032258089511515,10,3,2,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_any,image_rank1,93,2.118450247482507,1.9354838709677296,9,3,3,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_any,mean_score_rank1,93,1.819423109745687,1.6129032258064484,10,4,1,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_kd,image_mapr,93,2.016993807811424,1.6032258089511515,11,0,4,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_kd,image_rank1,93,2.118450247482506,1.9354838709677296,10,1,4,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_kd,mean_score_rank1,93,1.4968424645843963,1.6129032258064484,10,2,3,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_any,image_mapr,93,0.5484633352431368,0.0,7,3,5,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_any,image_rank1,93,0.6560846560846566,0.0,7,3,5,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_any,mean_score_rank1,93,-0.22358764294248393,0.0,6,4,5,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_kd,image_mapr,93,0.40559595582387353,-0.09999997865769217,7,0,8,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_kd,image_rank1,93,0.7636115378050865,0.9677419354838719,9,1,5,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.
+selected_previous_kd,mean_score_rank1,93,-0.7612220515446353,0.0,7,1,7,15,Median is diagnostic; the predeclared mean remains primary. No cases removed.

@@ -1,0 +1,26 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Descriptive image characteristics of retained dorsal ROIs across recording sessions.
+Image-level measurements were averaged within each fish and session (10 ROI file entries per fish).
+Values are medians [first, third quartiles] across fish. Brightness, contrast, saturation,
+and stored ROI dimensions were measured before model preprocessing; sharpness was measured
+after bilinear resizing of grayscale ROIs to $128\times128$ pixels.
+These descriptive measures characterize combined appearance variation, not its individual causes.}
+\label{tab:supp_roi_session_statistics}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Characteristic & S1 & S2 & S3 & S4 & S5 \\
+\midrule
+Individuals & 311 & 311 & 311 & 311 & 311 \\
+ROI file entries & 3,110 & 3,110 & 3,110 & 3,110 & 3,110 \\
+Brightness (0--255) & \shortstack{92.1\\{}[81.4, 107.1]} & \shortstack{109.0\\{}[101.8, 117.6]} & \shortstack{120.6\\{}[106.2, 131.9]} & \shortstack{110.4\\{}[98.0, 119.9]} & \shortstack{116.3\\{}[102.6, 127.4]} \\
+Contrast (0--255) & \shortstack{22.1\\{}[19.4, 25.1]} & \shortstack{28.5\\{}[23.0, 33.7]} & \shortstack{32.5\\{}[26.0, 39.6]} & \shortstack{34.3\\{}[29.2, 39.8]} & \shortstack{36.8\\{}[29.9, 44.3]} \\
+Saturation (\%) & \shortstack{6.1\\{}[4.7, 8.7]} & \shortstack{11.1\\{}[8.8, 13.5]} & \shortstack{7.9\\{}[6.1, 9.5]} & \shortstack{8.7\\{}[7.0, 10.8]} & \shortstack{9.7\\{}[7.9, 11.9]} \\
+Sharpness (Laplacian var.) & \shortstack{163.1\\{}[108.4, 232.7]} & \shortstack{245.7\\{}[163.0, 340.0]} & \shortstack{403.8\\{}[288.2, 532.6]} & \shortstack{504.4\\{}[370.2, 641.2]} & \shortstack{578.1\\{}[407.5, 721.9]} \\
+Stored ROI width (px) & \shortstack{219.4\\{}[193.2, 251.2]} & \shortstack{217.0\\{}[195.1, 249.5]} & \shortstack{227.4\\{}[195.1, 260.6]} & \shortstack{245.4\\{}[224.1, 271.6]} & \shortstack{275.5\\{}[246.6, 312.0]} \\
+Stored ROI height (px) & \shortstack{84.0\\{}[73.9, 94.2]} & \shortstack{79.9\\{}[69.8, 89.8]} & \shortstack{84.5\\{}[72.8, 95.2]} & \shortstack{87.6\\{}[79.2, 97.3]} & \shortstack{99.6\\{}[88.0, 110.4]} \\
+\bottomrule
+\end{tabular}
+\end{table*}

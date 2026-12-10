@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "58ce37528bbe226e14f30ac88a6b39b75a4fb85ef5120e4b85e7dcd38268d293",
+  "key": {
+    "config_hash": "4fe11b89ede5a6ad39d71b0ae7f11b9cfc28516e88dd26b34cfe0b2e54eac684",
+    "dependencies": {
+      "replay_manifest_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "encoder": "s8_mixstyle_gem_bn",
+    "fold": 2,
+    "seed": 2026,
+    "source_session": "S06",
+    "study": "CST",
+    "variant": "joint_all"
+  }
+}

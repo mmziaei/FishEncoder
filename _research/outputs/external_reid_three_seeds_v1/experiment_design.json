@@ -1,0 +1,3476 @@
+{
+  "cache_gib": 1.0,
+  "data_digest": "22bfe536ff3264c882e7c9c97a648d29c52449354ff69b232c1b0ebef369dbbf",
+  "data_root": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/data",
+  "device": "cuda:0",
+  "eval_workers": 0,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "jobs": [
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_01/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_01/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_01/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_01/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_01/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_01/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_01/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_02/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_02/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_02/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_02/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_02/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_02/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_02/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_03/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_03/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_03/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_03/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_03/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_03/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_03/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_04/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_04/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_04/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_04/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_04/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_04/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_04/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_05/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_05/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_05/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_05/S03",
+      "seed": 42,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_05/S04",
+      "seed": 42,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_05/S05",
+      "seed": 42,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0042/fold_05/S06",
+      "seed": 42,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_01/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_01/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_01/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_01/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_01/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_01/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_01/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_02/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_02/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_02/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_02/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_02/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_02/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_02/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_03/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_03/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_03/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_03/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_03/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_03/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_03/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_04/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_04/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_04/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_04/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_04/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_04/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_04/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_05/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_05/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_05/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_05/S03",
+      "seed": 123,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_05/S04",
+      "seed": 123,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_05/S05",
+      "seed": 123,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_0123/fold_05/S06",
+      "seed": 123,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_01/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_01/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_01/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_01/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_01/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_01/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 1,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_01/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_02/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_02/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_02/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_02/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_02/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_02/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 2,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_02/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_03/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_03/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_03/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_03/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_03/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_03/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 3,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_03/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_04/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_04/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_04/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_04/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_04/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_04/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 4,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_04/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_05/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k4/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_05/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/bot_resnet50_k2/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_05/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s16_proto/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_05/S03",
+      "seed": 2026,
+      "source": "S03",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "pst",
+      "relative": "runs/pst/resnet50_s8_matched/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k4/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k4"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/bot_resnet50_k2/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "bot_resnet50_k2"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s16_proto/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s16_proto"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_05/S04",
+      "seed": 2026,
+      "source": "S04",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_05/S05",
+      "seed": 2026,
+      "source": "S05",
+      "variant": "resnet50_s8_matched"
+    },
+    {
+      "fold": 5,
+      "regime": "replay",
+      "relative": "runs/replay/resnet50_s8_matched/seed_2026/fold_05/S06",
+      "seed": 2026,
+      "source": "S06",
+      "variant": "resnet50_s8_matched"
+    }
+  ],
+  "native_hashes": {
+    "reviewer_eval_cache.py": "1912830e7258f31be6dedf56e2475c0b3f2f275fb08052158b26d6b5b9b5b47a",
+    "reviewer_reference.json": "e6818c58f3c970851aa36e670bdddf884165a273e07916fe0d3e9db227a440f7",
+    "reviewer_s8.py": "f572b3c7e4e140df78f8916f186266eb566fd27452e0be4dd86113e77b52110e",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/augmentations.py": "0df74069e8cba1bdcbfcfd34cefd55de0262eb68c75d8337b46c5c8590a73ac8",
+    "src/causal_identity_disjoint_temporal_cv_rankme.py": "bac538b9769dd677a6f43cba6bf1cb1c8f7807b96d612bcc2f7b052b44b66ce4",
+    "src/data.py": "7baa5ff5830323b6efdf51381f8dd15206757382db071c1e3991fd94b49399c8",
+    "src/encoder_ablation_identity_disjoint_cv_runner_allsessiontests.py": "5dd59cae9b2285cf9865665ac09ec28cb648c01f4e42bcc2fb8d8b57bd75622f",
+    "src/losses.py": "ec680a90b99b6aa3bbcac7dc4c6b4c3f80a7bbdac784e5b60c7e0a2c7952896c",
+    "src/main_baseline_identity_disjoint_temporal_cv_V6_full_gallery_test_valid_all.py": "fc71cbd45922f569d45314485421fb926de42e81023d2845058f87417fd24245",
+    "src/main_continual_identity_disjoint_temporal_cv_sixway_ablation_rerun.py": "e6414043ad9c5f507802c501f03c0928b5b43f930fe0bdd39e04ab4c722d933a",
+    "src/model.py": "7d072c7959b72746376ef5222335401f431222d8395fa18c7673d200de33d285",
+    "src/run_cst_sixway_ablation_identity_disjoint_temporal_cv_rerun.py": "a58bda76907c5640065cc1836de7afae88d3f9ce4eb35fb1658b5831d85b65fb",
+    "src/samplers.py": "850430e5dd299a4029a5bd37d426568a54dac1e26e60a5cab3f0f8f365c97ed7",
+    "src/utils.py": "c7259998d7a7cb765e9c799f874364554c72c5b6b85ce83c7f3a22b23e9b97ef"
+  },
+  "notes": "Official Luo BoT architecture and losses, adapted to the native fish training budget, transforms, validation and retrieval. K4 uses the upstream number of instances; K2 matches FishEncoder. No center loss or reranking, as in the upstream softmax_triplet recipe. S8 uses the official ResNet through layer2; S16 retains layer4 with last_stride=1. These controls do not isolate stride from depth or pretraining. PST and replay have different historical native schedules; comparisons within each regime are matched. All candidate comparisons are descriptive and predeclared; the manuscript replay-restricted KD reference was not Study 8's validation winner. Nominal paired fold t intervals average seeds and pairs before uncertainty; overlapping folds and recording sessions limit independence. Previously observed results are retrospective.",
+  "profile": "core",
+  "reference_provenance": {
+    "embedded_subset_sha256": "35244fa869a2ad84a719ab07ab070824cde5745287b6683de99556cbac1e68f4",
+    "encoder_three_seed_complete_results.zip:reports/test/raw.csv": "09411d0c943c7c320d30f6f4f0a6a0961736fa028a405e58985dd52f75894259",
+    "encoder_validation_winner": "s8_mixstyle_gem_bn",
+    "manuscript_replay_restricted_kd": "kd06_replay_mean_decay50",
+    "reference_rows": 600,
+    "source_archived_validation_lock_sha256": "73faaa4a136dccfb75c4b3f866a9728d717072ac63b5d147cfa97638faa76666",
+    "study8_test_results.zip:reports/test_with_archived_context/raw.csv": "b254a47ef46f5049bfc1422280c6ed0007d38462db6fb53f0af20f9437d5aef9",
+    "study8_validation_winner": "kd06_decay30"
+  },
+  "roles_hash": "131a82ca9914dcc1db1b7f00fb1fbc551d35136a0673e342ef9630bb40747e4e",
+  "runtime": {
+    "cuda": "12.1",
+    "cudnn": 90100,
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "versions": {
+      "numpy": "2.4.6",
+      "opencv": "5.0.0",
+      "pillow": "11.1.0",
+      "timm": "1.0.15",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121"
+    }
+  },
+  "script_sha256": "aab9b92d6e3816ea10970b51781e92d3a2a1f36475bc617b88fb74f7302dc103",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "selection": "same-session native checkpoint rule; strict temporal validation recorded, no architecture reselection; immutable lock before test",
+  "train_workers": 2,
+  "upstream": {
+    "commit": "3da7e6f03164a92e696cb6da059b1cd771b0346d",
+    "files": {
+      "configs/softmax_triplet.yml": "4c2559a6e82e62a36aafa391d1978fa89f9823abcbc93ea039321dfe707d32d5",
+      "layers/triplet_loss.py": "dde835dca373a63a34a9f61c93b3b3231e324a514a987b246c9b4b65efc390fc",
+      "modeling/backbones/resnet.py": "c644499ae139197a448cd4e5f66cc044c4d77057d9a91d30ab06d9b4fe8eab1e",
+      "modeling/backbones/resnet_ibn_a.py": "ccb256cafdc2393c8f71318b469f36dca52b03a8a4a842c62c701d0a63d351f4",
+      "modeling/backbones/senet.py": "d9ecdbe95391a955b8dff48a65f1c2c91f560d029bddbce095f3ce5f7d4c265b",
+      "modeling/baseline.py": "78234efb2613be8379fe61c7a48a4ec5e32a8e3c71cec4ba3655e9a82eec977c"
+    },
+    "url": "https://github.com/michuanhaohao/reid-strong-baseline.git",
+    "weights_sha256": "19c8e3572231adff6824a2da93fd67b5986919a2e65f8b6007eab4edee220097",
+    "weights_url": "https://download.pytorch.org/models/resnet50-19c8e357.pth"
+  },
+  "variants": {
+    "bot_resnet50_k2": {
+      "K": 2,
+      "P": 32,
+      "dim": 2048,
+      "head": "official",
+      "loss": "bot",
+      "stride": 16
+    },
+    "bot_resnet50_k4": {
+      "K": 4,
+      "P": 16,
+      "dim": 2048,
+      "head": "official",
+      "loss": "bot",
+      "stride": 16
+    },
+    "resnet50_s16_proto": {
+      "K": 2,
+      "P": 32,
+      "dim": 2048,
+      "head": "official",
+      "loss": "proto",
+      "stride": 16
+    },
+    "resnet50_s8_matched": {
+      "K": 2,
+      "P": 32,
+      "dim": 512,
+      "head": "matched",
+      "loss": "proto",
+      "stride": 8
+    }
+  },
+  "version": "1.0.0"
+}

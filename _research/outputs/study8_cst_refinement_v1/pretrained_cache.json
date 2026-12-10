@@ -1,0 +1,6 @@
+{
+  "action": "same pretrained model primed in parent; child HF_HUB_OFFLINE=1",
+  "backbone_tensor_sha256": "d08a495a9f580aa3b3c431ed6e8f941c04987d88fa7225e31a6eded08d85ba71",
+  "design_hash": "d09a2de96bb9dc7ffbddcfd6bf3b7f735faf50fca95637f69f1b13e7bd8dbb5d",
+  "model_name": "convnext_small.fb_in22k_ft_in1k"
+}

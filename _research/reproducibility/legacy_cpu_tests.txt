@@ -1,0 +1,10 @@
+test_complete_and_lock_selection (publication_legacy_tests.Reports.test_complete_and_lock_selection) ... ok
+test_missing_and_duplicate_rejected (publication_legacy_tests.Reports.test_missing_and_duplicate_rejected) ... ok
+test_reference (publication_legacy_tests.Reports.test_reference) ... ok
+test_resume (publication_legacy_tests.Reports.test_resume) ... ok
+test_runtime_early_exit (publication_legacy_tests.S8.test_runtime_early_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.098s
+
+OK

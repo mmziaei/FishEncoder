@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tmp
+*.log
+data/*
+!data/README.md
+results_regenerated/

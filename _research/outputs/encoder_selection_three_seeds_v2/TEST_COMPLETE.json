@@ -1,0 +1,8 @@
+{
+  "caution": "Retrospective fixed-validation comparison on the same longitudinal dataset; earlier tests have already been observed. Identity folds rotate, so a common selection across folds is not an independent nested outer-CV estimate. Only strict temporal validation selects the common encoder; all-candidate testing is descriptive/exploratory. Nominal paired 95% t intervals average seeds and pairs within folds (df=4); overlapping training folds and recording sessions limit independence; no adjustment for multiple comparisons.",
+  "n_forward_rows": 1200,
+  "n_rows": 1680,
+  "n_same_session_rows": 480,
+  "primary": "s8_mixstyle_gem_bn",
+  "selection_lock_sha256": "c6a747a2cf71aadc17ebb2c45104fce4857584591d5ed25575b97011f314bdb4"
+}

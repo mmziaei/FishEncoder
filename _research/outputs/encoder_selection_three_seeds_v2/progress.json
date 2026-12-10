@@ -1,0 +1,26 @@
+{
+  "active": [
+    {
+      "epoch": "300",
+      "fold": 5,
+      "log": "/home/dev/PycharmProjects/Fish_temporal_reidentification_rev2/outputs/encoder_selection_three_seeds_v2/logs/training/s8_fusion_gem_bn_s2026_S06_f5_1796230339439510484.log",
+      "seed": 2026,
+      "session": "S06",
+      "variant": "s8_fusion_gem_bn"
+    }
+  ],
+  "completed": 479,
+  "concurrency_cap": 12,
+  "phase": "training",
+  "queued": 0,
+  "resources": {
+    "gpu_free_gib": 75.814453125,
+    "gpu_total_gib": 80.0,
+    "gpu_util_percent": 0.0,
+    "ram_free_gib": 94.11569213867188,
+    "shm_free_gib": 61.40943145751953,
+    "uuid": "GPU-c77f6266-92a7-7d51-57df-c8240a591f55"
+  },
+  "retries": {},
+  "total": 480
+}

@@ -1,0 +1,1004 @@
+{
+  "cross_identity_or_session_duplicates": [],
+  "handling": "Data retained unchanged for matched comparison. Same-session overlap is a documented limitation; temporal identity-held-out metrics are primary.",
+  "n_cross_identity_or_session_duplicate_hashes": 0,
+  "n_images": 15550,
+  "n_pool_support_duplicate_hashes": 137,
+  "n_unique_hashes": 15285,
+  "pool_support_duplicates": [
+    {
+      "paths": [
+        "S03/pool/2410566/S03_2410566_09_roi.jpg",
+        "S03/pool/2410566/S03_2410566_10_roi.jpg",
+        "S03/support/2410566/S03_2410566_03_roi.jpg",
+        "S03/support/2410566/S03_2410566_08_roi.jpg"
+      ],
+      "sha256": "0db0e7ceaf12b4e562842a754b8aa0448f4e0dd87713c7f1ea03fba6efd13260"
+    },
+    {
+      "paths": [
+        "S03/pool/2410684/S03_2410684_05_roi.jpg",
+        "S03/support/2410684/S03_2410684_04_roi.jpg"
+      ],
+      "sha256": "be97daab329d7cb92d462c2cbc1b51d5f35fbb1e940228ad897f756cfd79caf5"
+    },
+    {
+      "paths": [
+        "S03/pool/2410738/S03_2410738_06_roi.jpg",
+        "S03/support/2410738/S03_2410738_08_roi.jpg"
+      ],
+      "sha256": "8149cdf0f88af5ba3d9c160a978d7547d25dce55074bd41cbdb040dc7f89ddcf"
+    },
+    {
+      "paths": [
+        "S03/pool/2410902/S03_2410902_04_roi.jpg",
+        "S03/support/2410902/S03_2410902_03_roi.jpg"
+      ],
+      "sha256": "9baa6c46298da37f09b2984ce8e4fa49eb809fb3c6782954b91958acac97270d"
+    },
+    {
+      "paths": [
+        "S03/pool/2410902/S03_2410902_08_roi.jpg",
+        "S03/support/2410902/S03_2410902_06_roi.jpg"
+      ],
+      "sha256": "bde18d4921d5655b7c65896badfde00988ae6d44d614e09431fbb324a32a570b"
+    },
+    {
+      "paths": [
+        "S03/pool/2410902/S03_2410902_09_roi.jpg",
+        "S03/support/2410902/S03_2410902_10_roi.jpg"
+      ],
+      "sha256": "8e13da6cc35bfd1b1f72390b6ab8be23cb77c2205fcc681dc647a74e4c353125"
+    },
+    {
+      "paths": [
+        "S03/pool/2410910/S03_2410910_01_roi.jpg",
+        "S03/support/2410910/S03_2410910_04_roi.jpg"
+      ],
+      "sha256": "112d2487463c3d42dead01d82e7791c7f4c4ed91d95b3524df2e85743daa3f45"
+    },
+    {
+      "paths": [
+        "S03/pool/2410936/S03_2410936_01_roi.jpg",
+        "S03/support/2410936/S03_2410936_07_roi.jpg"
+      ],
+      "sha256": "58e85e1d027e5dcdf94500ae313fdcc855e301630c141b4182f93d139c7a6cf8"
+    },
+    {
+      "paths": [
+        "S03/pool/2410948/S03_2410948_03_roi.jpg",
+        "S03/support/2410948/S03_2410948_01_roi.jpg"
+      ],
+      "sha256": "4e67031e39a1643b8c64cd0e5e05c3176850c31464750d9ff543f954d588f9d7"
+    },
+    {
+      "paths": [
+        "S03/pool/2410956/S03_2410956_05_roi.jpg",
+        "S03/support/2410956/S03_2410956_02_roi.jpg",
+        "S03/support/2410956/S03_2410956_07_roi.jpg"
+      ],
+      "sha256": "5e5ecde98ed336c17e02aaad10798c171170edaae96bcf06377e968770fe917b"
+    },
+    {
+      "paths": [
+        "S03/pool/2410956/S03_2410956_06_roi.jpg",
+        "S03/support/2410956/S03_2410956_04_roi.jpg"
+      ],
+      "sha256": "98909631e01a353822a3a83b7b1d84678bbeac249395171a57083b8d555b1d96"
+    },
+    {
+      "paths": [
+        "S03/pool/2410957/S03_2410957_03_roi.jpg",
+        "S03/support/2410957/S03_2410957_08_roi.jpg"
+      ],
+      "sha256": "5af8d3e27caa258606994fd7500c0c480639e665df08e462dd69ec283f425714"
+    },
+    {
+      "paths": [
+        "S03/pool/2410957/S03_2410957_07_roi.jpg",
+        "S03/support/2410957/S03_2410957_04_roi.jpg"
+      ],
+      "sha256": "e7a7cd41a15106eb89553a642a8580adc45bf913cf523a666bc678b6ba106a98"
+    },
+    {
+      "paths": [
+        "S03/pool/2410959/S03_2410959_07_roi.jpg",
+        "S03/support/2410959/S03_2410959_03_roi.jpg"
+      ],
+      "sha256": "573c06eea9e79e3ea73945e8c2673237b47cf1c94f745a6d87bb878964d437ac"
+    },
+    {
+      "paths": [
+        "S03/pool/2410960/S03_2410960_05_roi.jpg",
+        "S03/support/2410960/S03_2410960_02_roi.jpg"
+      ],
+      "sha256": "c1103d688a68800a2e1d23d829020def096d75b327d11cb5f7aa1e9fdd980752"
+    },
+    {
+      "paths": [
+        "S03/pool/2410962/S03_2410962_07_roi.jpg",
+        "S03/support/2410962/S03_2410962_08_roi.jpg"
+      ],
+      "sha256": "d8be8530232eb8b9fcc411cadd324cfdd94d4539930eb7ec73872454267d7a28"
+    },
+    {
+      "paths": [
+        "S03/pool/2410983/S03_2410983_06_roi.jpg",
+        "S03/support/2410983/S03_2410983_09_roi.jpg"
+      ],
+      "sha256": "3f6ea5eddf136fb0c6135077e636f97eebbf890d7ee69a90bb649c8e2b9134d2"
+    },
+    {
+      "paths": [
+        "S03/pool/2411225/S03_2411225_02_roi.jpg",
+        "S03/support/2411225/S03_2411225_09_roi.jpg"
+      ],
+      "sha256": "46482e9dc919504004f49f01e4f91bc315a1bb0f6e0b7b3f57aaa55142dd6f9d"
+    },
+    {
+      "paths": [
+        "S03/pool/2411254/S03_2411254_07_roi.jpg",
+        "S03/support/2411254/S03_2411254_09_roi.jpg"
+      ],
+      "sha256": "e7ce2915aa6f2219d927045c7e9c331201344853266a67ce0079c2aaac7c128b"
+    },
+    {
+      "paths": [
+        "S03/pool/2411426/S03_2411426_06_roi.jpg",
+        "S03/support/2411426/S03_2411426_01_roi.jpg"
+      ],
+      "sha256": "c77718f5a04ba63b6abc8a52161568e55074ce810be030c4ab307224f966bb64"
+    },
+    {
+      "paths": [
+        "S03/pool/2411458/S03_2411458_01_roi.jpg",
+        "S03/support/2411458/S03_2411458_06_roi.jpg"
+      ],
+      "sha256": "5b5c03218a46181cd809aef4f2b9d62952a46da47c79b52030b91bc94081be4b"
+    },
+    {
+      "paths": [
+        "S03/pool/2411504/S03_2411504_06_roi.jpg",
+        "S03/support/2411504/S03_2411504_07_roi.jpg"
+      ],
+      "sha256": "09a514f94729223ffd318228f6343206c9c9a01e66e7a240ee8f3738e570c137"
+    },
+    {
+      "paths": [
+        "S03/pool/2411530/S03_2411530_07_roi.jpg",
+        "S03/support/2411530/S03_2411530_05_roi.jpg"
+      ],
+      "sha256": "0cd1b4e06397bfb3f61004f591618735da6ec3b31095af5be0b504509f615029"
+    },
+    {
+      "paths": [
+        "S03/pool/2411531/S03_2411531_05_roi.jpg",
+        "S03/support/2411531/S03_2411531_10_roi.jpg"
+      ],
+      "sha256": "ec694e0c0447083335885a65225a53b26359564fff83a04f6199f34f059446af"
+    },
+    {
+      "paths": [
+        "S03/pool/2411805/S03_2411805_10_roi.jpg",
+        "S03/support/2411805/S03_2411805_09_roi.jpg"
+      ],
+      "sha256": "211c0f9e39050cad36ad17c1206b5f087c2140ae6e2cdacd1c7b5ed071e854c0"
+    },
+    {
+      "paths": [
+        "S03/pool/2411836/S03_2411836_08_roi.jpg",
+        "S03/support/2411836/S03_2411836_02_roi.jpg"
+      ],
+      "sha256": "98107381832a480743a8a6157b74a084bf52c2a0a3d6c4caf9ccf7b41a7419ae"
+    },
+    {
+      "paths": [
+        "S03/pool/2411884/S03_2411884_10_roi.jpg",
+        "S03/support/2411884/S03_2411884_04_roi.jpg"
+      ],
+      "sha256": "5164e64dd657557bfcb5365bf09304b402fede51866a6c5883a873a7fc0d0761"
+    },
+    {
+      "paths": [
+        "S03/pool/2411896/S03_2411896_06_roi.jpg",
+        "S03/support/2411896/S03_2411896_07_roi.jpg"
+      ],
+      "sha256": "e687514c6a394a637414514b13131d2c26c602d379be4a6b9a141ec389344538"
+    },
+    {
+      "paths": [
+        "S03/pool/2643102/S03_2643102_08_roi.jpg",
+        "S03/support/2643102/S03_2643102_04_roi.jpg"
+      ],
+      "sha256": "c76caf40ad67c9af345661002213a7841bddae68663d912515f2ef37ad90e0f9"
+    },
+    {
+      "paths": [
+        "S03/pool/2643110/S03_2643120_07_roi.jpg",
+        "S03/support/2643110/S03_2643120_06_roi.jpg"
+      ],
+      "sha256": "933b5d6ae4d271581fd29900fc8926deaa80154eb2c3076584fa36e73c5e549f"
+    },
+    {
+      "paths": [
+        "S03/pool/2643111/S03_2643111_01_roi.jpg",
+        "S03/support/2643111/S03_2643111_02_roi.jpg"
+      ],
+      "sha256": "78c8d517ece7f2790eeca22c32cc265ecdbf39c56891ea600c9d74d36932f8eb"
+    },
+    {
+      "paths": [
+        "S03/pool/2643155/S03_2643155_08_roi.jpg",
+        "S03/support/2643155/S03_2643155_05_roi.jpg"
+      ],
+      "sha256": "ffa1b5b5b1ff433ccc3ed41619c75af0efabf1d8f4d78f9980ff7afffc20e9d5"
+    },
+    {
+      "paths": [
+        "S03/pool/2643155/S03_2643155_09_roi.jpg",
+        "S03/support/2643155/S03_2643155_04_roi.jpg"
+      ],
+      "sha256": "41585f171644dd55f145b731aded4bb32a467530f6793026b31a00cd7eb4f74d"
+    },
+    {
+      "paths": [
+        "S03/pool/2643175/S03_2643175_01_roi.jpg",
+        "S03/support/2643175/S03_2643175_02_roi.jpg"
+      ],
+      "sha256": "24b36e8d7aa47726f42a1f4e84a3f8c29373aa2f0dfa949b1e59b024205db171"
+    },
+    {
+      "paths": [
+        "S03/pool/2643175/S03_2643175_09_roi.jpg",
+        "S03/support/2643175/S03_2643175_03_roi.jpg"
+      ],
+      "sha256": "d9e3404090867efa88167ee5e8ba6a5fa656ed161767c77408caeaeb0f8b001f"
+    },
+    {
+      "paths": [
+        "S03/pool/2643191/S03_2643191_01_roi.jpg",
+        "S03/support/2643191/S03_2643191_08_roi.jpg"
+      ],
+      "sha256": "9ac36e4a47b97d47ae66ffcbeba99c1dd571233bdbbd332939ffe8f27f74359a"
+    },
+    {
+      "paths": [
+        "S03/pool/2643452/S03_2643452_03_roi.jpg",
+        "S03/support/2643452/S03_2643452_02_roi.jpg"
+      ],
+      "sha256": "a74341f486c24ed6beba505e01337b558cdfda7f83c754f77ac64e4f36af17b7"
+    },
+    {
+      "paths": [
+        "S03/pool/2643470/S03_2643470_01_roi.jpg",
+        "S03/support/2643470/S03_2643470_09_roi.jpg"
+      ],
+      "sha256": "d70f11fa25e70c409e2c41ef0ebfeb3030ddabdee554ae76cd99e4cae84e1b1e"
+    },
+    {
+      "paths": [
+        "S03/pool/2643470/S03_2643470_02_roi.jpg",
+        "S03/pool/2643470/S03_2643470_04_roi.jpg",
+        "S03/support/2643470/S03_2643470_07_roi.jpg",
+        "S03/support/2643470/S03_2643470_08_roi.jpg"
+      ],
+      "sha256": "a3dce688fc75358fd10ca067802cc27380a8fb82db15c0c516d6014fccda7ce0"
+    },
+    {
+      "paths": [
+        "S03/pool/2643470/S03_2643470_03_roi.jpg",
+        "S03/pool/2643470/S03_2643470_06_roi.jpg",
+        "S03/support/2643470/S03_2643470_05_roi.jpg",
+        "S03/support/2643470/S03_2643470_10_roi.jpg"
+      ],
+      "sha256": "70861c31b19488739039d1b9f356bdb335780dd05591d4e41d757f7a14e5431a"
+    },
+    {
+      "paths": [
+        "S03/pool/4946614/S03_4946651_01_roi.jpg",
+        "S03/support/4946614/S03_4946651_02_roi.jpg"
+      ],
+      "sha256": "62c0f67e1d1bcdcccce28726ae76a4690c780277ace1feb75515894d0e96889f"
+    },
+    {
+      "paths": [
+        "S03/pool/4946614/S03_4946651_07_roi.jpg",
+        "S03/support/4946614/S03_4946651_09_roi.jpg"
+      ],
+      "sha256": "bcd9111360a91d5f9d44c95c31abf5296b5fb78252cb9e0803eb0df4dbdd1729"
+    },
+    {
+      "paths": [
+        "S03/pool/4946614/S03_4946651_08_roi.jpg",
+        "S03/support/4946614/S03_4946651_04_roi.jpg"
+      ],
+      "sha256": "75dbfe700c043d6f9313793d15f1eba36b6d8aba4f262db8f58a16e75902141a"
+    },
+    {
+      "paths": [
+        "S03/pool/4946616/S03_4946616_02_roi.jpg",
+        "S03/support/4946616/S03_4946616_04_roi.jpg"
+      ],
+      "sha256": "6707003b4bbbaa1ed02b5ad1af56307d5dc5066f4cce4901dada7461541216fb"
+    },
+    {
+      "paths": [
+        "S03/pool/4946616/S03_4946616_03_roi.jpg",
+        "S03/support/4946616/S03_4946616_01_roi.jpg"
+      ],
+      "sha256": "d066b3a189fade1bf487a9ecc78ad94c2166496a5e4c4a226108614e42bf1ce9"
+    },
+    {
+      "paths": [
+        "S03/pool/4946624/S03_4946624_10_roi.jpg",
+        "S03/support/4946624/S03_4946624_02_roi.jpg"
+      ],
+      "sha256": "49e642011dd93e4ce0dd39fd26b5557f3cb8eb3d1140c7de8d4dbd60a9b85c50"
+    },
+    {
+      "paths": [
+        "S03/pool/4946631/S03_4946631_01_roi.jpg",
+        "S03/support/4946631/S03_4946631_09_roi.jpg"
+      ],
+      "sha256": "c830bb0eb46cd4345b5b96449fcfc5ceda341332cf3c21fc848b2a1f65fce442"
+    },
+    {
+      "paths": [
+        "S03/pool/4946637/S03_4946622_06_roi.jpg",
+        "S03/support/4946637/S03_4946622_04_roi.jpg",
+        "S03/support/4946637/S03_4946622_08_roi.jpg"
+      ],
+      "sha256": "2f7c84608944ad431297afc9b00832b9861582421bb3198d7ee19ae4fc119964"
+    },
+    {
+      "paths": [
+        "S03/pool/4946661/S03_4946661_02_roi.jpg",
+        "S03/support/4946661/S03_4946661_10_roi.jpg"
+      ],
+      "sha256": "981c8bbffea495c4eeebc22c84a1529978f367a2c735fbef38e830e712e4f3ca"
+    },
+    {
+      "paths": [
+        "S03/pool/4946662/S03_4946672_01_roi.jpg",
+        "S03/support/4946662/S03_4946672_03_roi.jpg"
+      ],
+      "sha256": "096bbf21bfa604a87cfdcabd77dfb9930f450daeb228cab4fe86237ce14cda93"
+    },
+    {
+      "paths": [
+        "S03/pool/4946662/S03_4946672_09_roi.jpg",
+        "S03/support/4946662/S03_4946672_06_roi.jpg"
+      ],
+      "sha256": "d7c4f7297222ab2e1ab53d59c85b06646416a8d5a2a3f6d62ccc2e0621916101"
+    },
+    {
+      "paths": [
+        "S03/pool/4946669/S03_4946669_04_roi.jpg",
+        "S03/support/4946669/S03_4946669_02_roi.jpg"
+      ],
+      "sha256": "de993d94216d7221af1ff821222287ba0b977ef4e4f725b942780c70209f8233"
+    },
+    {
+      "paths": [
+        "S03/pool/4946697/S03_4946697_07_roi.jpg",
+        "S03/support/4946697/S03_4946697_10_roi.jpg"
+      ],
+      "sha256": "7919b501048046345353e9cd69a514fcab80b8a8c0da95495c862b7d5a4b3533"
+    },
+    {
+      "paths": [
+        "S03/pool/4946698/S03_4946698_02_roi.jpg",
+        "S03/support/4946698/S03_4946698_05_roi.jpg"
+      ],
+      "sha256": "c073d849634a307f6f4879a0c0c917a6aca95692638ab97e9d9cd20d70d766eb"
+    },
+    {
+      "paths": [
+        "S03/pool/4946807/S03_4946807_06_roi.jpg",
+        "S03/support/4946807/S03_4946807_08_roi.jpg"
+      ],
+      "sha256": "ebca72bbf1766c38229a088c6cf8befbd9c571c4c83b046b7e1a942b80a0a6ae"
+    },
+    {
+      "paths": [
+        "S03/pool/4946807/S03_4946807_07_roi.jpg",
+        "S03/support/4946807/S03_4946807_09_roi.jpg"
+      ],
+      "sha256": "f819ce1f02eb39c6342658e7249c22f325b589dafa9c3e7053fad20d47e5405e"
+    },
+    {
+      "paths": [
+        "S03/pool/4946827/S03_4946827_04_roi.jpg",
+        "S03/support/4946827/S03_4946827_08_roi.jpg"
+      ],
+      "sha256": "a35f59a448b85a580967f4c0341615c2811eb11b7e9cd21aa5ff925697f478b3"
+    },
+    {
+      "paths": [
+        "S03/pool/4946833/S03_4946833_07_roi.jpg",
+        "S03/support/4946833/S03_4946833_01_roi.jpg"
+      ],
+      "sha256": "28a04c16ad4d8265f2caa696941270595d9876bb02302482fd1f62542cefed64"
+    },
+    {
+      "paths": [
+        "S03/pool/4946850/S03_4946850_02_roi.jpg",
+        "S03/support/4946850/S03_4946850_06_roi.jpg"
+      ],
+      "sha256": "232b67de1f903f1bf44b13643b1d3f04181b5ae97f9b5ba8c75fb763d3df30be"
+    },
+    {
+      "paths": [
+        "S03/pool/4946871/S03_4946871_09_roi.jpg",
+        "S03/support/4946871/S03_4946871_03_roi.jpg"
+      ],
+      "sha256": "bc0203ee85d91c66275a0f39bc7f5c6fb1ce81bf4daf5d98fc60ac311c3ba38f"
+    },
+    {
+      "paths": [
+        "S03/pool/4946873/S03_4946873_04_roi.jpg",
+        "S03/support/4946873/S03_4946873_09_roi.jpg"
+      ],
+      "sha256": "7d7896df88c894a8eeed724905a27969b2a45f575226876da82537536861c40e"
+    },
+    {
+      "paths": [
+        "S03/pool/4946875/S03_4946875_01_roi.jpg",
+        "S03/support/4946875/S03_4946875_05_roi.jpg"
+      ],
+      "sha256": "c92c4cc8d963c8829caa309edf27968b4f77cb5fe0f5773a44e03e1c73b03c66"
+    },
+    {
+      "paths": [
+        "S03/pool/4946882/S03_4946882_05_roi.jpg",
+        "S03/support/4946882/S03_4946882_01_roi.jpg"
+      ],
+      "sha256": "01093b0bea465bae4dbc849e7af67a665ec28bc99126d1105d2229fd423ca402"
+    },
+    {
+      "paths": [
+        "S03/pool/4946887/S03_2410930_07_roi.jpg",
+        "S03/support/4946887/S03_2410930_06_roi.jpg"
+      ],
+      "sha256": "09169c0ac0861c72707420991c857385c5eb7803fcdd6a761f7105ec491af0bf"
+    },
+    {
+      "paths": [
+        "S03/pool/4946887/S03_2410930_10_roi.jpg",
+        "S03/support/4946887/S03_2410930_05_roi.jpg"
+      ],
+      "sha256": "d1c00e81012c21dabe6f0bacdf34d5633ca856cac1d13d94a47f4dc8fc22d00d"
+    },
+    {
+      "paths": [
+        "S03/pool/4946891/S03_4946891_04_roi.jpg",
+        "S03/support/4946891/S03_4946891_03_roi.jpg"
+      ],
+      "sha256": "e719ac7fdb65e17329b69afe96eca21b95512f021239f0587c6ef8f7750f2529"
+    },
+    {
+      "paths": [
+        "S03/pool/4946895/S03_4946895_03_roi.jpg",
+        "S03/support/4946895/S03_4946895_07_roi.jpg"
+      ],
+      "sha256": "89e02e47117d246c3d91e6287fc96e7ab39e3bf0d84a7969c447e1c312b9fde3"
+    },
+    {
+      "paths": [
+        "S04/pool/2410927/S04_2410927_06_roi.jpg",
+        "S04/support/2410927/S04_2410927_03_roi.jpg"
+      ],
+      "sha256": "5952590e4df0e3c0f2ddee032b973212f722a9a82a827cf8f2f61c7e4d3522d9"
+    },
+    {
+      "paths": [
+        "S04/pool/2410961/S04_2410961_05_roi.jpg",
+        "S04/support/2410961/S04_2410961_01_roi.jpg"
+      ],
+      "sha256": "082e170df436ad2e4cfa68b22fcd673ff9e46bc6fd6ff5eedbcfd8bccc262dad"
+    },
+    {
+      "paths": [
+        "S04/pool/2410984/S04_2410984_03_roi.jpg",
+        "S04/support/2410984/S04_2410984_01_roi.jpg"
+      ],
+      "sha256": "88fc28d8f584246295547a52cae026bf6bb82845079da82bce3116a2816837e0"
+    },
+    {
+      "paths": [
+        "S04/pool/2411833/S04_2411833_03_roi.jpg",
+        "S04/support/2411833/S04_2411833_08_roi.jpg"
+      ],
+      "sha256": "d8add25c4eb5737471521776a7fbf49a07d0880ba51ca84350f37b2dd3f598f0"
+    },
+    {
+      "paths": [
+        "S04/pool/2643190/S04_2643190_09_roi.jpg",
+        "S04/support/2643190/S04_2643190_07_roi.jpg"
+      ],
+      "sha256": "1b8fb4ae6d559b5576c9c4efe7a7a39f08c1e7de4016cc8145b61014af1fa8df"
+    },
+    {
+      "paths": [
+        "S04/pool/4946611/S04_4946611_04_roi.jpg",
+        "S04/support/4946611/S04_4946611_10_roi.jpg"
+      ],
+      "sha256": "8369edfc7aaf800fbf834200b66c0d62b41ac29469e8907218974b6d00957a3d"
+    },
+    {
+      "paths": [
+        "S04/pool/4946616/S04_4946616_02_roi.jpg",
+        "S04/support/4946616/S04_4946616_05_roi.jpg"
+      ],
+      "sha256": "6c591b66946cbbd21dd025daafc8b8738969d420a55953df7a94a5893d031cf7"
+    },
+    {
+      "paths": [
+        "S04/pool/4946617/S04_4946617_01_roi.jpg",
+        "S04/pool/4946617/S04_4946617_10_roi.jpg",
+        "S04/support/4946617/S04_4946617_02_roi.jpg"
+      ],
+      "sha256": "aad74d7020dbf4ac8105aef7920be193581dc082bfb0ccfc0e30e07bac09a5af"
+    },
+    {
+      "paths": [
+        "S04/pool/4946617/S04_4946617_04_roi.jpg",
+        "S04/support/4946617/S04_4946617_03_roi.jpg"
+      ],
+      "sha256": "9bd42ccc9f8dada7bc83bcf163b57c164b9cd691b2829d7078eff4a4fdfb6b4c"
+    },
+    {
+      "paths": [
+        "S04/pool/4946827/S04_4946827_01_roi.jpg",
+        "S04/support/4946827/S04_4946827_07_roi.jpg"
+      ],
+      "sha256": "34f392221c83a0a1758a86212ec675d8f58ddd1c8cb37cffd214be5a80ae2dcc"
+    },
+    {
+      "paths": [
+        "S05/pool/2410522/S05_2410522_04_roi.jpg",
+        "S05/support/2410522/S05_2410522_08_roi.jpg"
+      ],
+      "sha256": "6e078898302558eac115c8aa3e6d40ae4c84847c8eb5741db6aebd645046d71a"
+    },
+    {
+      "paths": [
+        "S05/pool/2410522/S05_2410522_07_roi.jpg",
+        "S05/support/2410522/S05_2410522_01_roi.jpg"
+      ],
+      "sha256": "7e279cc10906baa7240e39e942c38b2fe2baa3ab1653a6f3e605e994b5dc1e40"
+    },
+    {
+      "paths": [
+        "S05/pool/2410522/S05_2410522_09_roi.jpg",
+        "S05/support/2410522/S05_2410522_03_roi.jpg"
+      ],
+      "sha256": "fc462324bb4dc0147389443a21f13fe5bcb4da674647dba037963f5fcd9e655a"
+    },
+    {
+      "paths": [
+        "S05/pool/2410776/S05_2410776_03_roi.jpg",
+        "S05/pool/2410776/S05_2410776_04_roi.jpg",
+        "S05/pool/2410776/S05_2410776_06_roi.jpg",
+        "S05/support/2410776/S05_2410776_02_roi.jpg",
+        "S05/support/2410776/S05_2410776_10_roi.jpg"
+      ],
+      "sha256": "fa8f1c955d05239f54d7ce259814fc0a6db4ac518113d8b8eb86735d5a242c4f"
+    },
+    {
+      "paths": [
+        "S05/pool/2410912/S05_2410912_04_roi.jpg",
+        "S05/support/2410912/S05_2410912_08_roi.jpg"
+      ],
+      "sha256": "4ca7ffc221a2a04f5c0e6859c425f4eb52071c370c22f9d1fdf710fc96426435"
+    },
+    {
+      "paths": [
+        "S05/pool/2410977/S05_2410977_03_roi.jpg",
+        "S05/support/2410977/S05_2410977_05_roi.jpg"
+      ],
+      "sha256": "4d3873f53afaf2c517b9969f227619120ac44140695217d112c5dd8a874f70e4"
+    },
+    {
+      "paths": [
+        "S05/pool/2411410/S05_2411410_03_roi.jpg",
+        "S05/support/2411410/S05_2411410_09_roi.jpg"
+      ],
+      "sha256": "10f7c10525641fbfc969000f0112e9e1ef3a77c790c15127cfa5451382a84697"
+    },
+    {
+      "paths": [
+        "S05/pool/2411598/S05_2411598_08_roi.jpg",
+        "S05/support/2411598/S05_2411598_02_roi.jpg"
+      ],
+      "sha256": "cf4491388045ba83a738ce2ec9ab0736704853636d9c3cc8150c4805f2886787"
+    },
+    {
+      "paths": [
+        "S05/pool/2411772/S05_2411772_04_roi.jpg",
+        "S05/pool/2411772/S05_2411772_05_roi.jpg",
+        "S05/support/2411772/S05_2411772_06_roi.jpg"
+      ],
+      "sha256": "3604af8e0091ce443164e8fb8b0249920dc1b859531dcfbe937bef022638996a"
+    },
+    {
+      "paths": [
+        "S05/pool/2411805/S05_2411805_02_roi.jpg",
+        "S05/pool/2411805/S05_2411805_05_roi.jpg",
+        "S05/pool/2411805/S05_2411805_09_roi.jpg",
+        "S05/support/2411805/S05_2411805_01_roi.jpg",
+        "S05/support/2411805/S05_2411805_04_roi.jpg",
+        "S05/support/2411805/S05_2411805_08_roi.jpg"
+      ],
+      "sha256": "38ccfac4d48b47c61e498854726e781325c8ba97c08d8a02a5fa8c195b8e487f"
+    },
+    {
+      "paths": [
+        "S05/pool/2411805/S05_2411805_07_roi.jpg",
+        "S05/pool/2411805/S05_2411805_10_roi.jpg",
+        "S05/support/2411805/S05_2411805_06_roi.jpg"
+      ],
+      "sha256": "8535a1e69bc5c12c94198abb0d2ccc71859a535c148d65c8ef3af1eea678456b"
+    },
+    {
+      "paths": [
+        "S05/pool/2411836/S05_2411836_03_roi.jpg",
+        "S05/support/2411836/S05_2411836_04_roi.jpg",
+        "S05/support/2411836/S05_2411836_10_roi.jpg"
+      ],
+      "sha256": "e4b5ee050b0a0a1685a99d5880e5a452ee52d2da7f9eba925f16ff831eb08b95"
+    },
+    {
+      "paths": [
+        "S05/pool/2411836/S05_2411836_05_roi.jpg",
+        "S05/support/2411836/S05_2411836_02_roi.jpg"
+      ],
+      "sha256": "d199cfef48cbd14ca86b47d35e6780ebf1bd8437b58410d7d372386e87542fcb"
+    },
+    {
+      "paths": [
+        "S05/pool/2411836/S05_2411836_07_roi.jpg",
+        "S05/pool/2411836/S05_2411836_09_roi.jpg",
+        "S05/support/2411836/S05_2411836_08_roi.jpg"
+      ],
+      "sha256": "5ce77f0564c17561df9af29aec79c46346b87b3a13d6c4c8d379164a2442ecc8"
+    },
+    {
+      "paths": [
+        "S05/pool/2643134/S05_2643134_04_roi.jpg",
+        "S05/support/2643134/S05_2643134_09_roi.jpg"
+      ],
+      "sha256": "dcefa0abd72a6cad8c210c587f60f6c4919c5c5c871d3af5d48e443f62e35c7b"
+    },
+    {
+      "paths": [
+        "S05/pool/2643150/S05_2643150_04_roi.jpg",
+        "S05/pool/2643150/S05_2643150_07_roi.jpg",
+        "S05/pool/2643150/S05_2643150_10_roi.jpg",
+        "S05/support/2643150/S05_2643150_01_roi.jpg",
+        "S05/support/2643150/S05_2643150_03_roi.jpg",
+        "S05/support/2643150/S05_2643150_09_roi.jpg"
+      ],
+      "sha256": "594427222775a10150f525655b5a773efb8428b3779cdb26da85cb712a175db7"
+    },
+    {
+      "paths": [
+        "S05/pool/2643155/S05_2643155_04_roi.jpg",
+        "S05/pool/2643155/S05_2643155_08_roi.jpg",
+        "S05/support/2643155/S05_2643155_01_roi.jpg",
+        "S05/support/2643155/S05_2643155_02_roi.jpg"
+      ],
+      "sha256": "61d581ee456be48d30fcd07498e0636fd4d48aeed7e3a491950e64e3e8660dd2"
+    },
+    {
+      "paths": [
+        "S05/pool/2643445/S05_2643445_05_roi.jpg",
+        "S05/support/2643445/S05_2643445_06_roi.jpg"
+      ],
+      "sha256": "c536df0deb8da22b3f44fda6429d6ca4cbdfac6623563a887e75c091b957440c"
+    },
+    {
+      "paths": [
+        "S05/pool/2643460/S05_2643460_03_roi.jpg",
+        "S05/pool/2643460/S05_2643460_06_roi.jpg",
+        "S05/pool/2643460/S05_2643460_09_roi.jpg",
+        "S05/support/2643460/S05_2643460_05_roi.jpg",
+        "S05/support/2643460/S05_2643460_10_roi.jpg"
+      ],
+      "sha256": "584d07538de8a4bd5ebf0604ff3bfd23df761a2affc3b89e548bb05317ae0c46"
+    },
+    {
+      "paths": [
+        "S05/pool/4946601/S05_4946601_01_roi.jpg",
+        "S05/support/4946601/S05_4946601_03_roi.jpg",
+        "S05/support/4946601/S05_4946601_06_roi.jpg"
+      ],
+      "sha256": "b983bf67f00a4408ca9c02a5253d3d4b75bf432efc44a24f8aa4285b91976a38"
+    },
+    {
+      "paths": [
+        "S05/pool/4946601/S05_4946601_08_roi.jpg",
+        "S05/support/4946601/S05_4946601_04_roi.jpg"
+      ],
+      "sha256": "d42a6de353882d0c012195c92a05c5a67c7bcf3a0bcc61abeb61652df460523f"
+    },
+    {
+      "paths": [
+        "S05/pool/4946654/S05_4946654_03_roi.jpg",
+        "S05/support/4946654/S05_4946654_04_roi.jpg"
+      ],
+      "sha256": "1369f07ebe57951d64ef1a75287790bf6a2b44e1c5dad2f66e8d4c93f02c41fd"
+    },
+    {
+      "paths": [
+        "S05/pool/4946698/S05_4946698_02_roi.jpg",
+        "S05/support/4946698/S05_4946698_08_roi.jpg"
+      ],
+      "sha256": "570cb94a39d8eec26b0b0a8d2a8bbd4494ea2175bc9b19bfe9e252a2c19a1651"
+    },
+    {
+      "paths": [
+        "S05/pool/4946698/S05_4946698_05_roi.jpg",
+        "S05/support/4946698/S05_4946698_10_roi.jpg"
+      ],
+      "sha256": "5f112ef0ac0270e058847ab4b0833c6ed2478a5667eeabc66eddc466977c3248"
+    },
+    {
+      "paths": [
+        "S05/pool/4946826/S05_4946826_10_roi.jpg",
+        "S05/support/4946826/S05_4946826_07_roi.jpg"
+      ],
+      "sha256": "a87a698de257c4c8bba81200e281797272221b1b371c1d720ae351fe206825cc"
+    },
+    {
+      "paths": [
+        "S05/pool/4946864/S05_4946864_07_roi.jpg",
+        "S05/support/4946864/S05_4946864_01_roi.jpg"
+      ],
+      "sha256": "1e738c739d1d8bb29f7ed81f7e53ff66e2d799ef4a1889fe7147c0de263b5155"
+    },
+    {
+      "paths": [
+        "S05/pool/4946873/S05_4946873_06_roi.jpg",
+        "S05/support/4946873/S05_4946873_05_roi.jpg"
+      ],
+      "sha256": "13374ced1fd6c4dc7b25742efe4ac99e7484379eaf7b2c7c74a53ae3540dbd87"
+    },
+    {
+      "paths": [
+        "S05/pool/4946873/S05_4946873_09_roi.jpg",
+        "S05/support/4946873/S05_4946873_08_roi.jpg"
+      ],
+      "sha256": "98433f599dc08be697a0c823cbd37dc51c43b6fe879973c65caebdf85e2b5ded"
+    },
+    {
+      "paths": [
+        "S05/pool/4946873/S05_4946873_10_roi.jpg",
+        "S05/support/4946873/S05_4946873_03_roi.jpg"
+      ],
+      "sha256": "6bb97c98d032911164549aca103bcb8d03279e5f9b23782f7d839c06f816621e"
+    },
+    {
+      "paths": [
+        "S05/pool/4946889/S05_4946889_01_roi.jpg",
+        "S05/support/4946889/S05_4946889_04_roi.jpg"
+      ],
+      "sha256": "1470f8a059779190b233275e3af482c23af2c58b954a34f396e6811a281035b8"
+    },
+    {
+      "paths": [
+        "S05/pool/4946889/S05_4946889_06_roi.jpg",
+        "S05/pool/4946889/S05_4946889_10_roi.jpg",
+        "S05/support/4946889/S05_4946889_05_roi.jpg"
+      ],
+      "sha256": "1d9fa53d7ff0c243980181f3e2ef1d3f8e1a7caad661a45b52c59dba246f90e5"
+    },
+    {
+      "paths": [
+        "S05/pool/4946889/S05_4946889_07_roi.jpg",
+        "S05/support/4946889/S05_4946889_02_roi.jpg"
+      ],
+      "sha256": "677f97eb0254a5ef1c7eef6d4733e4423ea568071dcb5465c83b4f154bfce709"
+    },
+    {
+      "paths": [
+        "S05/pool/4946895/S05_4946895_01_roi.jpg",
+        "S05/pool/4946895/S05_4946895_03_roi.jpg",
+        "S05/support/4946895/S05_4946895_02_roi.jpg",
+        "S05/support/4946895/S05_4946895_08_roi.jpg"
+      ],
+      "sha256": "90933b1b0a5f871516034897a63b20a4b4c5096a60d1cdc8f9b422728a8440b1"
+    },
+    {
+      "paths": [
+        "S05/pool/4946898/S05_4946898_03_roi.jpg",
+        "S05/support/4946898/S05_4946898_01_roi.jpg"
+      ],
+      "sha256": "cba1db4c75aa85cfaa0d4d6582ef89ead718410cc38dd410280b8cf30021215b"
+    },
+    {
+      "paths": [
+        "S05/pool/4946898/S05_4946898_06_roi.jpg",
+        "S05/support/4946898/S05_4946898_05_roi.jpg"
+      ],
+      "sha256": "eea8a66cccaf5336c473b1557818f68782bc0e577298a27e59b0c193df7262fe"
+    },
+    {
+      "paths": [
+        "S05/pool/4946898/S05_4946898_08_roi.jpg",
+        "S05/support/4946898/S05_4946898_07_roi.jpg"
+      ],
+      "sha256": "5656822b3568817ba2b15d8f1b5bc9cb17170a8cc9bddb0decb441dd9293a494"
+    },
+    {
+      "paths": [
+        "S05/pool/5076007/S05_2643143_09_roi.jpg",
+        "S05/support/5076007/S05_2643143_10_roi.jpg"
+      ],
+      "sha256": "7ddec50998cf0e022279fe15a05ff02a9f874f3ff62ab6ba7f1fe296707951f4"
+    },
+    {
+      "paths": [
+        "S06/pool/2410940/S06_2410940_09_roi.jpg",
+        "S06/support/2410940/S06_2410940_05_roi.jpg"
+      ],
+      "sha256": "6fd5b55b4b63de580a6bc72d6fbbc3ffa516fd79d2d2d8ea5784c8e66098b096"
+    },
+    {
+      "paths": [
+        "S06/pool/2410974/S06_2410974_02_roi.jpg",
+        "S06/support/2410974/S06_2410974_04_roi.jpg"
+      ],
+      "sha256": "cc350001d752ed8294a18e7d20de25fe03e0e808315c8b2dc302966539130520"
+    },
+    {
+      "paths": [
+        "S06/pool/2411000/S06_2411567_01_roi.jpg",
+        "S06/support/2411000/S06_2411567_07_roi.jpg"
+      ],
+      "sha256": "9cb7229ffccc31648093ec4e983d05b1af8964bb97cd6f0910cce9b2556dee9f"
+    },
+    {
+      "paths": [
+        "S06/pool/2411225/S06_2411225_10_roi.jpg",
+        "S06/support/2411225/S06_2411225_01_roi.jpg"
+      ],
+      "sha256": "878760c48de969f095e946e0eb037c885d3b38437640b114afa49081d2f767ad"
+    },
+    {
+      "paths": [
+        "S06/pool/2411531/S06_2411531_05_roi.jpg",
+        "S06/support/2411531/S06_2411531_07_roi.jpg"
+      ],
+      "sha256": "74ee7b6f7ff88678a97dffc6cd398aa1f0570e97f4020d6483f953e34be9d811"
+    },
+    {
+      "paths": [
+        "S06/pool/2643167/S06_2643167_02_roi.jpg",
+        "S06/support/2643167/S06_2643167_10_roi.jpg"
+      ],
+      "sha256": "16df8f9df3e69e52e0e4c2fef4ad91819a4937cc8c1ef50955ba91b46ca7aba5"
+    },
+    {
+      "paths": [
+        "S06/pool/2643406/S06_2643406_05_roi.jpg",
+        "S06/support/2643406/S06_2643406_01_roi.jpg"
+      ],
+      "sha256": "f9b71ae6e9b7d3ba86328ec86c6866ecbb28a4b3b809777764d8ffa157e9ba11"
+    },
+    {
+      "paths": [
+        "S06/pool/4946606/S06_4946606_04_roi.jpg",
+        "S06/support/4946606/S06_4946606_02_roi.jpg"
+      ],
+      "sha256": "8ae33e0fa838791b54b3f9e7d23a4ff2fa781a88d662094dc28d7e29b6438063"
+    },
+    {
+      "paths": [
+        "S06/pool/4946643/S06_4946643_02_roi.jpg",
+        "S06/support/4946643/S06_4946643_07_roi.jpg"
+      ],
+      "sha256": "5669629dc86443e3e4ed34430a911c934fae16e12225859650e3d8e5dc1b9e7f"
+    },
+    {
+      "paths": [
+        "S07/pool/2410592/S07_2410592_03_roi.jpg",
+        "S07/support/2410592/S07_2410592_07_roi.jpg"
+      ],
+      "sha256": "e1c22a9ead23ff9295a574944eac8a05aa92e0355c9615d25e6f65aa3c44354f"
+    },
+    {
+      "paths": [
+        "S07/pool/2410684/S07_2410684_10_roi.jpg",
+        "S07/support/2410684/S07_2410684_06_roi.jpg"
+      ],
+      "sha256": "f0b8989faff26ccb268c53443430ea488c80bdb68c60c31d0120ac73ccfa4953"
+    },
+    {
+      "paths": [
+        "S07/pool/2410986/S07_2410986_02_roi.jpg",
+        "S07/support/2410986/S07_2410986_05_roi.jpg"
+      ],
+      "sha256": "bc100f9c8b0c914e3ba22112826b9de67763c87f1c34813abfce8793de9beb5d"
+    },
+    {
+      "paths": [
+        "S07/pool/2410994/S07_2410994_01_roi.jpg",
+        "S07/pool/2410994/S07_2410994_02_roi.jpg",
+        "S07/support/2410994/S07_2410994_06_roi.jpg"
+      ],
+      "sha256": "2983df445a61866dfdd587f4b3b90a5fd3953fa4dce5782906500d5c8a7eeef7"
+    },
+    {
+      "paths": [
+        "S07/pool/4946606/S07_4946606_04_roi.jpg",
+        "S07/support/4946606/S07_4946606_08_roi.jpg"
+      ],
+      "sha256": "a2f71b3a0d12f2494712427356760969374b459bb775bae12c62a9d10f89c6ba"
+    },
+    {
+      "paths": [
+        "S07/pool/4946606/S07_4946606_07_roi.jpg",
+        "S07/support/4946606/S07_4946606_03_roi.jpg",
+        "S07/support/4946606/S07_4946606_09_roi.jpg"
+      ],
+      "sha256": "91d9c18478077cc9eeecbe66ee6961a83da5e49168f64d76793c3a952a594013"
+    },
+    {
+      "paths": [
+        "S07/pool/4946606/S07_4946606_10_roi.jpg",
+        "S07/support/4946606/S07_4946606_06_roi.jpg"
+      ],
+      "sha256": "286fbf98977bfb9f71dbac1a5f14272fd669d543aed789b530327ef311a5bf2b"
+    },
+    {
+      "paths": [
+        "S07/pool/4946640/S07_4946640_04_roi.jpg",
+        "S07/support/4946640/S07_4946640_06_roi.jpg"
+      ],
+      "sha256": "2c38e753f75f73d90d35047c37f802d2d718dafe654ce122888790e6af005d2e"
+    },
+    {
+      "paths": [
+        "S07/pool/4946648/S07_4946648_04_roi.jpg",
+        "S07/support/4946648/S07_4946648_02_roi.jpg"
+      ],
+      "sha256": "67c65194fb5c60761d7e366f811464998996c35a48c48a6cfb95e36906ae118f"
+    },
+    {
+      "paths": [
+        "S07/pool/4946816/S07_4946816_09_roi.jpg",
+        "S07/support/4946816/S07_4946816_03_roi.jpg"
+      ],
+      "sha256": "0078f9c13b367d90cabadabef3b79f9f00d99abbf4915e6755dc0d239cbeca40"
+    },
+    {
+      "paths": [
+        "S07/pool/4946833/S07_4946833_04_roi.jpg",
+        "S07/support/4946833/S07_4946833_02_roi.jpg"
+      ],
+      "sha256": "4c4b0cda7e9a4e4d687ca64a5c07edeb17bbd1edfd1b27b74617254e9723499f"
+    },
+    {
+      "paths": [
+        "S07/pool/4946833/S07_4946833_05_roi.jpg",
+        "S07/support/4946833/S07_4946833_06_roi.jpg"
+      ],
+      "sha256": "1dcdf6fed43456707f55b6a7d3d0509d64e4ccf1b0671568fb27d69290eb7aa8"
+    },
+    {
+      "paths": [
+        "S07/pool/4946834/S07_4946834_07_roi.jpg",
+        "S07/support/4946834/S07_4946834_10_roi.jpg"
+      ],
+      "sha256": "054d7b3b2f22888b539a5cc75b948592ac1cc2277bf14fad49e594f78bb9aece"
+    },
+    {
+      "paths": [
+        "S07/pool/4946898/S07_4946898_10_roi.jpg",
+        "S07/support/4946898/S07_4946898_03_roi.jpg"
+      ],
+      "sha256": "92d133ceec689d968a48ecbfef9cc350672117e23a5c1f3f598b4a5a146b7023"
+    }
+  ]
+}

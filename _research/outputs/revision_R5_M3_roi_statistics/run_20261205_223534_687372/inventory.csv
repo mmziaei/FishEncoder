@@ -1,0 +1,11 @@
+session,dataset_session,subset,identity_folders,image_files
+S1,S03,pool,311,1555
+S1,S03,support,311,1555
+S2,S04,pool,311,1555
+S2,S04,support,311,1555
+S3,S05,pool,311,1555
+S3,S05,support,311,1555
+S4,S06,pool,311,1555
+S4,S06,support,311,1555
+S5,S07,pool,311,1555
+S5,S07,support,311,1555

@@ -1,0 +1,446 @@
+{
+  "archived_test_results_previously_observed": true,
+  "checkpoint_policy": "native archived rule",
+  "checkpoints": {
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S04/best_checkpoint.pt": "75050f0b71a267e8ead89acdf91831b73e1125113f90cb16f88326edcb6da4c9",
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S05/best_checkpoint.pt": "a7977d8b65fde57b995545dc5a984f35b4611f50888df28b782e7612f7c1753f",
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S06/best_checkpoint.pt": "371ef7b0d0ea4121f6881847a0184a8a72bffdeac0f760b8ab2ee2fffa411bd6",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S04/best_checkpoint.pt": "709c0fa0818f5caa41f68fcd2fb83df4daffad47536e2c7f1bab8981499cc6c3",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S05/best_checkpoint.pt": "74329e4be5d982b9d397135bc38450f4e7ca6e7a308a7fe31cdd3543275f01f6",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S06/best_checkpoint.pt": "fca2b772a3bc261282ca75637558c7d938a9ded456a6fdcd34579620f015aad9",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S04/best_checkpoint.pt": "c61f8781d4c332e9018eb34f4b2251cbe09b2bfa667425238b68ffd8ff50d290",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S05/best_checkpoint.pt": "0439c035b81f5ff0b872f60e515fd744a542c7c61ce57f9b16c18171bf44bff4",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S06/best_checkpoint.pt": "bb0cc6ba73617b27c8f12a21ee2de24f285c1af0d162789b94e69943a09f16f9",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S04/best_checkpoint.pt": "e6ac439e2bc7655373611506c56adf3437513c8736da8e03d49dbb410030266f",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S05/best_checkpoint.pt": "de190d2825d4dbe3f7beb8e3dafe97de993fb70be0bf9b9ca696af1c94ccc587",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S06/best_checkpoint.pt": "aec0503cce57bf892c56f09c05309d5e671fdc4c04ebab5cefd924c9416b69e7",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S04/best_checkpoint.pt": "c4768b721cc421ec83f69de218ba44640dfdd38bb57a8ed365b4af733796cca5",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S05/best_checkpoint.pt": "9610c48713d63c427b21bc2b9204827586501199459db126c29fa837caee355b",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S06/best_checkpoint.pt": "29a87404b3d8f090ab6771f38bbbfbdbfa5a028ed6ef6c85fbb047de00478db8",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S04/best_checkpoint.pt": "9abfeffe6cfaa4476315eca52595e7ff17a68ccef54907316f9bf0e9707a6223",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S05/best_checkpoint.pt": "4264f09eae82fe6970ccf8167f38a0c189dfd134be71dd2b303c4b06e07fdd74",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S06/best_checkpoint.pt": "0a80d08fdc848be5afbf688acabae7e2e1e64a852210736a632fd99f91fd0ed5",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S04/best_checkpoint.pt": "c26a487ca2ab1c7c198e622020ce0d99b667d1534221e62ce83f218b824d9d33",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S05/best_checkpoint.pt": "270ea7bae1a3ecdb787d4d64559ce155a8625a9554f7ff6d2f4c36c4f3221624",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S06/best_checkpoint.pt": "42fb82d20dda39f6601aa96350f92c277e272ac2dcbabc040fa13df2db0ea60d",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S04/best_checkpoint.pt": "07c8fd726092bb2216867ad9656ff5db792f60695834fc73435aebf2ef8553a0",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S05/best_checkpoint.pt": "6b25edefff6ac586f2328f734132fad5dd4dbff13f983ff880d81f27080df5df",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S06/best_checkpoint.pt": "4f59e269b45a7649d58f9c948e594fd7e72edf8a7e0699ac6d32cbdedf6923cb",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S04/best_checkpoint.pt": "ecdc8efff762dfcfbfc1cadbcb640ac392ef051fb7482fd8725be1fe818b5d90",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S05/best_checkpoint.pt": "3683a1b3d1657025d651acb9b0a1679e6d9f075483a671261f080da766c3ff42",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S06/best_checkpoint.pt": "7d712911de761154ea9aae63b564f212169360b84cca594861047d3092157713",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S04/best_checkpoint.pt": "c171e1e9628fa514a1d9a526ffab6aa21057a47b891c5f4847f3369c61789556",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S05/best_checkpoint.pt": "fb6a551caf054601f0e3202eebfac98d8a7f774b08b83f437195af53143174af",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S06/best_checkpoint.pt": "753ae79049a1aaa21013543fc2c96be0bc23ab04798c60a65e6a04b0a5977711",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S04/best_checkpoint.pt": "341e6f5650c1a24c655469d607832c27fc71f3d7b9cbd5e20a396841c3cc5853",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S05/best_checkpoint.pt": "ea7c33fa0064260db354345b6d89c782253a73b712fae6af5ca1539ff12cf097",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S06/best_checkpoint.pt": "865ddf68a41169b3f3ece9a05ce6a1f5e22c94bcb6f0321602e0be30f24a183c",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S04/best_checkpoint.pt": "367649272410b3e3d32d04dd08ff235b64e889b0c74e810bfacee2e39d41d8cb",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S05/best_checkpoint.pt": "fc371bd45301efd41f38267ac553aaac2a09c4716a1b380922c40b788f07c9cc",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S06/best_checkpoint.pt": "2061b8bdd25705d5ee9e09729ae35adf5c2b218d3e498f5d09646170cd090a7d",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S04/best_checkpoint.pt": "b41eaa2ff5d026c2123504ea1f6fa4faa10b351094ccfd37287c70686dba3988",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S05/best_checkpoint.pt": "88a3b43c9baee5bbd9b642822b9991e6250cb34ee57a02ccd84ab3dadc30a7d7",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S06/best_checkpoint.pt": "ecabdfb900e795d1e277312a77f2512126d51962bb0f4811610aeba49d33a426",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S04/best_checkpoint.pt": "24b35dca7905a86a5a8f6059033caf24663fca08c9176621209aadd6e2829f4e",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S05/best_checkpoint.pt": "4eb342e4467ddb5bcafeecea1690ea085bbda62242800a9816c4eb48e9713ae9",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S06/best_checkpoint.pt": "f6c37e06d51b0f83eacc651b24314cad1b660942fc26860a9ddbb0e6f613eec0",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S04/best_checkpoint.pt": "e30829be2bd92cfc27f4dfd0edf7fd1daa611eedebb24c663afa3b09d046bcae",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S05/best_checkpoint.pt": "3a5d9b51f9c18087b6a53a738a464d8d1a4ec7d55d4ceb87e98af8e7288832e0",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S06/best_checkpoint.pt": "a3210e36d33def60eed312f95979b17646065e8957b47deebd58eb0d28c583c2",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S04/best_checkpoint.pt": "95665b4404653923cf95c7d738fdd24411606df3530e6eaf9539797b550c8487",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S05/best_checkpoint.pt": "e2c9ca6fbd9a0e5a6e9877a0ae88bdb7b064ee4b83c4d8f9d33865fe80382836",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S06/best_checkpoint.pt": "371192a35812b2c49662bb9f385696682f2048955987a8bd9a9b9d4eac36627c",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S04/best_checkpoint.pt": "7673b683b29c98012788c0784ebf704650de747843dbfe2e4fbe8f028e09d97a",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S05/best_checkpoint.pt": "57d0045514383c54544c8d7e9b223c37fbcbfc9bd859f30a3cc1421bd9d98f0c",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S06/best_checkpoint.pt": "ac1fd519eaf82c5a1d4b5876b60cf72c875b98a0c07f29e1d29f3d59363abf4e",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S04/best_checkpoint.pt": "af51cf3752cdc4a084de72323a5c84815bcce03d875cbba1aa2a4d66ccc32829",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S05/best_checkpoint.pt": "3b8f982495847befc6a5a1805b17e31c4c730cf617e01c1cc26d3671175c8513",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S06/best_checkpoint.pt": "87296d81bddd85eb8e593493e21853f39eea65164b6b8a39657ce1aa7f9039aa",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S04/best_checkpoint.pt": "36e1c15eca12eb8af68579a816533921f6183a62de8fcfa2a3989e1b7735a008",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S05/best_checkpoint.pt": "c09946d3c5e52864d9959dd1d17ddf2b5db780024562f3b59828de0d04db204e",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S06/best_checkpoint.pt": "386c03420ee860280df68743a9a64703fd4de04f5afd77c1ecc737f93f31d6ba",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S04/best_checkpoint.pt": "6709513a69cd6f34e4b21dd1d7d4bc002f3ae74662f10e9bed0514382bbdf5ff",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S05/best_checkpoint.pt": "b5a16f7ab4d6ce9e5ba31c083a684d295f20edf024ffeb251b10015fadabd3de",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S06/best_checkpoint.pt": "c5c5e9b03c7979505782fa8f999ba14faca04e1f44b6d4723de328b630565ecb",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S04/best_checkpoint.pt": "d273a7f5be8067aaa8ea2f9926a126671135c71220af3b00ec368f7830a2fbb1",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S05/best_checkpoint.pt": "6f3831413e1ae7a9c87bf97dbf5976f005328a0bd09869606b127d06d6bceefa",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S06/best_checkpoint.pt": "a5631fafbe1881f41528ca63e573c50063681cddd670b62bc5f519afc6961b80",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S04/best_checkpoint.pt": "e0e7429dc1b18fd6e20bc89210192361869b200de8548acf3fd4498b8fc2b44b",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S05/best_checkpoint.pt": "8de3adf4d8525092c3bd9e287c7b439146bc886d836fa5b7d4107cfaf79804da",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S06/best_checkpoint.pt": "ac8008568b6bdb40073727c1cea436df99ae78578e5abaaf832ce7feea91394f",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S04/best_checkpoint.pt": "3f1303db47fa08051925d11acdad99b878e3d1ffa617ae30fafe492867d8bd87",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S05/best_checkpoint.pt": "da549c09558b474d8e3d406224e59c01cddf4bbf697adc208b0986cdb37020b0",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S06/best_checkpoint.pt": "c2c9043d8523054f46c893b4bd2df9d4e06b9c06aede890bb933c6d96fce4f42",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S04/best_checkpoint.pt": "d4ff6f787f6f39182a85f8bbfdae229243c46d6790deddb38c2c7144ea741505",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S05/best_checkpoint.pt": "e97034fea4bdc39666cba5651d8b4d90610bdc03fba10127e56c80ce8756ff24",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S06/best_checkpoint.pt": "42410bef68eb50e27893723b4830c50f0659b860c956a81bae2825e3f11df6ff",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S04/best_checkpoint.pt": "811b4ced1ea5bc02046aeecdc554dfaa34874574b4a78182b508fe9ff353782c",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S05/best_checkpoint.pt": "cf00803e512583aace6b1089d8f994ea2691352d719967c8f4307fe28545cbd8",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S06/best_checkpoint.pt": "b31e62d06e903ae59d994017696ee5137fe0062acc1db8ba3c569c78f0cd0521",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S04/best_checkpoint.pt": "701be86cd74c4763ca0d1e637ece4c879a58d048f66f702a124fedf67486df61",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S05/best_checkpoint.pt": "15b34656e55f766d0db476f2e76e3faffb16d969fba29a0ae73d3cd6e07b1536",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S06/best_checkpoint.pt": "beb24ae24f5424fe3d4fc6292e50c8e503a0224ca0cd5f50a693066f3e5d5428",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S04/best_checkpoint.pt": "0ba45fc31ae37a8cacef4e6ee3b57670fa24cbca666b11ac61f3a5fb43aebca3",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S05/best_checkpoint.pt": "c53248cf0c8ec4eac98ec6543bebf9f7bb5e03b68d245638f62d1be6cc24891b",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S06/best_checkpoint.pt": "9726e2e69ea0a536479a82312915d21a37ef0ca115e58cd393515c3444a4c946",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S04/best_checkpoint.pt": "b2f1f0af3a1252edcd47e24e75e78059cdd05b49ae9f9157de11e199429d4292",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S05/best_checkpoint.pt": "c730aa38515cf18ea478068c1eb25f70fbde7c8870e04570c9f2738879b5db60",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S06/best_checkpoint.pt": "dc1cf066d1683680f772c155f9d8ca1bb43d74edaf9a7ace9883fdd0489229d8",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S04/best_checkpoint.pt": "27db89b73d5d8fa57661641a009732d31fa5a0024f555cd3d7b0e3d152870759",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S05/best_checkpoint.pt": "60852751df3c0c39439c5271bf4b2779abfd72de85709c62129a5f16b2f49148",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S06/best_checkpoint.pt": "a196122f39e9afad3846a62cd5e97bb614c99b63aa7560586b03d2a61047b15a",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S04/best_checkpoint.pt": "4beae27067ae687a33a6bd5021ca114315c0c55e5d76d2d69df37822bab85a2b",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S05/best_checkpoint.pt": "c97aac0ade85511c7e76f6a042f2ae444b46f3fe54d1b9b3996863a28bc27a3b",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S06/best_checkpoint.pt": "53756ae12c517904b05cb2e36b240a4fbdf33b8fb7c6443022e0fcbbe3cb7b3d"
+  },
+  "design_hash": "96a3f6ed50eb3592d9dd45e08d04ef2a90bac07b599bf9e02929468e096790ae",
+  "new_test_queries_used_for_selection": false,
+  "selection": {
+    "any": {
+      "1": {
+        "scores": {
+          "fresh_replay": 94.3293906742954,
+          "kd_age_reliable_decay": 94.53757466375828,
+          "kd_cross_session_decay": 94.49725208930859,
+          "kd_decay": 94.00890082916692,
+          "kd_low_strength_decay": 94.75424133075607,
+          "kd_original": 93.82538828130906,
+          "kd_reliable_decay": 94.37359617442213
+        },
+        "validation_map5_percent": 94.75424133075607,
+        "winner": "kd_low_strength_decay"
+      },
+      "2": {
+        "scores": {
+          "fresh_replay": 94.96636796889553,
+          "kd_age_reliable_decay": 94.07550775379904,
+          "kd_cross_session_decay": 94.70227001164122,
+          "kd_decay": 94.2856630804184,
+          "kd_low_strength_decay": 94.53972519902132,
+          "kd_original": 94.07974909662559,
+          "kd_reliable_decay": 94.0443846976992
+        },
+        "validation_map5_percent": 94.96636796889553,
+        "winner": "fresh_replay"
+      },
+      "3": {
+        "scores": {
+          "fresh_replay": 94.11051373611001,
+          "kd_age_reliable_decay": 93.00561528746373,
+          "kd_cross_session_decay": 94.01505375698903,
+          "kd_decay": 94.2239545938362,
+          "kd_low_strength_decay": 94.46804061232929,
+          "kd_original": 93.85358422129384,
+          "kd_reliable_decay": 93.11893667355447
+        },
+        "validation_map5_percent": 94.46804061232929,
+        "winner": "kd_low_strength_decay"
+      },
+      "4": {
+        "scores": {
+          "fresh_replay": 92.89091994210169,
+          "kd_age_reliable_decay": 93.14545996919755,
+          "kd_cross_session_decay": 91.51499401999631,
+          "kd_decay": 92.7130226896121,
+          "kd_low_strength_decay": 92.52383511873984,
+          "kd_original": 92.31415769217476,
+          "kd_reliable_decay": 93.11206689690603
+        },
+        "validation_map5_percent": 93.14545996919755,
+        "winner": "kd_age_reliable_decay"
+      },
+      "5": {
+        "scores": {
+          "fresh_replay": 96.32069370402861,
+          "kd_age_reliable_decay": 97.16719576364262,
+          "kd_cross_session_decay": 96.62880657521295,
+          "kd_decay": 96.56078776538477,
+          "kd_low_strength_decay": 96.69223985675151,
+          "kd_original": 96.63486183982678,
+          "kd_reliable_decay": 97.06831275444392
+        },
+        "validation_map5_percent": 97.16719576364262,
+        "winner": "kd_age_reliable_decay"
+      }
+    },
+    "kd": {
+      "1": {
+        "scores": {
+          "kd_age_reliable_decay": 94.53757466375828,
+          "kd_cross_session_decay": 94.49725208930859,
+          "kd_decay": 94.00890082916692,
+          "kd_low_strength_decay": 94.75424133075607,
+          "kd_original": 93.82538828130906,
+          "kd_reliable_decay": 94.37359617442213
+        },
+        "validation_map5_percent": 94.75424133075607,
+        "winner": "kd_low_strength_decay"
+      },
+      "2": {
+        "scores": {
+          "kd_age_reliable_decay": 94.07550775379904,
+          "kd_cross_session_decay": 94.70227001164122,
+          "kd_decay": 94.2856630804184,
+          "kd_low_strength_decay": 94.53972519902132,
+          "kd_original": 94.07974909662559,
+          "kd_reliable_decay": 94.0443846976992
+        },
+        "validation_map5_percent": 94.70227001164122,
+        "winner": "kd_cross_session_decay"
+      },
+      "3": {
+        "scores": {
+          "kd_age_reliable_decay": 93.00561528746373,
+          "kd_cross_session_decay": 94.01505375698903,
+          "kd_decay": 94.2239545938362,
+          "kd_low_strength_decay": 94.46804061232929,
+          "kd_original": 93.85358422129384,
+          "kd_reliable_decay": 93.11893667355447
+        },
+        "validation_map5_percent": 94.46804061232929,
+        "winner": "kd_low_strength_decay"
+      },
+      "4": {
+        "scores": {
+          "kd_age_reliable_decay": 93.14545996919755,
+          "kd_cross_session_decay": 91.51499401999631,
+          "kd_decay": 92.7130226896121,
+          "kd_low_strength_decay": 92.52383511873984,
+          "kd_original": 92.31415769217476,
+          "kd_reliable_decay": 93.11206689690603
+        },
+        "validation_map5_percent": 93.14545996919755,
+        "winner": "kd_age_reliable_decay"
+      },
+      "5": {
+        "scores": {
+          "kd_age_reliable_decay": 97.16719576364262,
+          "kd_cross_session_decay": 96.62880657521295,
+          "kd_decay": 96.56078776538477,
+          "kd_low_strength_decay": 96.69223985675151,
+          "kd_original": 96.63486183982678,
+          "kd_reliable_decay": 97.06831275444392
+        },
+        "validation_map5_percent": 97.16719576364262,
+        "winner": "kd_age_reliable_decay"
+      }
+    },
+    "previous_any": {
+      "1": {
+        "scores": {
+          "fresh_replay": 94.3293906742954,
+          "kd_age_reliable_decay": 94.53757466375828,
+          "kd_decay": 94.00890082916692,
+          "kd_original": 93.82538828130906,
+          "kd_reliable_decay": 94.37359617442213
+        },
+        "validation_map5_percent": 94.53757466375828,
+        "winner": "kd_age_reliable_decay"
+      },
+      "2": {
+        "scores": {
+          "fresh_replay": 94.96636796889553,
+          "kd_age_reliable_decay": 94.07550775379904,
+          "kd_decay": 94.2856630804184,
+          "kd_original": 94.07974909662559,
+          "kd_reliable_decay": 94.0443846976992
+        },
+        "validation_map5_percent": 94.96636796889553,
+        "winner": "fresh_replay"
+      },
+      "3": {
+        "scores": {
+          "fresh_replay": 94.11051373611001,
+          "kd_age_reliable_decay": 93.00561528746373,
+          "kd_decay": 94.2239545938362,
+          "kd_original": 93.85358422129384,
+          "kd_reliable_decay": 93.11893667355447
+        },
+        "validation_map5_percent": 94.2239545938362,
+        "winner": "kd_decay"
+      },
+      "4": {
+        "scores": {
+          "fresh_replay": 92.89091994210169,
+          "kd_age_reliable_decay": 93.14545996919755,
+          "kd_decay": 92.7130226896121,
+          "kd_original": 92.31415769217476,
+          "kd_reliable_decay": 93.11206689690603
+        },
+        "validation_map5_percent": 93.14545996919755,
+        "winner": "kd_age_reliable_decay"
+      },
+      "5": {
+        "scores": {
+          "fresh_replay": 96.32069370402861,
+          "kd_age_reliable_decay": 97.16719576364262,
+          "kd_decay": 96.56078776538477,
+          "kd_original": 96.63486183982678,
+          "kd_reliable_decay": 97.06831275444392
+        },
+        "validation_map5_percent": 97.16719576364262,
+        "winner": "kd_age_reliable_decay"
+      }
+    },
+    "previous_kd": {
+      "1": {
+        "scores": {
+          "kd_age_reliable_decay": 94.53757466375828,
+          "kd_decay": 94.00890082916692,
+          "kd_original": 93.82538828130906,
+          "kd_reliable_decay": 94.37359617442213
+        },
+        "validation_map5_percent": 94.53757466375828,
+        "winner": "kd_age_reliable_decay"
+      },
+      "2": {
+        "scores": {
+          "kd_age_reliable_decay": 94.07550775379904,
+          "kd_decay": 94.2856630804184,
+          "kd_original": 94.07974909662559,
+          "kd_reliable_decay": 94.0443846976992
+        },
+        "validation_map5_percent": 94.2856630804184,
+        "winner": "kd_decay"
+      },
+      "3": {
+        "scores": {
+          "kd_age_reliable_decay": 93.00561528746373,
+          "kd_decay": 94.2239545938362,
+          "kd_original": 93.85358422129384,
+          "kd_reliable_decay": 93.11893667355447
+        },
+        "validation_map5_percent": 94.2239545938362,
+        "winner": "kd_decay"
+      },
+      "4": {
+        "scores": {
+          "kd_age_reliable_decay": 93.14545996919755,
+          "kd_decay": 92.7130226896121,
+          "kd_original": 92.31415769217476,
+          "kd_reliable_decay": 93.11206689690603
+        },
+        "validation_map5_percent": 93.14545996919755,
+        "winner": "kd_age_reliable_decay"
+      },
+      "5": {
+        "scores": {
+          "kd_age_reliable_decay": 97.16719576364262,
+          "kd_decay": 96.56078776538477,
+          "kd_original": 96.63486183982678,
+          "kd_reliable_decay": 97.06831275444392
+        },
+        "validation_map5_percent": 97.16719576364262,
+        "winner": "kd_age_reliable_decay"
+      }
+    }
+  },
+  "selection_metric": "strict temporal validation mAP@5",
+  "status": "LOCKED_BEFORE_NEW_STUDY_TESTS",
+  "timestamp_utc": "2026-11-26T14:24:19Z",
+  "training_counts": {
+    "archived_training_runs_reused": 210,
+    "logical_new_training_runs": 90,
+    "shared_new_S04_runs": 0,
+    "total_studies": 7,
+    "unique_new_training_runs": 90
+  },
+  "validation_artifacts": {
+    "archived_controls/provenance.json": "b837d4e4caec4a890bda46c9cc13d6fb4e123d11a02bd6c9d358433028abd0be",
+    "archived_controls/test_raw.csv": "9c55e3bb4f056c1bd4cbe85eb2f9a5cc7cbf309223b1946b93db0de65b49c4fc",
+    "archived_controls/validation_raw.csv": "a156d321b52b4662562078611ce26d097893b3b2be4a3ba7de2a4021cf4b481d",
+    "archived_five_studies/provenance.json": "d63e131a3e2b852bcab45efeea94859127c86bb0656d9372786e739ba0287f6b",
+    "archived_five_studies/test_raw.csv": "36f9e683841018c5ad6451ebf1c3e42e9e03da45c889b376baddfa0882990c32",
+    "archived_five_studies/validation_raw.csv": "26901ce6994ae818b1eb64c4b9c2600db9ee33b2ee6a246538b3beb5bd380657",
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S04/stage_complete.json": "6aa3e384d575b95515bc6ee6accd085c41d4a978ad76cac5582d6a0c2a97f905",
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S05/stage_complete.json": "bf376a7ebf9c749aab0e3cf7719dd1c3e2db3ba1db197d5a483ee19c254946ec",
+    "runs/seed_0042/kd_cross_session_decay/fold_01/S06/stage_complete.json": "fc3c6c3313327edd8c7a89bc6cdce4d7b1144882b8f16be3a40306a6c31fe70f",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S04/stage_complete.json": "3707e89f4488f32d8b42f1a9a53ea3215fc495854e9035849e761baab041ce5a",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S05/stage_complete.json": "027993e04f66f3a7a95e5003b877b5885aa244142178a32675d56c6b7b9ae8d8",
+    "runs/seed_0042/kd_cross_session_decay/fold_02/S06/stage_complete.json": "33f33278342550beddf2c2786805fc0247a2b37bf075855186fc21ea575459a2",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S04/stage_complete.json": "2df5248913d4a64c6824c0e439faff2382a2b6bc2f5f09a8b17108baeb525bf7",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S05/stage_complete.json": "d0102a337c42a2a23b43dbb8c583c2f8b01188ced8315fb0167e67b2a3e174a8",
+    "runs/seed_0042/kd_cross_session_decay/fold_03/S06/stage_complete.json": "5791a834b213b497562a4cb24f59b06a32098fc310a4c1c5a67f85a303074acc",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S04/stage_complete.json": "12d14593b6944a1dab123933562740861f90dabd9e5f3dc2521759c47f6442da",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S05/stage_complete.json": "372f30a3b01e53e0097528c572273a8764406cf2dfa7bb243930783cf05c3ca0",
+    "runs/seed_0042/kd_cross_session_decay/fold_04/S06/stage_complete.json": "506d228b0c0585a1ab0432c4734a47c6d665162651d3c2da7751c50967e8ca16",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S04/stage_complete.json": "84ab00de1847d559fbc2f8a7ffe748045e97bdd9539482d044ad684adeb2ba4e",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S05/stage_complete.json": "4792cf4630e1d3c468987b348ab8fab9d1218b6f9e87a4bb78c02aad0afe9c3b",
+    "runs/seed_0042/kd_cross_session_decay/fold_05/S06/stage_complete.json": "d830f279cccba93d8856b05276037c4d357b45e4657858c196eaf825ef184c16",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S04/stage_complete.json": "0e0816a8f7e7638b4f27a8548226a56685a87cc2a5cb33e1c28245335df30715",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S05/stage_complete.json": "b725ff23153e957401431a0050a642490e5f45d20e71b2318e427e784befae83",
+    "runs/seed_0042/kd_low_strength_decay/fold_01/S06/stage_complete.json": "8ec454b03ad8659c15f5c99a2e3b2c199ce0746b6464f291656a187287ab5fda",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S04/stage_complete.json": "11c9aa7805ce13362b7326b8a0103ba4a76b9c494dade011a92b4c9d4a011d97",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S05/stage_complete.json": "275e21427389113a4c342973308599c6579692f91e5f89ba45614f25e91e42fd",
+    "runs/seed_0042/kd_low_strength_decay/fold_02/S06/stage_complete.json": "92abb021e637bcf6be4b27689bb47573bffccb95bf51d38896a457a640626cd1",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S04/stage_complete.json": "8d2da63d8c565d121db2ee35e5275f0b4234af9e696a5412356df4b75ac16952",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S05/stage_complete.json": "4c42ec1b895b189953450742733e112bd882a65e44aad8b117ca939677decace",
+    "runs/seed_0042/kd_low_strength_decay/fold_03/S06/stage_complete.json": "1ba73b9c5c634b5dbde5eb09d7f03c49f90c75fb19c9f8853b9ba52f645a2266",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S04/stage_complete.json": "c8bdce8073b5e72571f3f4b9320df152b19a3d638d6369f8d5ba8667d4200d04",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S05/stage_complete.json": "acdbd4a67f221ca0b183e729f674b6c6e68f5720e168fd851e60320f7cdf4fce",
+    "runs/seed_0042/kd_low_strength_decay/fold_04/S06/stage_complete.json": "69825e540c94bee4ec1eb337067e18ee9a7d878b11d2dbf5c29b29ed9285cb53",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S04/stage_complete.json": "dafa8985c1e8cbdb7b10c50fbe1577e4179e9caf4a6a4e7c962731f0a920e3ab",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S05/stage_complete.json": "ba384056d0abff4245f4a475c84cdce39cec3288a188a58d88f774e4fbc27176",
+    "runs/seed_0042/kd_low_strength_decay/fold_05/S06/stage_complete.json": "d8569862a4045eec70ca06215f50d31ac542c5d077a2c017de9d91d20e869102",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S04/stage_complete.json": "4407f3db5a71bc5a19f0e00809ec62bb186b6b905a0fee5b75fe3e9a0d1cf369",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S05/stage_complete.json": "0b0989bce6bbd588fa5858ac8423e87c712ea6f90b5667caf068b802373b4a30",
+    "runs/seed_0123/kd_cross_session_decay/fold_01/S06/stage_complete.json": "bf6f3ad81cfc11efe7ba0de911f26fba79dc6b02b29478a26acf9f555381a469",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S04/stage_complete.json": "17b852b7bdc22757a3f98962115e4608a8e4c5180759d3b5b4255c6ae49cd561",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S05/stage_complete.json": "19b26159d96beb388b2667c7238ae50b807c23f2c1eb77c843b3523315b2ab9e",
+    "runs/seed_0123/kd_cross_session_decay/fold_02/S06/stage_complete.json": "7c8757b223d088bcb996a2cebe6d86e5b76003d58a7cbeb2213454c97b2c9172",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S04/stage_complete.json": "14b525b36200cced0428ca3478f7011fe7b5d21bb6df6d6e1a75a108678af0fd",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S05/stage_complete.json": "94b8781337d3156569796aa2754e30dbf1cc953c6a9979bc1d585780a54e680d",
+    "runs/seed_0123/kd_cross_session_decay/fold_03/S06/stage_complete.json": "d73459031ef96697b2c62a2588f75861da0f2c15753d75ffaf0adb3ed04ba8d1",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S04/stage_complete.json": "4ba2fc65d9fac34dadb34443f4983ddc42b699075addee7f9faa6084a8165a88",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S05/stage_complete.json": "2d8b09750a4dac7c291ff154e323b0fa31bb4a8fd88071125368acec95a8ded2",
+    "runs/seed_0123/kd_cross_session_decay/fold_04/S06/stage_complete.json": "e5c2baec11c931edf455551ac694a8cda7f3c1695d637076e9f1f2fdbf0c6fd5",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S04/stage_complete.json": "6adeb344d7b9b72c2afed519e03c19307b1aeb2ae3b1628b100ca3fe1450033a",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S05/stage_complete.json": "47c90cf15688047953a74149c3587f47ba94357d8e766c3b90c4044d934c9a95",
+    "runs/seed_0123/kd_cross_session_decay/fold_05/S06/stage_complete.json": "fbcf3ab24231e30fdf4420196fbdb6373c278d8aac44f1ed4504a25cff4686d9",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S04/stage_complete.json": "10d7bbe33eab8a29a9801fa874b2b36a3e83e6f2092e6530bb608cf9d3e920f8",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S05/stage_complete.json": "b9252d0b8037b73967d637b8e46cb88883a35307cd64af998ebd85055e831f84",
+    "runs/seed_0123/kd_low_strength_decay/fold_01/S06/stage_complete.json": "d103ad1ea75c5bc4207176c10da4398156456e68eb3eebef4ef666a3b0e3ff70",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S04/stage_complete.json": "e1475bc0e02980fe541b454cb5f2f100c22e31cb7e6ca1fc85f5e9e4d9b54514",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S05/stage_complete.json": "ff093b62a6c32666cc2277994f7df3fdd8eed324a098cbb04b24f2dfd95c59a6",
+    "runs/seed_0123/kd_low_strength_decay/fold_02/S06/stage_complete.json": "96c0c164c89f9d411e5fe4bb2485cf78f9749978df2119dba64cd78e5f433160",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S04/stage_complete.json": "afc7924d4a1a8c262ec86086121d170adc42db64fa61b60ae72eac46e369cfd2",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S05/stage_complete.json": "ebdf8424e9e459b898f732485be05f427f3ecfe459f046612bdcdbeadd44cd21",
+    "runs/seed_0123/kd_low_strength_decay/fold_03/S06/stage_complete.json": "57ca79635a95e123e32c808915ddc51ce1cb11d840671c3c07e35df594468b25",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S04/stage_complete.json": "73d085ef9a8e67669230c42c6051f2cccf4e5616baa8ea80d4438d4662da17ff",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S05/stage_complete.json": "3019ab4e12b5dc8c186937cd64489ecde6e247656a6f55fff4d5f85ee37e9763",
+    "runs/seed_0123/kd_low_strength_decay/fold_04/S06/stage_complete.json": "8a32f48de220069a5ddc90a7af4644e5be4104ce07f124a59fa9c8ebd8082faa",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S04/stage_complete.json": "a1a179003d7ca8ea1d62c05f86d331a49f0d5bb3e1951a5ffea268d6842919a9",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S05/stage_complete.json": "1d1e267d0a417a2deb560541dcf5991e32e9b527b32c40682c0d198ced1ec373",
+    "runs/seed_0123/kd_low_strength_decay/fold_05/S06/stage_complete.json": "23e8a0cfccc832ff5275279a99de2d7eff0195c78ebcdad7c3a3ad915a7c23b8",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S04/stage_complete.json": "2d0ead417e36c2fd8e431683fd960bda7bc9685249de875d547d4b275b669e8f",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S05/stage_complete.json": "a7d8a37b2c396b916252e0a9abc0e9eaff6b2eeea22f98957e36066a0664fa0e",
+    "runs/seed_2026/kd_cross_session_decay/fold_01/S06/stage_complete.json": "ef51d30165c5783e1a59bda34afd73565402bb32292f88bb94b94e6027ab1f27",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S04/stage_complete.json": "680165af0314c044f2eb89643c64cfc36ac3b3a65651af86fffed8a0fff5e5d4",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S05/stage_complete.json": "8993e0c8ef31a21735b43a234f17099a8f7824105132c3e5f66a57e9a723298b",
+    "runs/seed_2026/kd_cross_session_decay/fold_02/S06/stage_complete.json": "635993e60cdcf762d9e12f978cdd0376a9a9fde3c59fe2c9638ec913660b7b48",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S04/stage_complete.json": "5067fb83502928ec4e8a7b0759d0e3e796e3c4c17e2a6dfde7784a1ffa96621d",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S05/stage_complete.json": "982b5415a2b3501e874672b6bf0166285758b06bddff7dc44c1ce84fea695f31",
+    "runs/seed_2026/kd_cross_session_decay/fold_03/S06/stage_complete.json": "c06026466c9a5ac27cab431ff3bd793d083328ce2318811957a3d55b0410a42a",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S04/stage_complete.json": "474a0965cfb53270d1e6c7085d29f01f7382fc241a1bb3d9d9c1b8ee96722996",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S05/stage_complete.json": "183e9be8313bf48aa712be424aa317c16cca1f938e1927b7a9d0e7e7dab84d7c",
+    "runs/seed_2026/kd_cross_session_decay/fold_04/S06/stage_complete.json": "9a89e04b2c14da665c229ccc8db6c2f3e36aa5166a412b1f5944478071b8ca04",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S04/stage_complete.json": "19674ea72fde0b378703771449310e31520194148049499d5c3c8949077c893e",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S05/stage_complete.json": "6c43d2703bc4242b46554ec95835b2d6e4348af3481bc1351230dfbe06d6e4d1",
+    "runs/seed_2026/kd_cross_session_decay/fold_05/S06/stage_complete.json": "f5a1b19fc5c3435e9e5d8dff27fd28caa71e052e32a0d7888008563c429a21a5",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S04/stage_complete.json": "728757840085561c2c054c68d9ffadd60a843caa4a936c798c41224087c7aedb",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S05/stage_complete.json": "206628466c3226f2cacec6970f9e3807ae858aef5af2a668ac73e2a221bbfd51",
+    "runs/seed_2026/kd_low_strength_decay/fold_01/S06/stage_complete.json": "584ce846e092f249338751f6fdf04c2549c7feb75a8d1c3d4ed43ff8e9e60b2b",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S04/stage_complete.json": "8e4c0fa7803958bb21b3780a6a12456de9a26249856b069c878365141bc388fe",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S05/stage_complete.json": "25f81900f49755170d629af321bddfe3d907c9436c71cdcaafbb78b813b65d62",
+    "runs/seed_2026/kd_low_strength_decay/fold_02/S06/stage_complete.json": "e516332356fe17b70f39ab7c3f88d8ac6aba2f9cd35389ba59be6dbbada3200d",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S04/stage_complete.json": "243632bd975e148d20ab97751c5048ec584a34901e2175b466bf960420479f47",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S05/stage_complete.json": "055b74d91384f5d90f2d569978d81b558662713ddf8aa01de7d3438b0b496f0e",
+    "runs/seed_2026/kd_low_strength_decay/fold_03/S06/stage_complete.json": "d0281677a6e964fe9a88d89919a7445dbdd34631fb683bd6a797d5f7a8e281cc",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S04/stage_complete.json": "e7cda60106f3fa4160040af01a4caadbdea6722f7a08e489fad12eb901266741",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S05/stage_complete.json": "b736e07f08b0e3187ebf0495ad75bb74b07f6a9d1e4bd3dd535811fbe3ef2cb5",
+    "runs/seed_2026/kd_low_strength_decay/fold_04/S06/stage_complete.json": "418a650e60c70c421fc9199ae7a196c0d611bf1d8a2e9728a81334cace4fc25a",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S04/stage_complete.json": "6f8769dcc3ee30471c8142aabe825d9ab7736a7df1aba6f4336315b5a9375bcb",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S05/stage_complete.json": "eeb6cc122d1dfb72f5195a7aa34d9ec0f30a0adc2341713223dd008da3422716",
+    "runs/seed_2026/kd_low_strength_decay/fold_05/S06/stage_complete.json": "3133523e50b0d3402e7acb18623e0aeb935ed4de1503730900bd1fdb9f543c23"
+  }
+}
